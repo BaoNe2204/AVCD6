@@ -91,6 +91,12 @@ html_template = '''<!DOCTYPE html>
       border-color: #f59e0b !important;
       box-shadow: 0 4px 12px rgba(245, 158, 11, 0.3);
     }
+    .active-passage-tab {
+      background: #e11d48 !important;
+      color: #ffffff !important;
+      border-color: #e11d48 !important;
+      box-shadow: 0 4px 12px rgba(225, 29, 72, 0.3);
+    }
     /* Touch optimization */
     button, input, select, textarea {
       touch-action: manipulation;
@@ -422,8 +428,30 @@ html_template = '''<!DOCTYPE html>
         </div>
       </div>
 
-      <!-- QUESTIONS CONTAINER -->
-      <div id="questionsContainer" class="flex flex-col gap-4 sm:gap-5">
+      <!-- PASSAGE SELECTOR SUB-BAR (Shown on Tổng Điền Từ & Tổng Đọc Hiểu) -->
+      <div id="passageSelectorBar" class="hidden flex items-center gap-2 overflow-x-auto scrollbar-none py-1 bg-white dark:bg-slate-900 p-2 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
+        <span class="text-[11px] font-black uppercase tracking-wider text-rose-600 dark:text-rose-400 flex items-center gap-1 flex-shrink-0 px-2">
+          <span>📖</span> CHỌN BÀI:
+        </span>
+        <button onclick="setPassageIndex(1)" id="passage_subtab_1" class="px-3 py-1.5 rounded-xl text-xs font-bold transition-all border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0 active-passage-tab">
+          Bài 1 (Đề 1)
+        </button>
+        <button onclick="setPassageIndex(2)" id="passage_subtab_2" class="px-3 py-1.5 rounded-xl text-xs font-bold transition-all border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0">
+          Bài 2 (Đề 2)
+        </button>
+        <button onclick="setPassageIndex(3)" id="passage_subtab_3" class="px-3 py-1.5 rounded-xl text-xs font-bold transition-all border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0">
+          Bài 3 (Đề 3)
+        </button>
+        <button onclick="setPassageIndex(4)" id="passage_subtab_4" class="px-3 py-1.5 rounded-xl text-xs font-bold transition-all border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0">
+          Bài 4 (Đề 4)
+        </button>
+        <button onclick="setPassageIndex(5)" id="passage_subtab_5" class="px-3 py-1.5 rounded-xl text-xs font-bold transition-all border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0">
+          Bài 5 (Đề 5)
+        </button>
+      </div>
+
+      <!-- QUESTIONS CONTAINER (Holds Passages + Question Cards) -->
+      <div id="questionsContainer" class="flex flex-col gap-5 sm:gap-6">
         <!-- Rendered dynamically by JavaScript -->
       </div>
 
@@ -646,7 +674,6 @@ html_template = '''<!DOCTYPE html>
     let shuffleChoicesEnabled = true;
     let shuffledChoicesMap = {}; 
     let currentPage = 1;
-    const PAGE_SIZE = 15;
     let examTimerInterval = null;
     let examSecondsRemaining = 60 * 60;
     let examSubmitted = false;
@@ -711,14 +738,20 @@ html_template = '''<!DOCTYPE html>
       }
     }
 
-    function togglePassageView(cardId) {
-      const content = document.getElementById(`passageContent_${cardId}`);
-      const icon = document.getElementById(`passageToggleIcon_${cardId}`);
-      if (!content) return;
-      const isHidden = content.classList.toggle('hidden');
-      if (icon) {
-        icon.textContent = isHidden ? 'Mở rộng ▼' : 'Thu gọn ▲';
-      }
+    function togglePassageSticky(passageId) {
+      const box = document.getElementById(`passageBox_${passageId}`);
+      const btn = document.getElementById(`stickyBtn_${passageId}`);
+      if (!box || !btn) return;
+
+      const isSticky = box.classList.toggle('sticky');
+      box.classList.toggle('top-[130px]');
+      box.classList.toggle('z-20');
+      box.classList.toggle('shadow-xl');
+      
+      btn.textContent = isSticky ? 'Tháo ghim' : '📌 Ghim';
+      btn.className = isSticky 
+        ? 'px-2.5 py-1 rounded-lg border border-amber-400 bg-amber-500 text-white font-bold text-[11px] shadow-sm'
+        : 'px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
     }
 
     function extractFocusSentence(passage, qNum) {
@@ -729,12 +762,51 @@ html_template = '''<!DOCTYPE html>
       return "";
     }
 
-    function highlightPassageGaps(passage, activeQNum) {
+    function formatInteractivePassage(passage, groupQuestions) {
       if (!passage) return "";
       let formatted = passage;
-      const activeRegex = new RegExp(`\\(${activeQNum}\\)\\s*_{2,}`, 'g');
-      formatted = formatted.replace(activeRegex, `<mark class="bg-amber-400 text-amber-950 font-black px-2 py-0.5 rounded shadow ring-2 ring-amber-500 inline-block font-mono">👉 (${activeQNum}) [ ... ? ... ] 👈</mark>`);
-      formatted = formatted.replace(/\\((\\d+)\\)\\s*_{2,}/g, '<span class="opacity-60 bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-1.5 py-0.5 rounded text-[11px] font-mono font-bold">($1) ___</span>');
+
+      groupQuestions.forEach(q => {
+        const userChoice = userAnswers[q.id];
+        let buttonHtml = "";
+
+        if (!userChoice) {
+          buttonHtml = `
+            <button type="button" onclick="scrollToQuestion('${q.id}')" class="inline-flex items-center gap-1 mx-1 px-2.5 py-0.5 rounded-xl font-mono text-xs font-bold border border-amber-300 dark:border-amber-700/80 bg-amber-100 dark:bg-amber-950/70 text-amber-900 dark:text-amber-200 hover:scale-105 active:scale-95 cursor-pointer shadow-sm">
+              <span>👉</span> (${q.qNum}) [ ... ? ... ]
+            </button>
+          `;
+        } else {
+          const chosenText = q.options[userChoice] || userChoice;
+          if (currentMode === 'study' || (currentMode === 'exam' && examSubmitted)) {
+            if (userChoice === q.correctAnswer) {
+              buttonHtml = `
+                <button type="button" onclick="scrollToQuestion('${q.id}')" class="inline-flex items-center gap-1 mx-1 px-2.5 py-0.5 rounded-xl font-mono text-xs font-black border border-emerald-500 bg-emerald-100 dark:bg-emerald-950/80 text-emerald-900 dark:text-emerald-200 hover:scale-105 active:scale-95 cursor-pointer shadow-sm">
+                  <span>✔</span> (${q.qNum}) ${chosenText}
+                </button>
+              `;
+            } else {
+              buttonHtml = `
+                <button type="button" onclick="scrollToQuestion('${q.id}')" class="inline-flex items-center gap-1 mx-1 px-2.5 py-0.5 rounded-xl font-mono text-xs font-black border border-rose-500 bg-rose-100 dark:bg-rose-950/80 text-rose-900 dark:text-rose-200 hover:scale-105 active:scale-95 cursor-pointer shadow-sm">
+                  <span>✖</span> (${q.qNum}) ${chosenText}
+                </button>
+              `;
+            }
+          } else {
+            buttonHtml = `
+              <button type="button" onclick="scrollToQuestion('${q.id}')" class="inline-flex items-center gap-1 mx-1 px-2.5 py-0.5 rounded-xl font-mono text-xs font-black border border-brand-500 bg-brand-100 dark:bg-brand-950/80 text-brand-900 dark:text-brand-200 hover:scale-105 active:scale-95 cursor-pointer shadow-sm">
+                (${q.qNum}) ${chosenText}
+              </button>
+            `;
+          }
+        }
+
+        const blankRegex = new RegExp(`\\(${q.qNum}\\)\\s*_{2,}`, 'g');
+        formatted = formatted.replace(blankRegex, buttonHtml);
+      });
+
+      // Cleanup remaining blanks if any
+      formatted = formatted.replace(/\((\d+)\)\s*_{2,}/g, '<span class="opacity-60 bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-1.5 py-0.5 rounded text-[11px] font-mono font-bold">($1) ___</span>');
       return formatted;
     }
 
@@ -755,6 +827,7 @@ html_template = '''<!DOCTYPE html>
       const tipsContainer = document.getElementById('tipsViewContainer');
       const clozeGuide = document.getElementById('clozeGuideBox');
       const transGuide = document.getElementById('transformationGuideBox');
+      const passageBar = document.getElementById('passageSelectorBar');
 
       [studyBtn, examBtn, wrongBtn, tipsBtn].forEach(b => {
         if (b) {
@@ -772,6 +845,7 @@ html_template = '''<!DOCTYPE html>
         if (desktopPalette) desktopPalette.classList.add('hidden');
         if (clozeGuide) clozeGuide.classList.add('hidden');
         if (transGuide) transGuide.classList.add('hidden');
+        if (passageBar) passageBar.classList.add('hidden');
         if (tipsContainer) {
           tipsContainer.classList.remove('hidden');
           renderTips();
@@ -911,6 +985,12 @@ html_template = '''<!DOCTYPE html>
       }
     }
 
+    function setPassageIndex(pageIndex) {
+      currentPage = pageIndex;
+      renderApp();
+      window.scrollTo({ top: 120, behavior: 'smooth' });
+    }
+
     function getFilteredQuestions() {
       let list = [...questionsData];
 
@@ -989,9 +1069,12 @@ html_template = '''<!DOCTYPE html>
       toggleMobilePalette(false);
 
       const filtered = getFilteredQuestions();
+      const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
+      const pageSize = isPassageSection ? 10 : 15;
+
       const idx = filtered.findIndex(q => q.id === qId);
       if (idx !== -1) {
-        const targetPage = Math.floor(idx / PAGE_SIZE) + 1;
+        const targetPage = Math.floor(idx / pageSize) + 1;
         if (targetPage !== currentPage) {
           currentPage = targetPage;
           renderApp();
@@ -1003,7 +1086,7 @@ html_template = '''<!DOCTYPE html>
             el.classList.add('ring-2', 'ring-brand-500');
             setTimeout(() => el.classList.remove('ring-2', 'ring-brand-500'), 1500);
           }
-        }, 100);
+        }, 120);
       }
     }
 
@@ -1019,10 +1102,227 @@ html_template = '''<!DOCTYPE html>
 
     function changePage(delta) {
       const filtered = getFilteredQuestions();
-      const totalPages = Math.ceil(filtered.length / PAGE_SIZE) || 1;
+      const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
+      const pageSize = isPassageSection ? 10 : 15;
+      const totalPages = Math.ceil(filtered.length / pageSize) || 1;
       currentPage = Math.max(1, Math.min(totalPages, currentPage + delta));
       renderApp();
       window.scrollTo({ top: 100, behavior: 'smooth' });
+    }
+
+    // ==========================================
+    // GROUPING QUESTIONS BY PASSAGE
+    // ==========================================
+    function groupQuestionsForDisplay(questionsList) {
+      const result = [];
+      let currentPassageGroup = null;
+
+      for (const q of questionsList) {
+        const hasPassage = !!q.passage && q.passage.trim().length > 0;
+        
+        if (hasPassage) {
+          if (currentPassageGroup && 
+              currentPassageGroup.exam === q.exam && 
+              currentPassageGroup.part === q.part && 
+              currentPassageGroup.passage === q.passage) {
+            currentPassageGroup.questions.push(q);
+          } else {
+            currentPassageGroup = {
+              isPassage: true,
+              id: `passage_${q.exam}_${q.part}`,
+              exam: q.exam,
+              part: q.part,
+              partName: q.partName || (q.part === 'CLOZE' ? 'Điền từ (Cloze Test)' : 'Đọc hiểu (Reading)'),
+              passage: q.passage,
+              questions: [q]
+            };
+            result.push(currentPassageGroup);
+          }
+        } else {
+          currentPassageGroup = null;
+          result.push({
+            isPassage: false,
+            question: q
+          });
+        }
+      }
+
+      return result;
+    }
+
+    function renderSingleQuestionCard(q, isInsidePassageBlock) {
+      const userChoice = userAnswers[q.id];
+      const hasAnswered = !!userChoice;
+      const isCorrect = userChoice === q.correctAnswer;
+      const choices = shuffledChoicesMap[q.id] || [];
+
+      const showAnswerDetail = (currentMode === 'study' && hasAnswered) || (currentMode === 'exam' && examSubmitted);
+      const correctText = q.options[q.correctAnswer] || '';
+      const userChoiceText = userChoice ? (q.options[userChoice] || '') : '';
+      const specificWrongReason = userChoice ? getWrongReason(q, userChoice) : '';
+
+      const isCloze = q.part === 'CLOZE' || (q.qNum >= 31 && q.qNum <= 40);
+      const focusSentence = isCloze ? extractFocusSentence(q.passage, q.qNum) : "";
+
+      return `
+        <div id="card_${q.id}" class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border ${isInsidePassageBlock ? 'border-slate-200/90 dark:border-slate-800' : 'border-slate-200/90 dark:border-slate-800'} shadow-sm transition-all flex flex-col">
+          
+          <!-- Header info -->
+          <div class="flex items-center justify-between gap-2 mb-2.5">
+            <div class="flex items-center gap-2">
+              <span class="w-7 h-7 rounded-lg bg-brand-50 dark:bg-brand-950/70 border border-brand-200 dark:border-brand-800 flex items-center justify-center font-mono font-bold text-brand-600 dark:text-brand-400 text-xs">
+                ${q.qNum}
+              </span>
+              <span class="badge-pill bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                Đề ${q.exam} • ${q.partName || q.part}
+              </span>
+            </div>
+            ${q.explanation?.topic ? `
+              <span class="text-[10px] font-bold text-brand-700 dark:text-brand-300 bg-brand-50 dark:bg-brand-950/60 px-2.5 py-1 rounded-lg border border-brand-200/80 dark:border-brand-800">
+                ${q.explanation.topic}
+              </span>
+            ` : ''}
+          </div>
+
+          <!-- FOCUS SENTENCE BANNER: Shown for Cloze questions (NHÌN TRƯỚC NGÓ SAU 3S) -->
+          ${focusSentence ? `
+            <div class="mb-3.5 p-3 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-950/40 dark:to-orange-950/30 border-2 border-amber-300 dark:border-amber-700/80 rounded-2xl shadow-sm flex flex-col gap-1.5">
+              <div class="flex items-center justify-between">
+                <div class="text-[10px] sm:text-[11px] font-black uppercase tracking-wider text-amber-900 dark:text-amber-300 flex items-center gap-1.5">
+                  <span class="text-sm">🎯</span> CÂU CHỨA CHỖ TRỐNG CẦN ĐIỀN:
+                </div>
+                <span class="badge-pill bg-amber-200 text-amber-900 dark:bg-amber-800 dark:text-amber-100 text-[9px] font-mono font-bold">Vị trí (${q.qNum})</span>
+              </div>
+              <div class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 leading-relaxed font-sans pl-1">
+                "${focusSentence.replace(new RegExp(`\\(${q.qNum}\\)\\s*_{2,}`, 'g'), `<mark class="bg-amber-400 text-amber-950 px-2 py-0.5 rounded-lg font-black shadow-sm ring-2 ring-amber-500 inline-block my-0.5">👉 (${q.qNum}) [ _____ ? _____ ] 👈</mark>`)}"
+              </div>
+            </div>
+          ` : ''}
+
+          <!-- Question prompt text -->
+          <h4 class="text-sm font-semibold text-slate-900 dark:text-white leading-relaxed mb-3.5">
+            ${isCloze ? `Chọn từ thích hợp điền vào vị trí <strong class="text-amber-600 dark:text-amber-400 font-mono text-base font-black">(${q.qNum})</strong>:` : q.question}
+          </h4>
+
+          <!-- Options Grid (Clean, Touch-Friendly) -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-2.5">
+            ${choices.map(c => {
+              let btnStyle = "border-slate-200 dark:border-slate-800 hover:border-brand-400 dark:hover:border-brand-600 bg-slate-50/70 dark:bg-slate-950/50 text-slate-700 dark:text-slate-200 active:bg-slate-100 dark:active:bg-slate-800";
+              let badgeStyle = "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300";
+              let statusTag = "";
+
+              if (hasAnswered) {
+                if (currentMode === 'study' || (currentMode === 'exam' && examSubmitted)) {
+                  if (c.originalKey === q.correctAnswer) {
+                    btnStyle = "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 font-bold ring-2 ring-emerald-500 shadow-sm";
+                    badgeStyle = "bg-emerald-600 text-white border-emerald-600";
+                    statusTag = `<span class="badge-pill bg-emerald-200 text-emerald-900 dark:bg-emerald-800 dark:text-emerald-100 text-[10px] ml-auto">✔ ĐÚNG</span>`;
+                  } else if (userChoice === c.originalKey && !isCorrect) {
+                    btnStyle = "border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200 ring-2 ring-rose-500 shadow-sm";
+                    badgeStyle = "bg-rose-600 text-white border-rose-600";
+                    statusTag = `<span class="badge-pill bg-rose-200 text-rose-900 dark:bg-rose-800 dark:text-rose-100 text-[10px] ml-auto">❌ ĐÃ CHỌN</span>`;
+                  }
+                } else if (currentMode === 'exam' && !examSubmitted) {
+                  if (userChoice === c.originalKey) {
+                    btnStyle = "border-brand-500 bg-brand-50 dark:bg-brand-950/40 text-brand-900 dark:text-brand-200 font-bold ring-2 ring-brand-500";
+                    badgeStyle = "bg-brand-600 text-white border-brand-600";
+                  }
+                }
+              }
+
+              return `
+                <button onclick="selectAnswer('${q.id}', '${c.originalKey}')" class="w-full text-left p-3 rounded-xl border text-xs transition-all flex items-start gap-2.5 min-h-[46px] ${btnStyle}">
+                  <span class="w-5 h-5 rounded-md border flex items-center justify-center font-bold font-mono text-[11px] flex-shrink-0 ${badgeStyle}">
+                    ${c.displayKey}
+                  </span>
+                  <span class="flex-1 leading-snug pt-0.5 font-medium">${c.text}</span>
+                  ${statusTag}
+                </button>
+              `;
+            }).join('')}
+          </div>
+
+          <!-- INSTANT FEEDBACK BANNER (WHY WRONG / WHY RIGHT) -->
+          ${showAnswerDetail ? `
+            <div id="feedback_${q.id}" class="mt-3.5">
+              ${!isCorrect ? `
+                <div class="p-3.5 bg-rose-50/95 dark:bg-rose-950/50 border-2 border-rose-400 dark:border-rose-800 rounded-2xl shadow-sm flex flex-col gap-2">
+                  <div class="flex items-center gap-1.5 text-rose-700 dark:text-rose-300 font-black text-xs uppercase tracking-wide">
+                    <span class="text-sm">❌</span> BẠN VỪA CHỌN: [${userChoice}] "${userChoiceText}" — TẠI SAO SAI?
+                  </div>
+                  <p class="text-xs text-rose-900 dark:text-rose-200 font-semibold leading-relaxed pl-5 border-l-2 border-rose-300 dark:border-rose-700 ml-1 whitespace-pre-line">
+                    ${specificWrongReason}
+                  </p>
+                  <div class="mt-0.5 pt-2 border-t border-rose-200/80 dark:border-rose-900/60 flex items-start gap-1.5 text-xs font-bold text-emerald-800 dark:text-emerald-300 pl-1">
+                    <span class="text-sm">👉</span>
+                    <div>
+                      <span>ĐÁP ÁN ĐÚNG PHẢI LÀ: </span>
+                      <span class="underline decoration-2">[${q.correctAnswer}] "${correctText}"</span>
+                      <span class="font-normal text-slate-600 dark:text-slate-300"> — ${q.explanation?.why || ''}</span>
+                    </div>
+                  </div>
+                </div>
+              ` : `
+                <div class="p-3.5 bg-emerald-50/95 dark:bg-emerald-950/50 border-2 border-emerald-400 dark:border-emerald-800 rounded-2xl shadow-sm flex flex-col gap-1.5">
+                  <div class="flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 font-black text-xs uppercase tracking-wide">
+                    <span class="text-sm">🎉</span> CHÍNH XÁC! BẠN ĐÃ CHỌN ĐÚNG: [${q.correctAnswer}] "${correctText}"
+                  </div>
+                  <p class="text-xs text-emerald-900 dark:text-emerald-200 font-medium leading-relaxed pl-5">
+                    ${q.explanation?.why || 'Lựa chọn hoàn toàn chính xác.'}
+                  </p>
+                </div>
+              `}
+            </div>
+
+            <!-- COMPREHENSIVE STUDY BOX (Sentence Translation + Choice Breakdown + 3s Pass Tip) -->
+            <div class="mt-3.5 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex flex-col gap-3">
+              
+              <!-- 1. DỊCH NGUYÊN VĂN CẢ CÂU HOÀN CHỈNH -->
+              <div class="bg-indigo-50/80 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-900/60 rounded-xl p-3 text-xs shadow-sm">
+                <div class="font-bold text-indigo-950 dark:text-indigo-200 flex items-center gap-1 mb-1 text-[12px]">
+                  <span>🇻🇳</span> ${isCloze ? 'DỊCH NGHĨA CÂU VĂN CHỨA CHỖ TRỐNG:' : 'DỊCH NGUYÊN VĂN TOÀN BỘ CÂU:'}
+                </div>
+                <p class="text-indigo-900 dark:text-indigo-100 leading-relaxed font-semibold text-xs">
+                  "${q.explanation?.translation || 'Bản dịch đang được cập nhật.'}"
+                </p>
+              </div>
+
+              <!-- 2. NGHĨA CỦA CẢ 4 PHƯƠNG ÁN A, B, C, D -->
+              <div class="bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 rounded-xl p-3 text-xs">
+                <div class="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1 mb-2">
+                  <span>📚</span> ${q.part === 'TRANSFORMATION' ? 'DỊCH & GIẢI THÍCH TỪNG ĐÁP ÁN A, B, C, D:' : 'NGHĨA CHI TIẾT CỦA CẢ 4 ĐÁP ÁN:'}
+                </div>
+                <div class="grid grid-cols-1 ${q.part === 'TRANSFORMATION' ? '' : 'sm:grid-cols-2'} gap-1.5 text-xs">
+                  ${choices.map(c => {
+                    const isAns = c.originalKey === q.correctAnswer;
+                    const boxBorder = isAns
+                      ? 'border-emerald-300 dark:border-emerald-800 bg-emerald-50/60 dark:bg-emerald-950/20'
+                      : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800';
+                    return `
+                      <div class="${boxBorder} p-2.5 rounded-lg border">
+                        <strong class="font-mono ${isAns ? 'text-emerald-700 dark:text-emerald-400' : 'text-brand-600 dark:text-brand-400'}">${c.displayKey}. ${c.text}:</strong>
+                        <span class="text-slate-700 dark:text-slate-300 ml-1 font-medium">${q.choice_breakdown?.[c.originalKey] || ''}</span>
+                      </div>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+
+              <!-- 3. MẸO 3S QUA MÔN (DẤU HIỆU NHẬN BIẾT NHANH) -->
+              <div class="bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-700/60 rounded-xl p-3 text-xs shadow-sm">
+                <div class="font-black text-amber-900 dark:text-amber-200 flex items-center gap-1.5 mb-1 tracking-wide">
+                  <span class="text-sm">⚡</span> MẸO QUA MÔN 3S (DẤU HIỆU VÀNG):
+                </div>
+                <p class="text-amber-900 dark:text-amber-100 font-bold leading-relaxed whitespace-pre-line">
+                  ${q.explanation?.tip || 'Xác định từ khóa trước và sau chỗ trống để chọn nhanh!'}
+                </p>
+              </div>
+
+            </div>
+          ` : ''}
+
+        </div>
+      `;
     }
 
     // ==========================================
@@ -1036,11 +1336,14 @@ html_template = '''<!DOCTYPE html>
 
       const filtered = getFilteredQuestions();
       const totalQuestions = filtered.length;
-      const totalPages = Math.ceil(totalQuestions / PAGE_SIZE) || 1;
+
+      const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
+      const pageSize = isPassageSection ? 10 : 15;
+      const totalPages = Math.ceil(totalQuestions / pageSize) || 1;
       if (currentPage > totalPages) currentPage = totalPages;
 
-      const startIndex = (currentPage - 1) * PAGE_SIZE;
-      const endIndex = Math.min(startIndex + PAGE_SIZE, totalQuestions);
+      const startIndex = (currentPage - 1) * pageSize;
+      const endIndex = Math.min(startIndex + pageSize, totalQuestions);
       const pageQuestions = filtered.slice(startIndex, endIndex);
 
       let answeredCount = 0;
@@ -1107,7 +1410,28 @@ html_template = '''<!DOCTYPE html>
         }
       }
 
-      // Render Questions Container
+      // Handle Passage Selector Bar visibility
+      const passageBar = document.getElementById('passageSelectorBar');
+      if (passageBar) {
+        if (isPassageSection && currentMode !== 'wrong') {
+          passageBar.classList.remove('hidden');
+          // Highlight current passage tab
+          for (let i = 1; i <= 5; i++) {
+            const btn = document.getElementById(`passage_subtab_${i}`);
+            if (btn) {
+              if (i === currentPage) {
+                btn.className = 'px-3 py-1.5 rounded-xl text-xs font-bold transition-all border border-rose-600 bg-rose-600 text-white shadow-sm flex-shrink-0 active-passage-tab';
+              } else {
+                btn.className = 'px-3 py-1.5 rounded-xl text-xs font-bold transition-all border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0 hover:bg-slate-100 dark:hover:bg-slate-700';
+              }
+            }
+          }
+        } else {
+          passageBar.classList.add('hidden');
+        }
+      }
+
+      // Render Questions Container with Grouped Passages
       const container = document.getElementById('questionsContainer');
       if (pageQuestions.length === 0) {
         container.innerHTML = `
@@ -1118,192 +1442,91 @@ html_template = '''<!DOCTYPE html>
           </div>
         `;
       } else {
-        container.innerHTML = pageQuestions.map((q, idx) => {
-          const userChoice = userAnswers[q.id];
-          const hasAnswered = !!userChoice;
-          const isCorrect = userChoice === q.correctAnswer;
-          const choices = shuffledChoicesMap[q.id] || [];
+        const displayGroups = groupQuestionsForDisplay(pageQuestions);
 
-          const showAnswerDetail = (currentMode === 'study' && hasAnswered) || (currentMode === 'exam' && examSubmitted);
-          const correctText = q.options[q.correctAnswer] || '';
-          const userChoiceText = userChoice ? (q.options[userChoice] || '') : '';
-          const specificWrongReason = userChoice ? getWrongReason(q, userChoice) : '';
+        container.innerHTML = displayGroups.map(item => {
+          if (!item.isPassage) {
+            return renderSingleQuestionCard(item.question, false);
+          }
 
-          const isCloze = q.part === 'CLOZE' || (q.qNum >= 31 && q.qNum <= 40);
-          const focusSentence = isCloze ? extractFocusSentence(q.passage, q.qNum) : "";
-          const formattedPassage = highlightPassageGaps(q.passage, q.qNum);
+          // Passage Group: 1 Single Passage at the top, All Questions Underneath!
+          const group = item;
+          const isCloze = group.part === 'CLOZE';
+          let groupAnswered = 0;
+          group.questions.forEach(q => { if (userAnswers[q.id]) groupAnswered++; });
 
           return `
-            <div id="card_${q.id}" class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm transition-all flex flex-col">
+            <div class="passage-block bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-6 border-2 border-brand-200 dark:border-brand-900/70 shadow-sm flex flex-col gap-4">
               
-              <!-- Header info -->
-              <div class="flex items-center justify-between gap-2 mb-2.5">
-                <div class="flex items-center gap-2">
-                  <span class="w-7 h-7 rounded-lg bg-brand-50 dark:bg-brand-950/70 border border-brand-200 dark:border-brand-800 flex items-center justify-center font-mono font-bold text-brand-600 dark:text-brand-400 text-xs">
-                    ${q.qNum}
-                  </span>
-                  <span class="badge-pill bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-                    Đề ${q.exam} • ${q.partName || q.part}
-                  </span>
+              <!-- Header of the passage block -->
+              <div class="flex items-center justify-between flex-wrap gap-2.5 pb-3 border-b border-slate-100 dark:border-slate-800">
+                <div class="flex items-center gap-2.5">
+                  <div class="w-10 h-10 rounded-2xl bg-gradient-to-tr from-brand-600 to-indigo-600 flex items-center justify-center text-white text-lg font-black shadow-md shadow-brand-500/20">
+                    ${isCloze ? '📕' : '📖'}
+                  </div>
+                  <div>
+                    <span class="badge-pill bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 font-bold text-[10px]">
+                      ĐỀ ${group.exam} • ${isCloze ? 'ĐIỀN TỪ (CLOZE TEST)' : 'ĐỌC HIỂU (READING)'}
+                    </span>
+                    <h3 class="text-base sm:text-lg font-black text-slate-900 dark:text-white mt-0.5">
+                      ${isCloze ? `Đoạn Văn Điền Từ: Câu ${group.questions[0].qNum} - ${group.questions[group.questions.length-1].qNum} (Đề ${group.exam})` : `Đoạn Văn Đọc Hiểu: Câu ${group.questions[0].qNum} - ${group.questions[group.questions.length-1].qNum} (Đề ${group.exam})`}
+                    </h3>
+                  </div>
                 </div>
-                ${q.explanation?.topic ? `
-                  <span class="text-[10px] font-bold text-brand-700 dark:text-brand-300 bg-brand-50 dark:bg-brand-950/60 px-2.5 py-1 rounded-lg border border-brand-200/80 dark:border-brand-800">
-                    ${q.explanation.topic}
+                
+                <div class="flex items-center gap-2">
+                  <span class="text-xs font-semibold text-slate-500">
+                    Đã làm: <strong class="text-brand-600 dark:text-brand-400 font-bold">${groupAnswered}/${group.questions.length}</strong> câu
                   </span>
-                ` : ''}
+                  <button onclick="togglePassageSticky('${group.id}')" id="stickyBtn_${group.id}" class="px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" title="Ghim bài đọc khi cuộn">
+                    📌 Ghim
+                  </button>
+                </div>
               </div>
 
-              <!-- FOCUS SENTENCE BANNER: Instant Clue for Cloze (NHÌN TRƯỚC NGÓ SAU 3S) -->
-              ${focusSentence ? `
-                <div class="mb-3.5 p-3.5 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-950/40 dark:to-orange-950/30 border-2 border-amber-300 dark:border-amber-700/80 rounded-2xl shadow-sm flex flex-col gap-1.5">
-                  <div class="flex items-center justify-between">
-                    <div class="text-[11px] font-black uppercase tracking-wider text-amber-900 dark:text-amber-300 flex items-center gap-1.5">
-                      <span class="text-base">🎯</span> CÂU VĂN CHỨA CHỖ TRỐNG CẦN ĐIỀN:
-                    </div>
-                    <span class="badge-pill bg-amber-200 text-amber-900 dark:bg-amber-800 dark:text-amber-100 text-[9px] font-mono font-bold">Vị trí (${q.qNum})</span>
-                  </div>
-                  <div class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 leading-relaxed font-sans pl-1">
-                    "${focusSentence.replace(new RegExp(`\\(${q.qNum}\\)\\s*_{2,}`, 'g'), `<mark class="bg-amber-400 text-amber-950 px-2.5 py-1 rounded-xl font-black shadow-sm ring-2 ring-amber-500 inline-block my-0.5">👉 (${q.qNum}) [ _____ ? _____ ] 👈</mark>`)}"
-                  </div>
-                </div>
-              ` : ''}
-
-              <!-- FULL PASSAGE ACCORDION (Collapsible / Expandable) -->
-              ${q.passage ? `
-                <div class="mb-3.5 bg-slate-50 dark:bg-slate-950/60 rounded-2xl border border-slate-200/90 dark:border-slate-800 overflow-hidden">
-                  <button onclick="togglePassageView('${q.id}')" class="w-full px-3.5 py-2.5 bg-slate-100/70 dark:bg-slate-900 flex items-center justify-between text-left text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors">
-                    <span class="flex items-center gap-1.5">
-                      <span>📄</span> Toàn bộ đoạn văn bài đọc (Chỗ trống (${q.qNum}) được highlight)
-                    </span>
-                    <span id="passageToggleIcon_${q.id}" class="text-[11px] text-brand-600 dark:text-brand-400 font-bold">Thu gọn ▲</span>
-                  </button>
-                  <div id="passageContent_${q.id}" class="p-3.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-sans max-h-52 overflow-y-auto whitespace-pre-line border-t border-slate-200/60 dark:border-slate-800">
-                    ${formattedPassage}
-                  </div>
-                </div>
-              ` : ''}
-
-              <!-- Question text -->
-              <h4 class="text-sm font-semibold text-slate-900 dark:text-white leading-relaxed mb-3.5">
-                ${isCloze ? `Chọn từ thích hợp điền vào vị trí <strong class="text-amber-600 dark:text-amber-400 font-mono text-base font-black">(${q.qNum})</strong>:` : q.question}
-              </h4>
-
-              <!-- Options Grid (Clean, Touch-Friendly, No inline meaning) -->
-              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 sm:gap-2.5">
-                ${choices.map(c => {
-                  let btnStyle = "border-slate-200 dark:border-slate-800 hover:border-brand-400 dark:hover:border-brand-600 bg-slate-50/70 dark:bg-slate-950/50 text-slate-700 dark:text-slate-200 active:bg-slate-100 dark:active:bg-slate-800";
-                  let badgeStyle = "bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300";
-                  let statusTag = "";
-
-                  if (hasAnswered) {
+              <!-- Quick jump pill row to all questions in this passage -->
+              <div class="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-1 -mx-2 px-2 sm:mx-0 sm:px-0">
+                <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider flex-shrink-0 mr-1">Nhảy tới câu:</span>
+                ${group.questions.map(q => {
+                  const userChoice = userAnswers[q.id];
+                  let pillStyle = "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700";
+                  if (userChoice) {
                     if (currentMode === 'study' || (currentMode === 'exam' && examSubmitted)) {
-                      if (c.originalKey === q.correctAnswer) {
-                        btnStyle = "border-emerald-500 bg-emerald-50 dark:bg-emerald-950/40 text-emerald-900 dark:text-emerald-200 font-bold ring-2 ring-emerald-500 shadow-sm";
-                        badgeStyle = "bg-emerald-600 text-white border-emerald-600";
-                        statusTag = `<span class="badge-pill bg-emerald-200 text-emerald-900 dark:bg-emerald-800 dark:text-emerald-100 text-[10px] ml-auto">✔ ĐÚNG</span>`;
-                      } else if (userChoice === c.originalKey && !isCorrect) {
-                        btnStyle = "border-rose-500 bg-rose-50 dark:bg-rose-950/40 text-rose-900 dark:text-rose-200 ring-2 ring-rose-500 shadow-sm";
-                        badgeStyle = "bg-rose-600 text-white border-rose-600";
-                        statusTag = `<span class="badge-pill bg-rose-200 text-rose-900 dark:bg-rose-800 dark:text-rose-100 text-[10px] ml-auto">❌ ĐÃ CHỌN</span>`;
-                      }
-                    } else if (currentMode === 'exam' && !examSubmitted) {
-                      if (userChoice === c.originalKey) {
-                        btnStyle = "border-brand-500 bg-brand-50 dark:bg-brand-950/40 text-brand-900 dark:text-brand-200 font-bold ring-2 ring-brand-500";
-                        badgeStyle = "bg-brand-600 text-white border-brand-600";
-                      }
+                      pillStyle = userChoice === q.correctAnswer ? "bg-emerald-500 text-white font-bold border-emerald-600 shadow-sm" : "bg-rose-500 text-white font-bold border-rose-600 shadow-sm";
+                    } else {
+                      pillStyle = "bg-brand-600 text-white font-bold border-brand-700 shadow-sm";
                     }
                   }
-
                   return `
-                    <button onclick="selectAnswer('${q.id}', '${c.originalKey}')" class="w-full text-left p-3 rounded-xl border text-xs transition-all flex items-start gap-2.5 min-h-[46px] ${btnStyle}">
-                      <span class="w-5 h-5 rounded-md border flex items-center justify-center font-bold font-mono text-[11px] flex-shrink-0 ${badgeStyle}">
-                        ${c.displayKey}
-                      </span>
-                      <span class="flex-1 leading-snug pt-0.5 font-medium">${c.text}</span>
-                      ${statusTag}
+                    <button onclick="scrollToQuestion('${q.id}')" class="px-2.5 py-1 rounded-xl border text-xs font-mono font-bold transition-all flex-shrink-0 hover:scale-105 active:scale-95 ${pillStyle}">
+                      Câu ${q.qNum}
                     </button>
                   `;
                 }).join('')}
               </div>
 
-              <!-- INSTANT FEEDBACK BANNER (WHY WRONG / WHY RIGHT) -->
-              ${showAnswerDetail ? `
-                <div id="feedback_${q.id}" class="mt-3.5">
-                  ${!isCorrect ? `
-                    <div class="p-3.5 bg-rose-50/95 dark:bg-rose-950/50 border-2 border-rose-400 dark:border-rose-800 rounded-2xl shadow-sm flex flex-col gap-2">
-                      <div class="flex items-center gap-1.5 text-rose-700 dark:text-rose-300 font-black text-xs uppercase tracking-wide">
-                        <span class="text-sm">❌</span> BẠN VỪA CHỌN: [${userChoice}] "${userChoiceText}" — TẠI SAO SAI?
-                      </div>
-                      <p class="text-xs text-rose-900 dark:text-rose-200 font-semibold leading-relaxed pl-5 border-l-2 border-rose-300 dark:border-rose-700 ml-1 whitespace-pre-line">
-                        ${specificWrongReason}
-                      </p>
-                      <div class="mt-0.5 pt-2 border-t border-rose-200/80 dark:border-rose-900/60 flex items-start gap-1.5 text-xs font-bold text-emerald-800 dark:text-emerald-300 pl-1">
-                        <span class="text-sm">👉</span>
-                        <div>
-                          <span>ĐÁP ÁN ĐÚNG PHẢI LÀ: </span>
-                          <span class="underline decoration-2">[${q.correctAnswer}] "${correctText}"</span>
-                          <span class="font-normal text-slate-600 dark:text-slate-300"> — ${q.explanation?.why || ''}</span>
-                        </div>
-                      </div>
-                    </div>
-                  ` : `
-                    <div class="p-3.5 bg-emerald-50/95 dark:bg-emerald-950/50 border-2 border-emerald-400 dark:border-emerald-800 rounded-2xl shadow-sm flex flex-col gap-1.5">
-                      <div class="flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 font-black text-xs uppercase tracking-wide">
-                        <span class="text-sm">🎉</span> CHÍNH XÁC! BẠN ĐÃ CHỌN ĐÚNG: [${q.correctAnswer}] "${correctText}"
-                      </div>
-                      <p class="text-xs text-emerald-900 dark:text-emerald-200 font-medium leading-relaxed pl-5">
-                        ${q.explanation?.why || 'Lựa chọn hoàn toàn chính xác.'}
-                      </p>
-                    </div>
-                  `}
+              <!-- The Single Passage Content with Interactive Blanks (DUY NHẤT 1 BÀI VĂN Ở ĐÂY) -->
+              <div id="passageBox_${group.id}" class="bg-slate-50/90 dark:bg-slate-950/80 p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 text-xs sm:text-sm text-slate-800 dark:text-slate-100 leading-loose font-sans transition-all">
+                <div class="flex items-center justify-between mb-2 pb-2 border-b border-slate-200/60 dark:border-slate-800/80 text-[11px] font-bold text-slate-400">
+                  <span>📄 ĐOẠN VĂN BÀI ĐỌC (Bấm vào các số để nhảy đến câu hỏi tương ứng):</span>
+                  <span class="text-[10px] text-brand-600 dark:text-brand-400 font-semibold">💡 Chỗ trống tự điền đáp án khi bạn chọn!</span>
+                </div>
+                <div class="whitespace-pre-line text-xs sm:text-sm leading-loose">
+                  ${formatInteractivePassage(group.passage, group.questions)}
+                </div>
+              </div>
+
+              <!-- All Questions Underneath the Passage (TẤT CẢ CÂU HỎI BÊN DƯỚI) -->
+              <div class="flex flex-col gap-4 mt-2">
+                <div class="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
+                  <span class="text-xs font-black uppercase tracking-wider text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
+                    <span>✏️</span> TẤT CẢ ${group.questions.length} CÂU HỎI CỦA BÀI ĐỌC NÀY:
+                  </span>
+                  <span class="text-[11px] text-slate-400">Làm lần lượt từng câu bên dưới</span>
                 </div>
 
-                <!-- COMPREHENSIVE STUDY BOX (Sentence Translation + Choice Breakdown + 3s Pass Tip) -->
-                <div class="mt-3.5 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex flex-col gap-3">
-                  
-                  <!-- 1. DỊCH NGUYÊN VĂN CẢ CÂU HOÀN CHỈNH -->
-                  <div class="bg-indigo-50/80 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-900/60 rounded-xl p-3 text-xs shadow-sm">
-                    <div class="font-bold text-indigo-950 dark:text-indigo-200 flex items-center gap-1 mb-1 text-[12px]">
-                      <span>🇻🇳</span> ${isCloze ? 'DỊCH NGHĨA CÂU VĂN CHỨA CHỖ TRỐNG:' : 'DỊCH NGUYÊN VĂN TOÀN BỘ CÂU:'}
-                    </div>
-                    <p class="text-indigo-900 dark:text-indigo-100 leading-relaxed font-semibold text-xs">
-                      "${q.explanation?.translation || 'Bản dịch đang được cập nhật.'}"
-                    </p>
-                  </div>
-
-                  <!-- 2. NGHĨA CỦA CẢ 4 PHƯƠNG ÁN A, B, C, D -->
-                  <div class="bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 rounded-xl p-3 text-xs">
-                    <div class="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1 mb-2">
-                      <span>📚</span> ${q.part === 'TRANSFORMATION' ? 'DỊCH & GIẢI THÍCH TỪNG ĐÁP ÁN A, B, C, D:' : 'NGHĨA CHI TIẾT CỦA CẢ 4 ĐÁP ÁN:'}
-                    </div>
-                    <div class="grid grid-cols-1 ${q.part === 'TRANSFORMATION' ? '' : 'sm:grid-cols-2'} gap-1.5 text-xs">
-                      ${choices.map(c => {
-                        const isAns = c.originalKey === q.correctAnswer;
-                        const boxBorder = isAns
-                          ? 'border-emerald-300 dark:border-emerald-800 bg-emerald-50/60 dark:bg-emerald-950/20'
-                          : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800';
-                        return `
-                          <div class="${boxBorder} p-2.5 rounded-lg border">
-                            <strong class="font-mono ${isAns ? 'text-emerald-700 dark:text-emerald-400' : 'text-brand-600 dark:text-brand-400'}">${c.displayKey}. ${c.text}:</strong>
-                            <span class="text-slate-700 dark:text-slate-300 ml-1 font-medium">${q.choice_breakdown?.[c.originalKey] || ''}</span>
-                          </div>
-                        `;
-                      }).join('')}
-                    </div>
-                  </div>
-
-                  <!-- 3. MẸO 3S QUA MÔN (DẤU HIỆU NHẬN BIẾT NHANH) -->
-                  <div class="bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-700/60 rounded-xl p-3 text-xs shadow-sm">
-                    <div class="font-black text-amber-900 dark:text-amber-200 flex items-center gap-1.5 mb-1 tracking-wide">
-                      <span class="text-sm">⚡</span> ${q.explanation?.tip ? q.explanation.tip.split(':')[0] : 'MẸO QUA MÔN 3s'}
-                    </div>
-                    <p class="text-amber-800 dark:text-amber-200 font-bold leading-relaxed whitespace-pre-line">
-                      ${q.explanation?.tip ? (q.explanation.tip.includes(':') ? q.explanation.tip.slice(q.explanation.tip.indexOf(':') + 1).trim() : q.explanation.tip) : 'Xác định từ khóa trước và sau chỗ trống để chọn nhanh!'}
-                    </p>
-                  </div>
-
-                </div>
-              ` : ''}
+                ${group.questions.map(q => renderSingleQuestionCard(q, true)).join('')}
+              </div>
 
             </div>
           `;
@@ -1311,7 +1534,8 @@ html_template = '''<!DOCTYPE html>
       }
 
       // Pagination update
-      document.getElementById('pageInfo').textContent = `Trang ${currentPage} / ${totalPages}`;
+      const pageInfoText = isPassageSection ? `Bài đọc ${currentPage} / ${totalPages} (Đề ${currentPage})` : `Trang ${currentPage} / ${totalPages}`;
+      document.getElementById('pageInfo').textContent = pageInfoText;
       document.getElementById('prevPageBtn').disabled = currentPage <= 1;
       document.getElementById('nextPageBtn').disabled = currentPage >= totalPages;
 
@@ -1711,4 +1935,4 @@ out_html_path = os.path.join(BASE_DIR, 'index.html')
 with open(out_html_path, 'w', encoding='utf-8') as f:
     f.write(html_template)
 
-print('Updated index.html with ENHANCED CLOZE UI & TIPS! Size:', os.path.getsize(out_html_path))
+print('Updated index.html with GROUPED PASSAGE VIEW! Size:', os.path.getsize(out_html_path))

@@ -154,18 +154,53 @@
       </div>
 
       <!-- TIMER STRIP (Exam Mode) -->
-      <div id="examBar" class="hidden mt-2 pt-2 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between flex-wrap gap-2">
-        <div class="flex items-center gap-3">
-          <div class="flex items-center gap-1.5 text-rose-600 dark:text-rose-400 font-mono font-bold text-base bg-rose-50 dark:bg-rose-950/40 px-2.5 py-1 rounded-lg border border-rose-200 dark:border-rose-900/50">
-            <span>⏳</span> <span id="timerText">60:00</span>
+      <div id="examBar" class="hidden mt-2 pt-2.5 border-t border-slate-200 dark:border-slate-800 flex flex-col gap-2.5">
+        <div class="flex items-center justify-between flex-wrap gap-2">
+          <!-- Timer & Status -->
+          <div class="flex items-center gap-3">
+            <div class="flex items-center gap-1.5 text-rose-600 dark:text-rose-400 font-mono font-bold text-base bg-rose-50 dark:bg-rose-950/40 px-3 py-1 rounded-xl border border-rose-200 dark:border-rose-900/50 shadow-sm">
+              <span>⏳</span> <span id="timerText">60:00</span>
+            </div>
+            <div class="text-xs text-slate-600 dark:text-slate-300 font-semibold">
+              Đã làm: <span id="examAnsweredCount" class="font-bold text-slate-900 dark:text-white">0</span>/<span id="examTotalCount">50</span> câu
+            </div>
           </div>
-          <div class="text-[11px] text-slate-500 dark:text-slate-400">
-            Đã làm: <span id="examAnsweredCount" class="font-bold text-slate-800 dark:text-white">0</span>/<span id="examTotalCount">50</span>
+
+          <!-- Actions -->
+          <div class="flex items-center gap-2">
+            <button onclick="restartCurrentExam()" class="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 font-bold text-xs rounded-xl transition-all flex items-center gap-1 shadow-sm active:scale-95" title="Xóa toàn bộ bài làm và làm lại đề thi này từ đầu không có đáp án sẵn">
+              <span>🔄</span> Thi Lại Đề Này
+            </button>
+            <button onclick="submitExam()" class="px-4 py-1.5 bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-bold text-xs rounded-xl shadow-md hover:from-emerald-700 hover:to-teal-700 transition-all flex items-center gap-1 active:scale-95">
+              <span>🚀</span> Nộp Bài
+            </button>
           </div>
         </div>
-        <button onclick="submitExam()" class="px-3.5 py-1.5 bg-gradient-to-r from-emerald-600 to-teal-600 text-white font-bold text-xs rounded-lg shadow hover:from-emerald-700 hover:to-teal-700 transition-all flex items-center gap-1">
-          <span>🚀</span> Nộp Bài
-        </button>
+
+        <!-- Exam Target Selector Pills (Đề 1 -> Đề 5 & Đề Trộn Tổng Hợp) -->
+        <div class="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5 -mx-1 px-1">
+          <span class="text-[11px] font-bold text-slate-400 uppercase tracking-wider flex-shrink-0 mr-1 flex items-center gap-1">
+            <span>📝</span> CHỌN ĐỀ THI:
+          </span>
+          <button onclick="switchExamTarget(1)" id="exam_tab_1" class="px-3 py-1 rounded-xl text-xs font-bold border transition-all flex-shrink-0">
+            Đề 1
+          </button>
+          <button onclick="switchExamTarget(2)" id="exam_tab_2" class="px-3 py-1 rounded-xl text-xs font-bold border transition-all flex-shrink-0">
+            Đề 2
+          </button>
+          <button onclick="switchExamTarget(3)" id="exam_tab_3" class="px-3 py-1 rounded-xl text-xs font-bold border transition-all flex-shrink-0">
+            Đề 3
+          </button>
+          <button onclick="switchExamTarget(4)" id="exam_tab_4" class="px-3 py-1 rounded-xl text-xs font-bold border transition-all flex-shrink-0">
+            Đề 4
+          </button>
+          <button onclick="switchExamTarget(5)" id="exam_tab_5" class="px-3 py-1 rounded-xl text-xs font-bold border transition-all flex-shrink-0">
+            Đề 5
+          </button>
+          <button onclick="switchExamTarget('mixed')" id="exam_tab_mixed" class="px-3.5 py-1 rounded-xl text-xs font-black border transition-all flex-shrink-0 flex items-center gap-1 shadow-sm">
+            <span>🎲</span> Đề Trộn Tổng Hợp (5 Đề)
+          </button>
+        </div>
       </div>
 
     </div>
@@ -298,12 +333,17 @@
           <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-indigo-200" id="viewSubTitle">CHẾ ĐỘ LUYỆN THEO ĐỀ</div>
           <h2 class="text-base sm:text-lg font-black leading-snug" id="viewMainTitle">ĐỀ ÔN TẬP 1 (50 CÂU CHUẨN ĐỀ THI)</h2>
         </div>
-        <div class="flex items-center gap-2.5 text-xs bg-white/10 px-3 py-1 rounded-xl border border-white/20">
-          <div><strong id="statAnswered">0</strong>/<strong id="statTotal">50</strong></div>
-          <div>•</div>
-          <div class="text-emerald-300 font-bold">✔ <span id="statCorrect">0</span></div>
-          <div>•</div>
-          <div class="text-rose-300 font-bold">✖ <span id="statWrong">0</span></div>
+        <div class="flex items-center gap-2 flex-wrap">
+          <div class="flex items-center gap-2.5 text-xs bg-white/10 px-3 py-1 rounded-xl border border-white/20">
+            <div><strong id="statAnswered">0</strong>/<strong id="statTotal">50</strong></div>
+            <div>•</div>
+            <div class="text-emerald-300 font-bold">✔ <span id="statCorrect">0</span></div>
+            <div>•</div>
+            <div class="text-rose-300 font-bold">✖ <span id="statWrong">0</span></div>
+          </div>
+          <button id="resetViewBtn" onclick="resetCurrentViewQuestions()" class="px-3 py-1 bg-white/20 hover:bg-white/30 active:bg-white/40 text-white rounded-xl text-xs font-bold transition-all flex items-center gap-1 shadow-sm border border-white/30 flex-shrink-0" title="Xóa các đáp án đã chọn trong đề này để làm lại từ đầu không có đáp án sẵn">
+            <span>🔄</span> Làm lại đề này (Xóa chọn)
+          </button>
         </div>
       </div>
 
@@ -764,6 +804,9 @@
     // Application State
     let questionsData = [];
     let userAnswers = {};
+    let examAnswers = {}; // Independent session for Timed Exam (Never pre-filled)
+    let currentExamTarget = 1; // 1, 2, 3, 4, 5, or 'mixed'
+    let mixedExamQuestions = []; // Cached questions for Mixed Exam
     let questionStats = {}; // { [qId]: { wrongCount: 0, correctCount: 0, totalAttempts: 0, lastResult: 'correct'|'wrong', lastAnswered: string } }
     let mistakes = new Set();
     let currentMode = 'study'; // 'study' | 'exam' | 'wrong' | 'tips'
@@ -905,7 +948,7 @@
       let formatted = passage;
 
       groupQuestions.forEach(q => {
-        const userChoice = userAnswers[q.id];
+        const userChoice = currentMode === 'exam' ? examAnswers[q.id] : userAnswers[q.id];
         let buttonHtml = "";
 
         if (!userChoice) {
@@ -1019,11 +1062,36 @@
 
     function startExam() {
       examSubmitted = false;
-      userAnswers = {};
+      examAnswers = {}; // Fresh session, 0 pre-filled answers
       examSecondsRemaining = 60 * 60;
+      currentPage = 1;
       document.getElementById('examResultBanner').classList.add('hidden');
       clearInterval(examTimerInterval);
-      
+
+      if (currentExamTarget === 'mixed') {
+        mixedExamQuestions = generateRandomMixedExam();
+      }
+
+      // Update exam selector pill styles
+      for (let i = 1; i <= 5; i++) {
+        const btn = document.getElementById(`exam_tab_${i}`);
+        if (btn) {
+          if (currentExamTarget === i) {
+            btn.className = 'px-3 py-1 rounded-xl text-xs font-bold border border-brand-600 bg-brand-600 text-white shadow-sm flex-shrink-0';
+          } else {
+            btn.className = 'px-3 py-1 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-700 flex-shrink-0';
+          }
+        }
+      }
+      const mixedBtn = document.getElementById('exam_tab_mixed');
+      if (mixedBtn) {
+        if (currentExamTarget === 'mixed') {
+          mixedBtn.className = 'px-3.5 py-1 rounded-xl text-xs font-black border border-purple-600 bg-gradient-to-r from-purple-600 to-indigo-600 text-white shadow-md flex-shrink-0 flex items-center gap-1';
+        } else {
+          mixedBtn.className = 'px-3.5 py-1 rounded-xl text-xs font-black border border-purple-300 dark:border-purple-800 bg-purple-50 dark:bg-purple-950/40 text-purple-700 dark:text-purple-300 hover:bg-purple-100 dark:hover:bg-purple-900/40 flex-shrink-0 flex items-center gap-1';
+        }
+      }
+
       examTimerInterval = setInterval(() => {
         examSecondsRemaining--;
         if (examSecondsRemaining <= 0) {
@@ -1036,6 +1104,9 @@
             `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`;
         }
       }, 1000);
+
+      renderApp();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
     function submitExam() {
@@ -1046,13 +1117,19 @@
       const filtered = getFilteredQuestions();
       let correct = 0;
       filtered.forEach(q => {
-        if (userAnswers[q.id] === q.correctAnswer) {
+        if (examAnswers[q.id] === q.correctAnswer) {
           correct++;
         } else {
           mistakes.add(q.id);
+          if (!questionStats[q.id]) {
+            questionStats[q.id] = { wrongCount: 0, correctCount: 0, totalAttempts: 0 };
+          }
+          questionStats[q.id].wrongCount = (questionStats[q.id].wrongCount || 0) + 1;
+          questionStats[q.id].totalAttempts = (questionStats[q.id].totalAttempts || 0) + 1;
+          questionStats[q.id].lastResult = 'wrong';
         }
       });
-      saveMistakes();
+      saveUserData();
       updateMistakesBadge();
 
       const total = filtered.length;
@@ -1129,7 +1206,133 @@
       window.scrollTo({ top: 120, behavior: 'smooth' });
     }
 
+    
+    // ==========================================
+    // EXAM MODE & MIXED EXAM GENERATOR
+    // ==========================================
+    function generateRandomMixedExam() {
+      // Helper to pick N random items from an array
+      function pickRandomN(array, n) {
+        const shuffled = [...array].sort(() => 0.5 - Math.random());
+        return shuffled.slice(0, n);
+      }
+
+      const vocabPool = questionsData.filter(q => q.part === 'VOCABULARY');
+      const grammarPool = questionsData.filter(q => q.part === 'GRAMMAR');
+      const transPool = questionsData.filter(q => q.part === 'TRANSFORMATION');
+
+      const chosenVocab = pickRandomN(vocabPool, 10);
+      const chosenGrammar = pickRandomN(grammarPool, 10);
+      const chosenTrans = pickRandomN(transPool, 10);
+
+      // Pick 1 random exam (1 to 5) for Cloze Test intact
+      const randomClozeExam = Math.floor(Math.random() * 5) + 1;
+      const chosenCloze = questionsData.filter(q => q.exam === randomClozeExam && q.part === 'CLOZE');
+      chosenCloze.sort((a, b) => a.qNum - b.qNum);
+
+      // Pick 1 random exam (1 to 5) for Reading Comprehension intact
+      const randomReadingExam = Math.floor(Math.random() * 5) + 1;
+      const chosenReading = questionsData.filter(q => q.exam === randomReadingExam && q.part === 'READING');
+      chosenReading.sort((a, b) => a.qNum - b.qNum);
+
+      const mixedList = [];
+
+      // Q1 - 10: Từ Vựng
+      chosenVocab.forEach((q, idx) => {
+        mixedList.push({
+          ...q,
+          displayNum: idx + 1,
+          partName: "Từ Vựng (Tổng hợp 5 đề)"
+        });
+      });
+
+      // Q11 - 20: Ngữ Pháp
+      chosenGrammar.forEach((q, idx) => {
+        mixedList.push({
+          ...q,
+          displayNum: 10 + idx + 1,
+          partName: "Ngữ Pháp (Tổng hợp 5 đề)"
+        });
+      });
+
+      // Q21 - 30: Viết Lại Câu
+      chosenTrans.forEach((q, idx) => {
+        mixedList.push({
+          ...q,
+          displayNum: 20 + idx + 1,
+          partName: "Viết Lại Câu (Tổng hợp 5 đề)"
+        });
+      });
+
+      // Q31 - 40: Điền Từ (Trọn vẹn 1 bài đọc của 1 đề)
+      chosenCloze.forEach((q, idx) => {
+        mixedList.push({
+          ...q,
+          displayNum: 30 + idx + 1,
+          partName: `Điền Từ (Trọn vẹn Bài đọc Đề ${randomClozeExam})`
+        });
+      });
+
+      // Q41 - 50: Đọc Hiểu (Trọn vẹn 1 bài đọc của 1 đề)
+      chosenReading.forEach((q, idx) => {
+        mixedList.push({
+          ...q,
+          displayNum: 40 + idx + 1,
+          partName: `Đọc Hiểu (Trọn vẹn Bài đọc Đề ${randomReadingExam})`
+        });
+      });
+
+      return mixedList;
+    }
+
+    function resetCurrentViewQuestions() {
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) return;
+
+      let targetName = currentCatType === 'exam' ? `Đề ${currentCatValue}` : 'danh sách này';
+      if (!confirm(`Bạn có muốn xóa toàn bộ đáp án đã chọn của ${targetName} (${filtered.length} câu) để làm lại từ đầu không có đáp án sẵn không?
+(Số lần sai tích lũy trong Sổ Lỗi Sai vẫn được giữ nguyên an toàn).`)) {
+        return;
+      }
+
+      filtered.forEach(q => {
+        delete userAnswers[q.id];
+      });
+      saveUserData();
+      currentPage = 1;
+      renderApp();
+      alert(`Đã làm mới ${filtered.length} câu của ${targetName}! Bây giờ bạn có thể làm lại mà không có đáp án sẵn.`);
+    }
+
+    function switchExamTarget(target) {
+      if (currentMode === 'exam' && !examSubmitted && Object.keys(examAnswers).length > 0) {
+        if (!confirm('Bạn đang làm bài thi. Bạn có muốn đổi sang đề khác và làm lại từ đầu không?')) {
+          return;
+        }
+      }
+      currentExamTarget = target;
+      startExam();
+    }
+
+    function restartCurrentExam() {
+      if (confirm(`Bạn có chắc chắn muốn làm lại đề thi này từ đầu không?
+Toàn bộ đáp án đã chọn sẽ được làm mới và đồng hồ đếm ngược sẽ quay lại 60:00.`)) {
+        startExam();
+      }
+    }
+
     function getFilteredQuestions() {
+      if (currentMode === 'exam') {
+        if (currentExamTarget === 'mixed') {
+          return mixedExamQuestions;
+        } else {
+          const examNum = parseInt(currentExamTarget, 10) || 1;
+          const list = questionsData.filter(q => q.exam === examNum);
+          list.sort((a, b) => a.qNum - b.qNum);
+          return list;
+        }
+      }
+
       let list = [...questionsData];
 
       if (currentMode === 'wrong') {
@@ -1192,7 +1395,12 @@
     }
 
     function selectAnswer(qId, chosenOriginalKey) {
-      if (currentMode === 'exam' && examSubmitted) return;
+      if (currentMode === 'exam') {
+        if (examSubmitted) return;
+        examAnswers[qId] = chosenOriginalKey;
+        renderApp();
+        return;
+      }
 
       userAnswers[qId] = chosenOriginalKey;
       const q = questionsData.find(item => item.id === qId);
@@ -1288,7 +1496,7 @@
 
       const filtered = getFilteredQuestions();
       const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
-      const pageSize = isPassageSection ? 10 : 15;
+      const pageSize = isPassageSection || currentMode === 'exam' ? 10 : 15;
 
       const idx = filtered.findIndex(q => q.id === qId);
       if (idx !== -1) {
@@ -1321,7 +1529,7 @@
     function changePage(delta) {
       const filtered = getFilteredQuestions();
       const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
-      const pageSize = isPassageSection ? 10 : 15;
+      const pageSize = isPassageSection || currentMode === 'exam' ? 10 : 15;
       const totalPages = Math.ceil(filtered.length / pageSize) || 1;
       currentPage = Math.max(1, Math.min(totalPages, currentPage + delta));
       renderApp();
@@ -1369,7 +1577,7 @@
     }
 
     function renderSingleQuestionCard(q, isInsidePassageBlock) {
-      const userChoice = userAnswers[q.id];
+      const userChoice = currentMode === 'exam' ? examAnswers[q.id] : userAnswers[q.id];
       const hasAnswered = !!userChoice;
       const isCorrect = userChoice === q.correctAnswer;
       const choices = shuffledChoicesMap[q.id] || [];
@@ -1587,7 +1795,7 @@
       const totalQuestions = filtered.length;
 
       const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
-      const pageSize = isPassageSection ? 10 : 15;
+      const pageSize = isPassageSection || currentMode === 'exam' ? 10 : 15;
       const totalPages = Math.ceil(totalQuestions / pageSize) || 1;
       if (currentPage > totalPages) currentPage = totalPages;
 
@@ -1599,12 +1807,19 @@
       let correctCount = 0;
       let wrongCount = 0;
       filtered.forEach(q => {
-        if (userAnswers[q.id]) {
+        const choice = currentMode === 'exam' ? examAnswers[q.id] : userAnswers[q.id];
+        if (choice) {
           answeredCount++;
-          if (userAnswers[q.id] === q.correctAnswer) correctCount++;
+          if (choice === q.correctAnswer) correctCount++;
           else wrongCount++;
         }
       });
+
+      // Update Exam Bar counters
+      const examAnsweredEl = document.getElementById('examAnsweredCount');
+      if (examAnsweredEl) examAnsweredEl.textContent = currentMode === 'exam' ? Object.keys(examAnswers).length : answeredCount;
+      const examTotalEl = document.getElementById('examTotalCount');
+      if (examTotalEl) examTotalEl.textContent = totalQuestions;
 
       document.getElementById('statAnswered').textContent = answeredCount;
       document.getElementById('statTotal').textContent = totalQuestions;
@@ -1619,7 +1834,14 @@
       let subTitle = "CHẾ ĐỘ LUYỆN THEO ĐỀ";
       let mainTitle = `ĐỀ ÔN TẬP ${currentCatValue} (50 CÂU CHUẨN ĐỀ THI)`;
 
-      if (currentMode === 'wrong') {
+      if (currentMode === 'exam') {
+        subTitle = "CHẾ ĐỘ THI THỬ (TÍNH GIỜ 60 PHÚT)";
+        if (currentExamTarget === 'mixed') {
+          mainTitle = "ĐỀ THI TRỘN TỔNG HỢP CẢ 5 ĐỀ (50 CÂU NGẪU NHIÊN)";
+        } else {
+          mainTitle = `ĐỀ THI THỬ ${currentExamTarget} (50 CÂU CHUẨN ĐỀ THI)`;
+        }
+      } else if (currentMode === 'wrong') {
         subTitle = "SỔ TAY CÂU HAY SAI & PHÂN TÍCH BẪY THI";
         mainTitle = `TẬP HỢP ${filtered.length} CÂU CẦN ÔN LUYỆN`;
       } else if (currentCatType === 'part') {
@@ -1813,7 +2035,7 @@
               <div class="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-1 -mx-2 px-2 sm:mx-0 sm:px-0">
                 <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider flex-shrink-0 mr-1">Nhảy tới câu:</span>
                 ${group.questions.map(q => {
-                  const userChoice = userAnswers[q.id];
+                  const userChoice = currentMode === 'exam' ? examAnswers[q.id] : userAnswers[q.id];
                   let pillStyle = "bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700";
                   if (userChoice) {
                     if (currentMode === 'study' || (currentMode === 'exam' && examSubmitted)) {
@@ -1911,7 +2133,7 @@
             </div>
             <div class="grid grid-cols-5 gap-1.5">
               ${groupQuestions.map(q => {
-                const userChoice = userAnswers[q.id];
+                const userChoice = currentMode === 'exam' ? examAnswers[q.id] : userAnswers[q.id];
                 let colorClass = "bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-brand-500";
                 
                 if (userChoice) {

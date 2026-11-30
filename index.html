@@ -128,6 +128,12 @@
 
         <!-- Toggles & Tools -->
         <div class="flex items-center gap-1.5">
+          <!-- Analytics / Mistakes Vault Button -->
+          <button onclick="toggleAnalyticsModal(true)" class="px-2.5 py-1.5 rounded-xl border border-indigo-200 dark:border-indigo-800/70 bg-indigo-50 dark:bg-indigo-950/40 text-indigo-700 dark:text-indigo-300 hover:bg-indigo-100 dark:hover:bg-indigo-900/50 text-xs font-bold shadow-sm flex items-center gap-1.5 transition-all" title="Bảng theo dõi & Phân tích lỗi sai">
+            <span class="text-sm">📊</span>
+            <span class="hidden sm:inline text-[11px]">Sổ Lỗi Sai</span>
+          </button>
+
           <!-- Shuffle Choices Button -->
           <button id="shuffleChoicesBtn" onclick="toggleShuffleChoices()" class="p-2 rounded-xl border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 hover:bg-slate-100 dark:hover:bg-slate-800 text-xs font-semibold flex items-center gap-1 text-slate-700 dark:text-slate-300 shadow-sm" title="Đảo ngẫu nhiên vị trí các lựa chọn A, B, C, D">
             <span class="text-sm">🔀</span>
@@ -458,10 +464,11 @@
         </div>
 
         <!-- Legend -->
-        <div class="flex items-center gap-3 text-[11px] text-slate-500 flex-wrap">
+        <div class="flex items-center gap-2.5 text-[11px] text-slate-500 flex-wrap">
           <div class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 dark:bg-slate-700 inline-block"></span> Chưa làm</div>
           <div class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-emerald-500 inline-block"></span> Đúng</div>
           <div class="flex items-center gap-1"><span class="w-2.5 h-2.5 rounded-full bg-rose-500 inline-block"></span> Sai</div>
+          <div class="flex items-center gap-1 text-rose-600 dark:text-rose-400 font-bold"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block border border-rose-500"></span> 🚨 Sai ≥ 2 lần</div>
         </div>
 
         <!-- Palette Grid with Section Groups -->
@@ -527,6 +534,115 @@
       <div id="paletteGridMobile" class="p-4 overflow-y-auto flex flex-col gap-3">
         <!-- Rendered dynamically -->
       </div>
+    </div>
+  </div>
+
+  <!-- ANALYTICS & MISTAKES TRACKING MODAL -->
+  <div id="analyticsModal" class="fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm hidden flex items-center justify-center p-3 sm:p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl max-w-3xl w-full max-h-[90vh] flex flex-col shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+      
+      <!-- Modal Header -->
+      <div class="px-5 py-4 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-gradient-to-r from-indigo-50 to-slate-50 dark:from-indigo-950/40 dark:to-slate-900">
+        <div class="flex items-center gap-2.5">
+          <span class="text-2xl">📊</span>
+          <div>
+            <h3 class="font-black text-sm sm:text-base text-slate-900 dark:text-white flex items-center gap-2">
+              SỔ THEO DÕI & PHÂN TÍCH LỖI SAI
+              <span class="badge-pill bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300 text-[10px] font-mono">TỰ LƯU 100%</span>
+            </h3>
+            <p class="text-[11px] text-slate-500 dark:text-slate-400">Dữ liệu được lưu trực tiếp trên máy của bạn — Tải lại trang (F5) không bao giờ mất</p>
+          </div>
+        </div>
+        <button onclick="toggleAnalyticsModal(false)" class="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-500 hover:text-slate-800 dark:hover:text-white flex items-center justify-center text-sm font-bold transition-colors">✕</button>
+      </div>
+
+      <!-- Modal Body -->
+      <div class="p-4 sm:p-6 overflow-y-auto flex-1 flex flex-col gap-5 text-xs">
+        
+        <!-- Stats Grid (4 Cards) -->
+        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="p-3.5 bg-slate-50 dark:bg-slate-800/60 rounded-2xl border border-slate-200 dark:border-slate-700/80 flex flex-col">
+            <span class="text-[11px] text-slate-500 font-semibold mb-1">Tổng câu đã làm</span>
+            <div class="text-xl sm:text-2xl font-black text-slate-900 dark:text-white">
+              <span id="modalStatAnswered">0</span><span class="text-xs text-slate-400 font-normal">/250</span>
+            </div>
+            <div class="text-[10px] text-brand-600 dark:text-brand-400 font-bold mt-1" id="modalStatPercent">0% hoàn thành</div>
+          </div>
+
+          <div class="p-3.5 bg-emerald-50 dark:bg-emerald-950/30 rounded-2xl border border-emerald-200 dark:border-emerald-800/60 flex flex-col">
+            <span class="text-[11px] text-emerald-700 dark:text-emerald-400 font-semibold mb-1">Làm đúng ngay</span>
+            <div class="text-xl sm:text-2xl font-black text-emerald-600 dark:text-emerald-400" id="modalStatCleanCorrect">
+              0
+            </div>
+            <div class="text-[10px] text-emerald-600/80 dark:text-emerald-400/80 font-medium mt-1">Chưa từng sai lần nào</div>
+          </div>
+
+          <div class="p-3.5 bg-amber-50 dark:bg-amber-950/30 rounded-2xl border border-amber-200 dark:border-amber-800/60 flex flex-col">
+            <span class="text-[11px] text-amber-700 dark:text-amber-400 font-semibold mb-1">Sai 1 lần</span>
+            <div class="text-xl sm:text-2xl font-black text-amber-600 dark:text-amber-400" id="modalStatSingleWrong">
+              0
+            </div>
+            <div class="text-[10px] text-amber-600/80 dark:text-amber-400/80 font-medium mt-1">Sơ suất / Cần lưu ý</div>
+          </div>
+
+          <div class="p-3.5 bg-rose-50 dark:bg-rose-950/30 rounded-2xl border border-rose-300 dark:border-rose-800/60 flex flex-col">
+            <span class="text-[11px] text-rose-700 dark:text-rose-400 font-black mb-1 flex items-center gap-1">
+              <span>🚨</span> BÁO ĐỘNG ĐỎ
+            </span>
+            <div class="text-xl sm:text-2xl font-black text-rose-600 dark:text-rose-400" id="modalStatHeavyWrong">
+              0
+            </div>
+            <div class="text-[10px] text-rose-600/90 dark:text-rose-400/90 font-bold mt-1">Sai lặp lại ≥ 2 lần!</div>
+          </div>
+        </div>
+
+        <!-- TOP REPEATED MISTAKES (CÂU HAY BỊ BẪY NHẤT) -->
+        <div class="flex flex-col gap-2.5">
+          <div class="flex items-center justify-between">
+            <h4 class="font-black text-xs sm:text-sm text-slate-800 dark:text-slate-100 uppercase tracking-wide flex items-center gap-1.5">
+              <span>🔥</span> TOP CÁC CÂU BẠN LÀM SAI NHIỀU NHẤT (CẦN ÔN NGAY)
+            </h4>
+            <span class="text-[11px] text-slate-400" id="modalTopCount">0 câu có tiền sử sai</span>
+          </div>
+
+          <div id="modalTopMistakesList" class="flex flex-col gap-2 max-h-60 overflow-y-auto pr-1">
+            <!-- Rendered dynamically -->
+          </div>
+        </div>
+
+        <!-- DATA MANAGEMENT & SYNC -->
+        <div class="p-3.5 bg-slate-100 dark:bg-slate-800/80 rounded-2xl border border-slate-200 dark:border-slate-700 flex flex-col gap-2.5">
+          <div class="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1.5">
+            <span>💾</span> QUẢN LÝ DỮ LIỆU & ĐỒNG BỘ TIẾN ĐỘ:
+          </div>
+          <p class="text-[11px] text-slate-500 dark:text-slate-400 leading-relaxed">
+            Dữ liệu làm bài được lưu an toàn trên trình duyệt của máy bạn. Bạn có thể sao chép mã dữ liệu để đồng bộ sang điện thoại, hoặc xóa lịch sử nếu muốn cày lại từ đầu.
+          </p>
+          <div class="flex items-center gap-2 flex-wrap pt-1">
+            <button onclick="exportUserData()" class="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl text-xs transition-colors shadow-sm flex items-center gap-1">
+              <span>📋</span> Sao Chép Mã Tiến Độ
+            </button>
+            <button onclick="importUserData()" class="px-3 py-1.5 bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 dark:hover:bg-slate-600 text-slate-800 dark:text-slate-200 font-bold rounded-xl text-xs transition-colors flex items-center gap-1">
+              <span>📥</span> Nhập Mã Đồng Bộ
+            </button>
+            <button onclick="resetAllProgress()" class="ml-auto px-3 py-1.5 bg-rose-50 dark:bg-rose-950/40 text-rose-600 dark:text-rose-400 border border-rose-200 dark:border-rose-900/60 hover:bg-rose-100 font-bold rounded-xl text-xs transition-colors flex items-center gap-1">
+              <span>🗑️</span> Xóa Tiến Độ (Làm lại từ 0)
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Modal Footer -->
+      <div class="px-5 py-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between bg-slate-50 dark:bg-slate-950">
+        <button onclick="toggleAnalyticsModal(false); setMode('wrong')" class="px-3.5 py-2 bg-rose-600 hover:bg-rose-700 text-white font-bold rounded-xl text-xs shadow-md transition-all flex items-center gap-1.5">
+          <span>❌</span> Mở Chế Độ Ôn Câu Hay Sai
+        </button>
+        <button onclick="toggleAnalyticsModal(false)" class="px-4 py-2 bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 text-slate-700 dark:text-slate-300 font-bold rounded-xl text-xs transition-colors">
+          Đóng
+        </button>
+      </div>
+
     </div>
   </div>
 
@@ -648,6 +764,7 @@
     // Application State
     let questionsData = [];
     let userAnswers = {};
+    let questionStats = {}; // { [qId]: { wrongCount: 0, correctCount: 0, totalAttempts: 0, lastResult: 'correct'|'wrong', lastAnswered: string } }
     let mistakes = new Set();
     let currentMode = 'study'; // 'study' | 'exam' | 'wrong' | 'tips'
     let currentCatType = 'exam'; 
@@ -660,11 +777,26 @@
     let examSecondsRemaining = 60 * 60;
     let examSubmitted = false;
 
+    // Wrong Mode Sub-filters
+    let wrongSubFilter = 'all'; // 'all' (đang sai) | 'heavy' (sai >= 2 lần) | 'history' (tất cả từng sai) | 'fixed' (đã sửa đúng)
+    let wrongSortOrder = 'most_wrong'; // 'most_wrong' | 'order'
+
     // Tips State
     let currentTipCategory = 'all';
     let tipsSearchQuery = '';
 
+    function saveUserData() {
+      try {
+        localStorage.setItem('avcd6_user_answers', JSON.stringify(userAnswers));
+        localStorage.setItem('avcd6_question_stats', JSON.stringify(questionStats));
+        localStorage.setItem('avcd6_mistakes', JSON.stringify(Array.from(mistakes)));
+      } catch(e) {
+        console.error('Lỗi lưu LocalStorage:', e);
+      }
+    }
+
     function initApp() {
+      // 1. Load Custom Questions or Default
       const stored = localStorage.getItem('avcd6_custom_data');
       if (stored) {
         try {
@@ -683,13 +815,37 @@
 
       questionsData.sort((a, b) => (a.exam - b.exam) || (a.qNum - b.qNum));
 
+      // 2. Load User Answers (Persistent across reload / F5)
+      const storedAnswers = localStorage.getItem('avcd6_user_answers');
+      if (storedAnswers) {
+        try {
+          userAnswers = JSON.parse(storedAnswers);
+        } catch(e) {
+          userAnswers = {};
+        }
+      }
+
+      // 3. Load Question Stats (Repeated mistake tracking)
+      const storedStats = localStorage.getItem('avcd6_question_stats');
+      if (storedStats) {
+        try {
+          questionStats = JSON.parse(storedStats);
+        } catch(e) {
+          questionStats = {};
+        }
+      }
+
+      // 4. Load Active Mistakes
       const storedMistakes = localStorage.getItem('avcd6_mistakes');
       if (storedMistakes) {
         try {
           mistakes = new Set(JSON.parse(storedMistakes));
-        } catch(e) {}
+        } catch(e) {
+          mistakes = new Set();
+        }
       }
 
+      // 5. Dark Mode
       if (localStorage.getItem('theme') === 'dark' || (!('theme' in localStorage) && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
         document.documentElement.classList.add('dark');
         document.getElementById('themeIcon').textContent = '☀️';
@@ -977,12 +1133,34 @@
       let list = [...questionsData];
 
       if (currentMode === 'wrong') {
-        list = list.filter(q => mistakes.has(q.id));
+        if (wrongSubFilter === 'heavy') {
+          // Báo động: Sai từ 2 lần trở lên
+          list = list.filter(q => (questionStats[q.id]?.wrongCount || 0) >= 2);
+        } else if (wrongSubFilter === 'fixed') {
+          // Từng sai nhưng hiện tại đã sửa đúng
+          list = list.filter(q => (questionStats[q.id]?.wrongCount || 0) > 0 && userAnswers[q.id] === q.correctAnswer);
+        } else if (wrongSubFilter === 'history') {
+          // Mọi câu từng sai trong lịch sử
+          list = list.filter(q => (questionStats[q.id]?.wrongCount || 0) > 0);
+        } else {
+          // Mặc định: các câu đang sai (chưa sửa đúng)
+          list = list.filter(q => mistakes.has(q.id) || (userAnswers[q.id] && userAnswers[q.id] !== q.correctAnswer));
+        }
+
+        if (wrongSortOrder === 'most_wrong') {
+          list.sort((a, b) => {
+            const wA = questionStats[a.id]?.wrongCount || 0;
+            const wB = questionStats[b.id]?.wrongCount || 0;
+            if (wB !== wA) return wB - wA;
+            return (a.exam - b.exam) || (a.qNum - b.qNum);
+          });
+          return list;
+        }
       }
 
-      if (currentCatType === 'exam') {
+      if (currentCatType === 'exam' && currentMode !== 'wrong') {
         list = list.filter(q => q.exam === parseInt(currentCatValue, 10));
-      } else if (currentCatType === 'part') {
+      } else if (currentCatType === 'part' && currentMode !== 'wrong') {
         list = list.filter(q => q.part === currentCatValue);
       }
 
@@ -1020,16 +1198,30 @@
       const q = questionsData.find(item => item.id === qId);
 
       if (q) {
-        if (chosenOriginalKey !== q.correctAnswer) {
-          mistakes.add(qId);
+        if (!questionStats[qId]) {
+          questionStats[qId] = { wrongCount: 0, correctCount: 0, totalAttempts: 0 };
         }
-        saveMistakes();
+        const stat = questionStats[qId];
+        stat.totalAttempts = (stat.totalAttempts || 0) + 1;
+        stat.lastAnswered = new Date().toISOString();
+
+        if (chosenOriginalKey !== q.correctAnswer) {
+          stat.wrongCount = (stat.wrongCount || 0) + 1;
+          stat.lastResult = 'wrong';
+          mistakes.add(qId);
+        } else {
+          stat.correctCount = (stat.correctCount || 0) + 1;
+          stat.lastResult = 'correct';
+          mistakes.delete(qId);
+        }
+
+        saveUserData();
         updateMistakesBadge();
       }
 
       renderApp();
 
-      if (currentMode === 'study') {
+      if (currentMode === 'study' || currentMode === 'wrong') {
         setTimeout(() => {
           const banner = document.getElementById(`feedback_${qId}`);
           if (banner) {
@@ -1039,12 +1231,56 @@
       }
     }
 
+    function retrySingleQuestion(qId) {
+      if (userAnswers[qId]) {
+        delete userAnswers[qId];
+        saveUserData();
+        renderApp();
+        setTimeout(() => {
+          const el = document.getElementById(`card_${qId}`);
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 50);
+      }
+    }
+
+    function retryAllWrongQuestions() {
+      const filtered = getFilteredQuestions();
+      if (filtered.length === 0) {
+        alert('Không có câu nào trong danh sách hiện tại để làm lại!');
+        return;
+      }
+      if (!confirm(`Bạn có muốn làm lại ${filtered.length} câu trong danh sách này không?
+(Đáp án đã chọn của các câu này sẽ được mở lại để bạn chọn lại từ đầu, số lần sai tích luỹ vẫn được lưu để tiếp tục theo dõi).`)) {
+        return;
+      }
+      filtered.forEach(q => {
+        delete userAnswers[q.id];
+      });
+      saveUserData();
+      currentPage = 1;
+      renderApp();
+      alert(`Đã mở lại ${filtered.length} câu hỏi. Hãy bắt đầu chọn lại đáp án!`);
+    }
+
+    function setWrongSubFilter(filterVal) {
+      wrongSubFilter = filterVal;
+      currentPage = 1;
+      renderApp();
+    }
+
+    function setWrongSortOrder(sortVal) {
+      wrongSortOrder = sortVal;
+      currentPage = 1;
+      renderApp();
+    }
+
     function saveMistakes() {
-      localStorage.setItem('avcd6_mistakes', JSON.stringify(Array.from(mistakes)));
+      saveUserData();
     }
 
     function updateMistakesBadge() {
-      document.getElementById('wrongCountBadge').textContent = mistakes.size;
+      const badge = document.getElementById('wrongCountBadge');
+      if (badge) badge.textContent = mistakes.size;
     }
 
     function scrollToQuestion(qId) {
@@ -1138,7 +1374,7 @@
       const isCorrect = userChoice === q.correctAnswer;
       const choices = shuffledChoicesMap[q.id] || [];
 
-      const showAnswerDetail = (currentMode === 'study' && hasAnswered) || (currentMode === 'exam' && examSubmitted);
+      const showAnswerDetail = (currentMode === 'study' && hasAnswered) || (currentMode === 'wrong' && hasAnswered) || (currentMode === 'exam' && examSubmitted);
       const correctText = q.options[q.correctAnswer] || '';
       const userChoiceText = userChoice ? (q.options[userChoice] || '') : '';
       const specificWrongReason = userChoice ? getWrongReason(q, userChoice) : '';
@@ -1146,18 +1382,39 @@
       const isCloze = q.part === 'CLOZE' || (q.qNum >= 31 && q.qNum <= 40);
       const focusSentence = isCloze ? extractFocusSentence(q.passage, q.qNum) : "";
 
+      // Repeat Mistake Tracking Badge
+      const stat = questionStats[q.id] || { wrongCount: 0, correctCount: 0, totalAttempts: 0 };
+      let mistakeBadgeHtml = "";
+
+      if (stat.wrongCount >= 2) {
+        if (!userChoice || userChoice !== q.correctAnswer) {
+          mistakeBadgeHtml = `<span class="badge-pill bg-rose-600 text-white font-black animate-pulse shadow-sm flex items-center gap-1"><span>🚨</span> BÁO ĐỘNG: ĐÃ SAI ${stat.wrongCount} LẦN!</span>`;
+        } else {
+          mistakeBadgeHtml = `<span class="badge-pill bg-emerald-600 text-white font-bold shadow-sm flex items-center gap-1"><span>🎉</span> ĐÃ SỬA ĐÚNG! (Từng sai ${stat.wrongCount} lần)</span>`;
+        }
+      } else if (stat.wrongCount === 1) {
+        if (!userChoice || userChoice !== q.correctAnswer) {
+          mistakeBadgeHtml = `<span class="badge-pill bg-amber-500 text-white font-bold shadow-sm flex items-center gap-1"><span>⚠️</span> Đã sai 1 lần</span>`;
+        } else {
+          mistakeBadgeHtml = `<span class="badge-pill bg-teal-600 text-white font-bold shadow-sm flex items-center gap-1"><span>✔</span> Đã sửa đúng (Từng sai 1 lần)</span>`;
+        }
+      } else if (userChoice && userChoice === q.correctAnswer) {
+        mistakeBadgeHtml = `<span class="badge-pill bg-emerald-100 text-emerald-800 dark:bg-emerald-950/70 dark:text-emerald-300 font-bold">✔ Đã làm đúng</span>`;
+      }
+
       return `
         <div id="card_${q.id}" class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border ${isInsidePassageBlock ? 'border-slate-200/90 dark:border-slate-800' : 'border-slate-200/90 dark:border-slate-800'} shadow-sm transition-all flex flex-col">
           
           <!-- Header info -->
-          <div class="flex items-center justify-between gap-2 mb-2.5">
-            <div class="flex items-center gap-2">
+          <div class="flex items-center justify-between gap-2 mb-2.5 flex-wrap">
+            <div class="flex items-center gap-2 flex-wrap">
               <span class="w-7 h-7 rounded-lg bg-brand-50 dark:bg-brand-950/70 border border-brand-200 dark:border-brand-800 flex items-center justify-center font-mono font-bold text-brand-600 dark:text-brand-400 text-xs">
                 ${q.qNum}
               </span>
               <span class="badge-pill bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
                 Đề ${q.exam} • ${q.partName || q.part}
               </span>
+              ${mistakeBadgeHtml}
             </div>
             ${q.explanation?.topic ? `
               <span class="text-[10px] font-bold text-brand-700 dark:text-brand-300 bg-brand-50 dark:bg-brand-950/60 px-2.5 py-1 rounded-lg border border-brand-200/80 dark:border-brand-800">
@@ -1254,6 +1511,16 @@
                   </p>
                 </div>
               `}
+            </div>
+
+            <!-- RETRY BUTTON & ATTEMPTS COUNTER -->
+            <div class="mt-2.5 flex items-center justify-between gap-2 flex-wrap">
+              <div class="text-[11px] text-slate-500 dark:text-slate-400">
+                ${stat.totalAttempts > 0 ? `Lịch sử làm câu này: <strong class="text-emerald-600">${stat.correctCount || 0} lần đúng</strong> • <strong class="text-rose-600">${stat.wrongCount || 0} lần sai</strong>` : ''}
+              </div>
+              <button type="button" onclick="retrySingleQuestion('${q.id}')" class="px-3 py-1.5 rounded-xl border border-amber-300 dark:border-amber-700 bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/50 dark:hover:bg-amber-900/50 text-amber-900 dark:text-amber-200 text-xs font-bold transition-all shadow-sm flex items-center gap-1.5 active:scale-95 ml-auto">
+                <span>🔄</span> Làm lại câu này (Chọn lại)
+              </button>
             </div>
 
             <!-- COMPREHENSIVE STUDY BOX (Sentence Translation + Choice Breakdown + 3s Pass Tip) -->
@@ -1353,8 +1620,8 @@
       let mainTitle = `ĐỀ ÔN TẬP ${currentCatValue} (50 CÂU CHUẨN ĐỀ THI)`;
 
       if (currentMode === 'wrong') {
-        subTitle = "SỔ TAY CÂU SAI";
-        mainTitle = `TẬP HỢP ${mistakes.size} CÂU LÀM SAI CẦN ÔN LẠI`;
+        subTitle = "SỔ TAY CÂU HAY SAI & PHÂN TÍCH BẪY THI";
+        mainTitle = `TẬP HỢP ${filtered.length} CÂU CẦN ÔN LUYỆN`;
       } else if (currentCatType === 'part') {
         subTitle = "CHUYÊN ĐỀ TỔNG HỢP CẢ 5 BÀI";
         const mapNames = {
@@ -1415,18 +1682,94 @@
 
       // Render Questions Container with Grouped Passages
       const container = document.getElementById('questionsContainer');
+
+      // Wrong Mode Controls Bar HTML
+      let wrongControlsHtml = "";
+      if (currentMode === 'wrong') {
+        let activeMistakesCount = 0;
+        let heavyMistakesCount = 0;
+        let allHistoryCount = 0;
+        let fixedCount = 0;
+
+        questionsData.forEach(q => {
+          const s = questionStats[q.id];
+          if (s && s.wrongCount > 0) {
+            allHistoryCount++;
+            if (s.wrongCount >= 2) heavyMistakesCount++;
+            if (userAnswers[q.id] === q.correctAnswer) fixedCount++;
+          }
+          if (mistakes.has(q.id) || (userAnswers[q.id] && userAnswers[q.id] !== q.correctAnswer)) {
+            activeMistakesCount++;
+          }
+        });
+
+        wrongControlsHtml = `
+          <div class="p-4 bg-gradient-to-r from-rose-500/10 via-amber-500/10 to-rose-500/10 border-2 border-rose-300 dark:border-rose-700/80 rounded-2xl flex flex-col gap-3 shadow-sm mb-2">
+            <div class="flex items-center justify-between flex-wrap gap-2">
+              <div class="flex items-center gap-2">
+                <span class="text-xl">🎯</span>
+                <div>
+                  <h3 class="font-black text-xs sm:text-sm text-rose-900 dark:text-rose-200 uppercase tracking-tight flex items-center gap-2">
+                    BỘ LỌC ÔN CÂU SAI & BẪY THI THƯỜNG GẶP
+                    <span class="badge-pill bg-rose-600 text-white font-mono text-[10px]">${filtered.length} CÂU</span>
+                  </h3>
+                  <p class="text-[11px] text-rose-700 dark:text-rose-300">
+                    Lọc và làm lại nhiều lần cho đến khi thành thạo để không bao giờ mất điểm
+                  </p>
+                </div>
+              </div>
+              
+              <div class="flex items-center gap-2 flex-wrap">
+                <button onclick="retryAllWrongQuestions()" class="px-3 py-1.5 bg-amber-500 hover:bg-amber-600 text-white font-bold rounded-xl text-xs shadow transition-all flex items-center gap-1 active:scale-95" title="Mở lại các câu đang lọc để chọn lại đáp án">
+                  <span>🔄</span> Làm lại các câu này
+                </button>
+                <button onclick="toggleAnalyticsModal(true)" class="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 text-white font-bold rounded-xl text-xs shadow transition-all flex items-center gap-1" title="Xem bảng phân tích chi tiết">
+                  <span>📊</span> Sổ Lỗi Sai
+                </button>
+              </div>
+            </div>
+
+            <!-- Sub-filter Pills & Sort -->
+            <div class="flex items-center justify-between flex-wrap gap-2 pt-2 border-t border-rose-200/60 dark:border-rose-800/60">
+              <div class="flex items-center gap-1.5 overflow-x-auto scrollbar-none py-0.5">
+                <button onclick="setWrongSubFilter('all')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${wrongSubFilter === 'all' ? 'bg-rose-600 text-white shadow-sm' : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">
+                  Tất cả đang sai (${activeMistakesCount})
+                </button>
+                <button onclick="setWrongSubFilter('heavy')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${wrongSubFilter === 'heavy' ? 'bg-rose-600 text-white shadow-sm' : 'bg-white dark:bg-slate-800 text-rose-600 dark:text-rose-400 border border-rose-300 dark:border-rose-800'}">
+                  🚨 Sai ≥ 2 lần (${heavyMistakesCount})
+                </button>
+                <button onclick="setWrongSubFilter('history')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${wrongSubFilter === 'history' ? 'bg-rose-600 text-white shadow-sm' : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-300 border border-slate-200 dark:border-slate-700'}">
+                  📜 Mọi câu từng sai (${allHistoryCount})
+                </button>
+                <button onclick="setWrongSubFilter('fixed')" class="px-2.5 py-1 rounded-lg text-xs font-bold transition-all ${wrongSubFilter === 'fixed' ? 'bg-emerald-600 text-white shadow-sm' : 'bg-white dark:bg-slate-800 text-emerald-600 dark:text-emerald-400 border border-emerald-300 dark:border-emerald-800'}">
+                  🏆 Đã sửa đúng (${fixedCount})
+                </button>
+              </div>
+
+              <div class="flex items-center gap-1.5 ml-auto text-xs">
+                <span class="text-slate-500 text-[11px] font-semibold">Sắp xếp:</span>
+                <select onchange="setWrongSortOrder(this.value)" class="px-2 py-1 bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-lg text-xs font-bold text-slate-800 dark:text-slate-200 focus:outline-none">
+                  <option value="most_wrong" ${wrongSortOrder === 'most_wrong' ? 'selected' : ''}>🔥 Sai nhiều nhất lên đầu</option>
+                  <option value="order" ${wrongSortOrder === 'order' ? 'selected' : ''}>📝 Theo thứ tự đề thi</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
       if (pageQuestions.length === 0) {
-        container.innerHTML = `
+        container.innerHTML = wrongControlsHtml + `
           <div class="bg-white dark:bg-slate-900 rounded-2xl p-8 text-center border border-slate-200 dark:border-slate-800">
             <span class="text-4xl mb-3 block">🎉</span>
             <h3 class="text-base font-bold text-slate-800 dark:text-slate-100">Không có câu hỏi nào trong danh sách này!</h3>
-            <p class="text-xs text-slate-500 mt-1">Nếu đang ở mục 'Câu sai', bạn đã làm đúng hết hoặc chưa có câu sai nào.</p>
+            <p class="text-xs text-slate-500 mt-1">Nếu đang ở mục 'Câu sai', bạn đã làm đúng hết hoặc chưa có câu sai nào trong mục này.</p>
           </div>
         `;
       } else {
         const displayGroups = groupQuestionsForDisplay(pageQuestions);
 
-        container.innerHTML = displayGroups.map(item => {
+        container.innerHTML = wrongControlsHtml + displayGroups.map(item => {
           if (!item.isPassage) {
             return renderSingleQuestionCard(item.question, false);
           }
@@ -1583,9 +1926,21 @@
                   }
                 }
 
+                const stat = questionStats[q.id] || { wrongCount: 0, correctCount: 0 };
+                const isHeavyMistake = stat.wrongCount >= 2;
+                let alertIndicator = '';
+                if (isHeavyMistake) {
+                  alertIndicator = `
+                    <span class="absolute -top-1 -right-1 w-3.5 h-3.5 bg-amber-400 text-slate-900 text-[8px] font-black rounded-full flex items-center justify-center border border-white dark:border-slate-900 shadow-sm" title="Báo động: Đã sai ${stat.wrongCount} lần!">
+                      !
+                    </span>
+                  `;
+                }
+
                 return `
-                  <button onclick="scrollToQuestion('${q.id}')" class="h-8 rounded-lg border text-xs font-mono font-bold flex items-center justify-center transition-all ${colorClass}">
+                  <button onclick="scrollToQuestion('${q.id}')" class="relative h-8 rounded-lg border text-xs font-mono font-bold flex items-center justify-center transition-all ${colorClass}">
                     ${q.qNum}
+                    ${alertIndicator}
                   </button>
                 `;
               }).join('')}
@@ -1903,6 +2258,171 @@
         populateAdminSelect();
         renderApp();
         alert('Đã khôi phục dữ liệu gốc chuẩn 5 đề!');
+      }
+    }
+
+    
+    // ==========================================
+    // ANALYTICS & MISTAKES TRACKING MODAL
+    // ==========================================
+    function toggleAnalyticsModal(show) {
+      const modal = document.getElementById('analyticsModal');
+      if (!modal) return;
+      if (show) {
+        renderAnalyticsModal();
+        modal.classList.remove('hidden');
+      } else {
+        modal.classList.add('hidden');
+      }
+    }
+
+    function renderAnalyticsModal() {
+      const total = questionsData.length || 250;
+      let answered = 0;
+      let cleanCorrect = 0;
+      let singleWrong = 0;
+      let heavyWrong = 0;
+
+      const mistakesList = [];
+
+      questionsData.forEach(q => {
+        const stat = questionStats[q.id];
+        if (stat && stat.totalAttempts > 0) {
+          answered++;
+          if (stat.wrongCount === 0) {
+            cleanCorrect++;
+          } else if (stat.wrongCount === 1) {
+            singleWrong++;
+          } else if (stat.wrongCount >= 2) {
+            heavyWrong++;
+          }
+
+          if (stat.wrongCount > 0) {
+            mistakesList.push({
+              q: q,
+              wrongCount: stat.wrongCount,
+              correctCount: stat.correctCount || 0,
+              totalAttempts: stat.totalAttempts || 0,
+              currentChoice: userAnswers[q.id],
+              isResolved: userAnswers[q.id] === q.correctAnswer
+            });
+          }
+        }
+      });
+
+      const percent = Math.round((answered / total) * 100);
+      const ansEl = document.getElementById('modalStatAnswered');
+      if (ansEl) ansEl.textContent = answered;
+      const pctEl = document.getElementById('modalStatPercent');
+      if (pctEl) pctEl.textContent = `${percent}% hoàn thành`;
+      const cleanEl = document.getElementById('modalStatCleanCorrect');
+      if (cleanEl) cleanEl.textContent = cleanCorrect;
+      const snglEl = document.getElementById('modalStatSingleWrong');
+      if (snglEl) snglEl.textContent = singleWrong;
+      const hvyEl = document.getElementById('modalStatHeavyWrong');
+      if (hvyEl) hvyEl.textContent = heavyWrong;
+      const topCountEl = document.getElementById('modalTopCount');
+      if (topCountEl) topCountEl.textContent = `${mistakesList.length} câu có tiền sử sai`;
+
+      // Sort mistakesList: highest wrongCount first
+      mistakesList.sort((a, b) => b.wrongCount - a.wrongCount);
+
+      const topListEl = document.getElementById('modalTopMistakesList');
+      if (topListEl) {
+        if (mistakesList.length === 0) {
+          topListEl.innerHTML = `
+            <div class="p-6 bg-slate-50 dark:bg-slate-800/50 rounded-2xl text-center text-slate-500">
+              <span class="text-3xl block mb-2">🎉</span>
+              <div class="font-bold text-slate-700 dark:text-slate-300">Chưa có câu nào bị làm sai!</div>
+              <div class="text-[11px] mt-1">Hãy tiếp tục làm bài ôn tập để hệ thống tự động ghi nhận và phát hiện bẫy sai cho bạn.</div>
+            </div>
+          `;
+        } else {
+          topListEl.innerHTML = mistakesList.slice(0, 15).map((item, idx) => {
+            const q = item.q;
+            const isHeavy = item.wrongCount >= 2;
+            return `
+              <div class="p-3 rounded-xl border ${isHeavy ? 'border-rose-300 dark:border-rose-800/80 bg-rose-50/60 dark:bg-rose-950/20' : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-800/60'} flex items-center justify-between gap-3">
+                <div class="flex items-center gap-2.5 min-w-0">
+                  <span class="w-6 h-6 rounded-lg ${isHeavy ? 'bg-rose-600 text-white' : 'bg-slate-200 dark:bg-slate-700 text-slate-700 dark:text-slate-200'} font-bold font-mono text-xs flex items-center justify-center flex-shrink-0">
+                    #${idx + 1}
+                  </span>
+                  <div class="min-w-0">
+                    <div class="flex items-center gap-2">
+                      <span class="font-bold text-slate-900 dark:text-white">Đề ${q.exam} • Câu ${q.qNum}</span>
+                      <span class="badge-pill ${isHeavy ? 'bg-rose-200 text-rose-900 dark:bg-rose-900 dark:text-rose-100 font-black' : 'bg-amber-100 text-amber-800 dark:bg-amber-900 dark:text-amber-200 font-bold'} text-[10px]">
+                        ❌ Sai ${item.wrongCount} lần
+                      </span>
+                      ${item.isResolved ? `<span class="badge-pill bg-emerald-100 text-emerald-800 dark:bg-emerald-900 dark:text-emerald-200 text-[10px] font-bold">✔ Đã sửa</span>` : ''}
+                    </div>
+                    <p class="text-[11px] text-slate-600 dark:text-slate-300 truncate mt-0.5">
+                      ${q.question || q.passage?.slice(0, 80) || ''}
+                    </p>
+                  </div>
+                </div>
+                <button onclick="toggleAnalyticsModal(false); jumpToQuestionFromModal('${q.id}', ${q.exam})" class="px-3 py-1.5 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-xs font-bold transition-all shadow-sm flex items-center gap-1 flex-shrink-0">
+                  <span>🎯</span> Làm ngay
+                </button>
+              </div>
+            `;
+          }).join('');
+        }
+      }
+    }
+
+    function jumpToQuestionFromModal(qId, examNum) {
+      selectCategory('exam', examNum);
+      setTimeout(() => {
+        scrollToQuestion(qId);
+      }, 100);
+    }
+
+    function exportUserData() {
+      const exportPayload = {
+        userAnswers: userAnswers,
+        questionStats: questionStats,
+        mistakes: Array.from(mistakes),
+        exportedAt: new Date().toISOString()
+      };
+      const jsonStr = JSON.stringify(exportPayload);
+      navigator.clipboard.writeText(jsonStr).then(() => {
+        alert(`Đã sao chép toàn bộ mã tiến độ vào bộ nhớ tạm (Clipboard)!
+Bạn có thể dán (Paste) mã này vào mục "Nhập Mã Đồng Bộ" trên điện thoại để tiếp tục học.`);
+      }).catch(() => {
+        prompt('Sao chép chuỗi mã này để chuyển thiết bị:', jsonStr);
+      });
+    }
+
+    function importUserData() {
+      const input = prompt('Dán chuỗi mã tiến độ bạn đã sao chép vào đây:');
+      if (!input) return;
+      try {
+        const parsed = JSON.parse(input);
+        if (parsed.userAnswers) userAnswers = parsed.userAnswers;
+        if (parsed.questionStats) questionStats = parsed.questionStats;
+        if (parsed.mistakes) mistakes = new Set(parsed.mistakes);
+        saveUserData();
+        updateMistakesBadge();
+        renderApp();
+        renderAnalyticsModal();
+        alert('Đồng bộ dữ liệu thành công!');
+      } catch(e) {
+        alert('Mã dữ liệu không hợp lệ. Vui lòng kiểm tra lại!');
+      }
+    }
+
+    function resetAllProgress() {
+      if (confirm('CẢNH BÁO: Bạn có chắc chắn muốn xóa TOÀN BỘ tiến độ, đáp án đã chọn và lịch sử số lần sai để làm lại từ đầu không?')) {
+        userAnswers = {};
+        questionStats = {};
+        mistakes = new Set();
+        localStorage.removeItem('avcd6_user_answers');
+        localStorage.removeItem('avcd6_question_stats');
+        localStorage.removeItem('avcd6_mistakes');
+        updateMistakesBadge();
+        renderApp();
+        renderAnalyticsModal();
+        alert('Đã xóa sạch tiến độ làm bài. Bạn có thể bắt đầu lại từ con số 0!');
       }
     }
 

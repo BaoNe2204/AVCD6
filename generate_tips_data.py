@@ -348,3 +348,4 @@ tips_catalog = [
 tips_data_str = json.dumps(tips_catalog, ensure_ascii=False)
 
 print(f"Loaded {len(questions)} questions and {len(tips_catalog)} comprehensive tips.")
+

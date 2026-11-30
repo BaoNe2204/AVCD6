@@ -1587,3 +1587,4 @@ with open(os.path.join(BASE_DIR, 'build_mobile_responsive_app.py'), 'w', encodin
     f.write(builder_code)
 
 print("Saved updated build_mobile_responsive_app.py successfully!")
+

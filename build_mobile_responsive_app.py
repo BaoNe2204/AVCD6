@@ -13,7 +13,6 @@ questions.sort(key=lambda x: (x['exam'], x['qNum']))
 
 json_data_str = json.dumps(questions, ensure_ascii=False)
 
-# Load TIPS DATA
 import generate_tips_data
 tips_data_str = generate_tips_data.tips_data_str
 
@@ -22,7 +21,7 @@ html_template = '''<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-  <title>AVCD6 PASS MÔN - Ôn Thi Tiếng Anh & Sổ Tay Mẹo 3S</title>
+  <title>AVCD6 PASS MÔN - Ôn Thi Tiếng Anh & Mẹo 3S Điền Từ</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet">
@@ -123,7 +122,7 @@ html_template = '''<!DOCTYPE html>
           </div>
         </div>
 
-        <!-- Mode Selector on Header (Includes the new Tips Tab) -->
+        <!-- Mode Selector on Header -->
         <div class="flex items-center bg-slate-100 dark:bg-slate-900 p-1 rounded-xl border border-slate-200 dark:border-slate-800 text-[11px] sm:text-xs font-bold overflow-x-auto scrollbar-none">
           <button id="modeStudyBtn" onclick="setMode('study')" class="px-2.5 sm:px-3 py-1.5 rounded-lg transition-all flex items-center gap-1 bg-white dark:bg-slate-800 text-brand-600 dark:text-brand-400 shadow-sm whitespace-nowrap">
             <span>📖</span> <span class="hidden xs:inline">Ôn Tập</span>
@@ -212,6 +211,9 @@ html_template = '''<!DOCTYPE html>
         <span class="text-[11px] font-bold text-amber-600 dark:text-amber-400 uppercase tracking-wider flex-shrink-0 mr-1 flex items-center gap-1">
           <span>🎯</span> TỔNG HỢP:
         </span>
+        <button onclick="selectCategory('part', 'CLOZE')" id="tab_part_CLOZE" class="cat-tab px-3 py-1 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0 flex items-center gap-1">
+          <span>📕</span> Tổng Điền Từ (50 câu)
+        </button>
         <button onclick="selectCategory('part', 'TRANSFORMATION')" id="tab_part_TRANSFORMATION" class="cat-tab px-3 py-1 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0 flex items-center gap-1">
           <span>📙</span> Tổng Viết Lại Câu (50 câu)
         </button>
@@ -220,9 +222,6 @@ html_template = '''<!DOCTYPE html>
         </button>
         <button onclick="selectCategory('part', 'VOCABULARY')" id="tab_part_VOCABULARY" class="cat-tab px-3 py-1 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0 flex items-center gap-1">
           <span>📗</span> Tổng Từ Vựng (50 câu)
-        </button>
-        <button onclick="selectCategory('part', 'CLOZE')" id="tab_part_CLOZE" class="cat-tab px-3 py-1 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0 flex items-center gap-1">
-          <span>📕</span> Tổng Điền Từ (50 câu)
         </button>
         <button onclick="selectCategory('part', 'READING')" id="tab_part_READING" class="cat-tab px-3 py-1 rounded-xl text-xs font-bold border border-slate-200 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-300 flex-shrink-0 flex items-center gap-1">
           <span>📖</span> Tổng Đọc Hiểu (50 câu)
@@ -240,7 +239,6 @@ html_template = '''<!DOCTYPE html>
 
     <!-- DEDICATED TIPS & TRICKS VIEW CONTAINER -->
     <div id="tipsViewContainer" class="hidden flex-1 flex flex-col gap-4 sm:gap-5 w-full">
-      
       <!-- TOP BANNER FOR TIPS -->
       <div class="bg-gradient-to-r from-amber-500 via-orange-500 to-amber-600 rounded-3xl p-4 sm:p-6 text-white shadow-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
         <div>
@@ -273,20 +271,20 @@ html_template = '''<!DOCTYPE html>
           <button onclick="setTipsCategory('all')" id="tip_cat_all" class="tip-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-amber-500 text-white shadow-sm flex-shrink-0">
             🌟 Tất cả (<span id="count_tip_all">21</span>)
           </button>
+          <button onclick="setTipsCategory('cloze')" id="tip_cat_cloze" class="tip-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex-shrink-0">
+            📕 Điền Từ Cloze (<span id="count_tip_cloze">2</span>)
+          </button>
           <button onclick="setTipsCategory('trans')" id="tip_cat_trans" class="tip-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex-shrink-0">
-            📙 1. Viết Lại Câu (<span id="count_tip_trans">7</span>)
+            📙 Viết Lại Câu (<span id="count_tip_trans">7</span>)
           </button>
           <button onclick="setTipsCategory('gram')" id="tip_cat_gram" class="tip-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex-shrink-0">
-            📘 2. Ngữ Pháp 3s (<span id="count_tip_gram">5</span>)
+            📘 Ngữ Pháp 3s (<span id="count_tip_gram">5</span>)
           </button>
           <button onclick="setTipsCategory('vocab')" id="tip_cat_vocab" class="tip-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex-shrink-0">
-            📗 3. Từ Vựng & Cụm Cố Định (<span id="count_tip_vocab">3</span>)
-          </button>
-          <button onclick="setTipsCategory('cloze')" id="tip_cat_cloze" class="tip-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex-shrink-0">
-            📕 4. Điền Từ Đoạn Văn (<span id="count_tip_cloze">2</span>)
+            📗 Từ Vựng & Cụm (<span id="count_tip_vocab">3</span>)
           </button>
           <button onclick="setTipsCategory('read')" id="tip_cat_read" class="tip-cat-btn px-3 py-1.5 rounded-xl text-xs font-bold transition-all bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 flex-shrink-0">
-            📖 5. Đọc Hiểu Không Cần Dịch Hết (<span id="count_tip_read">4</span>)
+            📖 Đọc Hiểu (<span id="count_tip_read">4</span>)
           </button>
         </div>
       </div>
@@ -329,6 +327,98 @@ html_template = '''<!DOCTYPE html>
           <button onclick="setMode('study')" class="px-3.5 py-2 bg-indigo-900/60 text-white font-bold text-xs rounded-xl hover:bg-indigo-900 transition-all">
             Về Ôn Tập
           </button>
+        </div>
+      </div>
+
+      <!-- DEDICATED GUIDE BOX FOR CLOZE TEST (Shown when on Tổng Điền Từ) -->
+      <div id="clozeGuideBox" class="hidden bg-white dark:bg-slate-900 rounded-2xl border-2 border-rose-300 dark:border-rose-700/60 shadow-sm overflow-hidden">
+        <button onclick="document.getElementById('clozeGuideContent').classList.toggle('hidden'); document.getElementById('clozeGuideArrow').classList.toggle('rotate-180')" class="w-full px-4 py-3 bg-gradient-to-r from-rose-50 to-orange-50 dark:from-rose-950/50 dark:to-orange-950/30 flex items-center justify-between text-left">
+          <div class="flex items-center gap-2">
+            <span class="text-lg">🧭</span>
+            <div>
+              <div class="text-xs sm:text-sm font-black text-rose-900 dark:text-rose-200 uppercase tracking-tight">BÍ KÍP ĐIỀN TỪ 3S: QUY TẮC "NHÌN TRƯỚC NGÓ SAU" CHỖ TRỐNG</div>
+              <div class="text-[11px] text-rose-700 dark:text-rose-300 font-medium">Bấm để xem 6 dạng câu tủ xuất hiện trong cả 5 đề thi AVCD6</div>
+            </div>
+          </div>
+          <span id="clozeGuideArrow" class="text-rose-700 dark:text-rose-300 font-bold text-sm transition-transform">▼</span>
+        </button>
+        <div id="clozeGuideContent" class="hidden p-4 border-t border-rose-200 dark:border-rose-800/50 text-xs text-slate-700 dark:text-slate-200 flex flex-col gap-3">
+          <p class="leading-relaxed bg-amber-50 dark:bg-amber-950/40 p-2.5 rounded-xl border border-amber-200 dark:border-amber-900/50 text-amber-950 dark:text-amber-200 font-medium">
+            💡 <strong>Nguyên tắc vàng:</strong> Đừng bao giờ ngồi đọc và dịch từ đầu đến cuối cả bài đọc dài! Hãy <strong>nhìn ngay từ đứng trước và từ đứng sau chỗ trống</strong> để xác định dạng câu tủ dưới đây:
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-rose-600 dark:text-rose-400 mb-1">1. Cụm động từ cố định (Phrasal Verbs)</div>
+              <div>• <strong>get away from the city:</strong> đi nghỉ ngơi rời xa thành phố.<br>• <strong>go on a trip:</strong> đi một chuyến du lịch (Rocky Mountains).<br>• <strong>take part in:</strong> tham gia vào dự án/hoạt động.</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-rose-600 dark:text-rose-400 mb-1">2. Quy định cấm đoán & Khuyên bảo (Modal Verbs)</div>
+              <div>• Thấy nội quy vườn quốc gia cấm xả rác (<em>rules / rubbish / litter</em>) → Chọn ngay <strong>mustn't</strong> (tuyệt đối không được phép).<br>• Lời khuyên an toàn đi rừng (mang la bàn/GPS) → Chọn <strong>should</strong>.</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-rose-600 dark:text-rose-400 mb-1">3. Cấu trúc Go + V-ing & Động từ theo sau</div>
+              <div>• Hoạt động dã ngoại ngoài trời: <strong>go hiking</strong> (đi bộ đường dài leo núi).<br>• Sau <em>avoid</em>: <strong>avoid using</strong> (+ V-ing).<br>• Sau <em>decide</em>: <strong>decided to take</strong> (+ to V).<br>• Sau <em>recommend</em>: <strong>recommend visiting / going</strong> (+ V-ing).</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-rose-600 dark:text-rose-400 mb-1">4. Từ vựng miêu tả trạng thái & cảnh quan</div>
+              <div>• Leo dốc mệt / đi bộ nhiều giờ cần nghỉ (<em>needed to rest</em>) → Chọn <strong>exhausted</strong> (kiệt sức).<br>• Miêu tả cảnh quan đẹp (<em>pine trees / lakes / ocean</em>) → Chọn <strong>breathtaking / scenery</strong>.<br>• Nhóm lửa sưởi ấm vì nhiệt độ giảm → Chọn <strong>temperature was dropping</strong>.</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-rose-600 dark:text-rose-400 mb-1">5. Câu điều kiện If loại 3 & loại 2</div>
+              <div>• Vế sau có <em>would have + V3</em> (would have known / brought / lost) → Vế If chọn <strong>had + V3/ed</strong> (had checked, had brought).<br>• Vế sau có <em>would + V</em> (would be cleaner) → Vế If chọn <strong>quá khứ đơn</strong> (took part in).</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-rose-600 dark:text-rose-400 mb-1">6. Cụm danh từ Collocations ăn điểm</div>
+              <div>• <strong>have an effect on:</strong> gây tác động lên ai/cái gì.<br>• <strong>keep raising awareness:</strong> tiếp tục nâng cao nhận thức.<br>• <strong>is home to:</strong> là nơi cư trú của động vật quý hiếm (chân lý).<br>• <strong>be covered with:</strong> ngập tràn/phủ kín bởi rác thải.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BEGINNER GUIDE FOR TRANSFORMATION (Shown on Tổng Viết Lại Câu) -->
+      <div id="transformationGuideBox" class="hidden bg-white dark:bg-slate-900 rounded-2xl border-2 border-amber-300 dark:border-amber-700/60 shadow-sm overflow-hidden">
+        <button onclick="document.getElementById('transformationGuideContent').classList.toggle('hidden'); document.getElementById('guideArrow').classList.toggle('rotate-180')" class="w-full px-4 py-3 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-950/50 dark:to-orange-950/30 flex items-center justify-between text-left">
+          <div class="flex items-center gap-2">
+            <span class="text-lg">🧭</span>
+            <div>
+              <div class="text-xs sm:text-sm font-black text-amber-900 dark:text-amber-200">HƯỚNG DẪN TỪ SỐ 0: CÁCH NHẬN BIẾT & LÀM DẠNG VIẾT LẠI CÂU</div>
+              <div class="text-[11px] text-amber-700 dark:text-amber-300 font-medium">Bấm để mở bảng tổng hợp dấu hiệu nhận biết & công thức đổi câu (dành cho người mới)</div>
+            </div>
+          </div>
+          <span id="guideArrow" class="text-amber-700 dark:text-amber-300 font-bold text-sm transition-transform">▼</span>
+        </button>
+        <div id="transformationGuideContent" class="hidden p-4 border-t border-amber-200 dark:border-amber-800/50 text-xs text-slate-700 dark:text-slate-200 flex flex-col gap-3">
+          <p class="leading-relaxed bg-indigo-50 dark:bg-indigo-950/40 p-2.5 rounded-xl border border-indigo-200 dark:border-indigo-900/50 text-indigo-900 dark:text-indigo-200 font-medium">
+            💡 <strong>Nguyên tắc vàng:</strong> Phần Viết lại câu yêu cầu tìm câu có <strong>nghĩa giống hệt câu gốc</strong> và <strong>đúng ngữ pháp</strong>. Đừng dịch từng chữ rời rạc — hãy nhìn <strong>DẤU HIỆU</strong> trong câu gốc để biết ngay nó thuộc dạng nào dưới đây:
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-brand-600 dark:text-brand-400 mb-1">1. Câu bị động (Đảo tân ngữ lên đầu)</div>
+              <div><strong>Dấu hiệu:</strong> Đáp án đưa vật/việc bị tác động lên đầu câu (VD: <em>They will release <u>the film</u></em> → <em><u>The film</u>...</em>).</div>
+              <div><strong>Công thức:</strong> Phải có <strong>BE + V3/ed</strong> đúng thì:<br>• Hiện tại đơn: <strong>am/is/are + V3/ed</strong><br>• Hiện tại tiếp diễn: <strong>am/is/are + being + V3/ed</strong><br>• Hiện tại hoàn thành: <strong>have/has + been + V3/ed</strong><br>• Tương lai (will): <strong>will + be + V3/ed</strong></div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-brand-600 dark:text-brand-400 mb-1">2. Câu gián tiếp (Kể lại lời nói)</div>
+              <div><strong>Dấu hiệu:</strong> Câu gốc có dấu ngoặc kép <strong>"..." said / asked</strong>.</div>
+              <div><strong>3 bước làm:</strong><br>① <strong>Lùi thì</strong> (hiện tại → quá khứ; quá khứ / HTHT → had + V3)<br>② <strong>Đổi đại từ & thời gian</strong> (tomorrow → the following/next day; today → that day; tonight → that night; last night → the night before)<br>③ <strong>Nếu là câu hỏi:</strong> dùng <strong>if/whether</strong> (Yes/No) hoặc giữ từ để hỏi + <strong>S + V</strong> (KHÔNG đảo trợ động từ do/does/did ra trước S!).</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-brand-600 dark:text-brand-400 mb-1">3. Câu điều kiện (If loại 2 & loại 3)</div>
+              <div><strong>Dấu hiệu:</strong> Câu gốc có <strong>so / because</strong> chỉ nguyên nhân - kết quả, đáp án bắt đầu bằng <strong>If</strong>.<br>• Nếu câu gốc ở <strong>HIỆN TẠI</strong> (don't/can't) → <strong>Loại 2</strong>: <em>If + S + V2/ed (were), S + would/could + V</em> (nhớ đổi ngược nghĩa: không có → nếu có).<br>• Nếu câu gốc ở <strong>QUÁ KHỨ</strong> (was/didn't/V2) → <strong>Loại 3</strong>: <em>If + S + had + V3/ed, S + would/could + have + V3/ed</em>.<br>• Thấy <strong>You should + V</strong> (khuyên) → <em>If I were you, I would + V</em>.</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-brand-600 dark:text-brand-400 mb-1">4. Động từ khuyết thiếu (Modal Verbs)</div>
+              <div>• <strong>It isn't necessary for sb to V</strong> (không cần thiết) = <strong>S + don't/doesn't have to + V</strong> (Cấm chọn <em>mustn't</em> vì mustn't là CẤM ĐOÁN!).<br>• <strong>I'm sure/certain ... isn't</strong> (chắc chắn không phải) = <strong>can't be</strong>.<br>• <strong>Perhaps</strong> (có lẽ) = <strong>might be</strong>.<br>• <strong>couldn't + V</strong> (quá khứ) = <strong>wasn't/weren't able to + V</strong>.</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-brand-600 dark:text-brand-400 mb-1">5. Quá khứ đơn ↔ Hiện tại hoàn thành</div>
+              <div><strong>Dấu hiệu:</strong> Thấy <strong>last + V2 ... + khoảng thời gian + ago</strong> (lần cuối làm gì cách đây bao lâu).<br><strong>Công thức:</strong> Đổi sang <strong>haven't/hasn't + V3/ed + for + khoảng thời gian</strong> (Lưu ý: <em>for</em> + khoảng thời gian như <em>four years</em>; KHÔNG dùng <em>since</em> với khoảng thời gian!).</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-brand-600 dark:text-brand-400 mb-1">6. Although ↔ In spite of / Despite & Các mẫu hay gặp</div>
+              <div>• <strong>Although + S + V</strong> (mệnh đề) = <strong>In spite of / Despite + Cụm danh từ</strong> (bỏ chủ ngữ + động từ, gom thành cụm danh từ).<br>• Đồng tình khẳng định (<em>too</em>): <strong>So + trợ động từ (do/does/am/is) + S</strong>.<br>• <strong>prefer A to B</strong> = <strong>like A more than B</strong>.<br>• <strong>find it + adj + to V</strong> = <strong>It is + adj + for sb + to V</strong>.<br>• Hỏi miêu tả (<em>describe</em>): <strong>What is/are ... like?</strong></div>
+            </div>
+          </div>
         </div>
       </div>
 
@@ -387,16 +477,14 @@ html_template = '''<!DOCTYPE html>
 
   </main>
 
-  <!-- MOBILE STICKY BOTTOM BAR (Always easy to tap on phone) -->
+  <!-- MOBILE STICKY BOTTOM BAR -->
   <div id="mobileBottomBar" class="lg:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 p-2.5 px-4 flex items-center justify-between shadow-xl pb-safe">
-    <!-- Quick Stat -->
     <div class="flex items-center gap-2 text-xs font-bold text-slate-600 dark:text-slate-400">
       <span class="text-emerald-600 dark:text-emerald-400">✔ <span id="mobileStatCorrect">0</span></span>
       <span>•</span>
       <span class="text-rose-600 dark:text-rose-400">✖ <span id="mobileStatWrong">0</span></span>
     </div>
 
-    <!-- Center Button: Open Question Palette Drawer or View Tips -->
     <div class="flex items-center gap-2">
       <button onclick="toggleMobilePalette(true)" class="px-3.5 py-2 bg-brand-600 hover:bg-brand-700 text-white rounded-xl text-xs font-bold flex items-center gap-1.5 shadow-md shadow-brand-500/25 active:scale-95 transition-transform">
         <span>📑</span> Bảng Câu (<span id="mobilePaletteBtnCount">50</span>)
@@ -406,7 +494,6 @@ html_template = '''<!DOCTYPE html>
       </button>
     </div>
 
-    <!-- Next Question Button -->
     <button onclick="jumpToNextUnanswered()" class="px-3 py-2 bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200 rounded-xl text-xs font-bold active:bg-slate-200 dark:active:bg-slate-700">
       Tiếp ➔
     </button>
@@ -416,8 +503,6 @@ html_template = '''<!DOCTYPE html>
   <div id="mobilePaletteDrawer" class="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm hidden flex flex-col justify-end transition-opacity">
     <div onclick="toggleMobilePalette(false)" class="flex-1"></div>
     <div class="bg-white dark:bg-slate-900 rounded-t-3xl max-h-[80vh] flex flex-col shadow-2xl border-t border-slate-200 dark:border-slate-800 overflow-hidden pb-safe">
-      
-      <!-- Drawer Handle & Header -->
       <div class="p-4 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
         <div class="flex items-center gap-2">
           <div class="w-1 h-4 bg-brand-600 rounded-full"></div>
@@ -429,12 +514,9 @@ html_template = '''<!DOCTYPE html>
           ✕
         </button>
       </div>
-
-      <!-- Drawer Content (Scrollable Grid) -->
       <div id="paletteGridMobile" class="p-4 overflow-y-auto flex flex-col gap-3">
         <!-- Rendered dynamically -->
       </div>
-
     </div>
   </div>
 
@@ -629,6 +711,33 @@ html_template = '''<!DOCTYPE html>
       }
     }
 
+    function togglePassageView(cardId) {
+      const content = document.getElementById(`passageContent_${cardId}`);
+      const icon = document.getElementById(`passageToggleIcon_${cardId}`);
+      if (!content) return;
+      const isHidden = content.classList.toggle('hidden');
+      if (icon) {
+        icon.textContent = isHidden ? 'Mở rộng ▼' : 'Thu gọn ▲';
+      }
+    }
+
+    function extractFocusSentence(passage, qNum) {
+      if (!passage) return "";
+      const regex = new RegExp(`([^.!?\\n]*\\(${qNum}\\)[^.!?\\n]*[.!?]?)`, 'i');
+      const m = passage.match(regex);
+      if (m) return m[1].trim();
+      return "";
+    }
+
+    function highlightPassageGaps(passage, activeQNum) {
+      if (!passage) return "";
+      let formatted = passage;
+      const activeRegex = new RegExp(`\\(${activeQNum}\\)\\s*_{2,}`, 'g');
+      formatted = formatted.replace(activeRegex, `<mark class="bg-amber-400 text-amber-950 font-black px-2 py-0.5 rounded shadow ring-2 ring-amber-500 inline-block font-mono">👉 (${activeQNum}) [ ... ? ... ] 👈</mark>`);
+      formatted = formatted.replace(/\\((\\d+)\\)\\s*_{2,}/g, '<span class="opacity-60 bg-slate-200 dark:bg-slate-800 text-slate-700 dark:text-slate-300 px-1.5 py-0.5 rounded text-[11px] font-mono font-bold">($1) ___</span>');
+      return formatted;
+    }
+
     function setMode(mode) {
       currentMode = mode;
       
@@ -644,6 +753,8 @@ html_template = '''<!DOCTYPE html>
       const questionList = document.getElementById('questionListContainer');
       const desktopPalette = document.getElementById('paletteDesktopContainer');
       const tipsContainer = document.getElementById('tipsViewContainer');
+      const clozeGuide = document.getElementById('clozeGuideBox');
+      const transGuide = document.getElementById('transformationGuideBox');
 
       [studyBtn, examBtn, wrongBtn, tipsBtn].forEach(b => {
         if (b) {
@@ -657,9 +768,10 @@ html_template = '''<!DOCTYPE html>
         examResultBanner.classList.add('hidden');
         clearInterval(examTimerInterval);
 
-        // Hide regular question list and desktop palette, show tips
         if (questionList) questionList.classList.add('hidden');
         if (desktopPalette) desktopPalette.classList.add('hidden');
+        if (clozeGuide) clozeGuide.classList.add('hidden');
+        if (transGuide) transGuide.classList.add('hidden');
         if (tipsContainer) {
           tipsContainer.classList.remove('hidden');
           renderTips();
@@ -668,7 +780,6 @@ html_template = '''<!DOCTYPE html>
         return;
       }
 
-      // Restore view for study / exam / wrong
       if (tipsContainer) tipsContainer.classList.add('hidden');
       if (questionList) questionList.classList.remove('hidden');
       if (desktopPalette) desktopPalette.classList.remove('hidden');
@@ -832,7 +943,7 @@ html_template = '''<!DOCTYPE html>
     function getWrongReason(q, chosenKey) {
       const shownKey = chosenKey;
       if (q.choice_breakdown && q.choice_breakdown[chosenKey]) {
-        return `Lựa chọn '${shownKey}' (${q.options[chosenKey]}) mang nghĩa "${q.choice_breakdown[chosenKey]}", không phù hợp với ngữ cảnh câu hỏi hoặc sai cấu trúc ngữ pháp.`;
+        return `Lựa chọn '${shownKey}' (${q.options[chosenKey]}): ${q.choice_breakdown[chosenKey]}.`;
       }
       if (q.explanation?.wrong) {
         return q.explanation.wrong;
@@ -977,6 +1088,25 @@ html_template = '''<!DOCTYPE html>
       document.getElementById('viewSubTitle').textContent = subTitle;
       document.getElementById('viewMainTitle').textContent = mainTitle;
 
+      // Handle Guide Boxes visibility
+      const clozeGuide = document.getElementById('clozeGuideBox');
+      if (clozeGuide) {
+        if (currentCatType === 'part' && currentCatValue === 'CLOZE' && currentMode !== 'wrong') {
+          clozeGuide.classList.remove('hidden');
+        } else {
+          clozeGuide.classList.add('hidden');
+        }
+      }
+
+      const transGuide = document.getElementById('transformationGuideBox');
+      if (transGuide) {
+        if (currentCatType === 'part' && currentCatValue === 'TRANSFORMATION' && currentMode !== 'wrong') {
+          transGuide.classList.remove('hidden');
+        } else {
+          transGuide.classList.add('hidden');
+        }
+      }
+
       // Render Questions Container
       const container = document.getElementById('questionsContainer');
       if (pageQuestions.length === 0) {
@@ -999,6 +1129,10 @@ html_template = '''<!DOCTYPE html>
           const userChoiceText = userChoice ? (q.options[userChoice] || '') : '';
           const specificWrongReason = userChoice ? getWrongReason(q, userChoice) : '';
 
+          const isCloze = q.part === 'CLOZE' || (q.qNum >= 31 && q.qNum <= 40);
+          const focusSentence = isCloze ? extractFocusSentence(q.passage, q.qNum) : "";
+          const formattedPassage = highlightPassageGaps(q.passage, q.qNum);
+
           return `
             <div id="card_${q.id}" class="bg-white dark:bg-slate-900 rounded-2xl p-4 sm:p-5 border border-slate-200/90 dark:border-slate-800 shadow-sm transition-all flex flex-col">
               
@@ -1013,25 +1147,45 @@ html_template = '''<!DOCTYPE html>
                   </span>
                 </div>
                 ${q.explanation?.topic ? `
-                  <span class="text-[10px] font-semibold text-slate-400 bg-slate-50 dark:bg-slate-800/50 px-2 py-0.5 rounded-md border border-slate-200/60 dark:border-slate-800">
+                  <span class="text-[10px] font-bold text-brand-700 dark:text-brand-300 bg-brand-50 dark:bg-brand-950/60 px-2.5 py-1 rounded-lg border border-brand-200/80 dark:border-brand-800">
                     ${q.explanation.topic}
                   </span>
                 ` : ''}
               </div>
 
-              <!-- Passage (if Cloze / Reading) -->
-              ${q.passage ? `
-                <div class="mb-3.5 bg-slate-50 dark:bg-slate-950/60 p-3 rounded-xl border border-slate-200/80 dark:border-slate-800 text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-sans max-h-44 overflow-y-auto">
-                  <div class="font-bold text-[10px] uppercase text-slate-400 tracking-wider mb-1 flex items-center gap-1">
-                    <span>📄</span> Đoạn văn bài đọc:
+              <!-- FOCUS SENTENCE BANNER: Instant Clue for Cloze (NHÌN TRƯỚC NGÓ SAU 3S) -->
+              ${focusSentence ? `
+                <div class="mb-3.5 p-3.5 bg-gradient-to-r from-amber-50 to-orange-50 dark:from-amber-950/40 dark:to-orange-950/30 border-2 border-amber-300 dark:border-amber-700/80 rounded-2xl shadow-sm flex flex-col gap-1.5">
+                  <div class="flex items-center justify-between">
+                    <div class="text-[11px] font-black uppercase tracking-wider text-amber-900 dark:text-amber-300 flex items-center gap-1.5">
+                      <span class="text-base">🎯</span> CÂU VĂN CHỨA CHỖ TRỐNG CẦN ĐIỀN:
+                    </div>
+                    <span class="badge-pill bg-amber-200 text-amber-900 dark:bg-amber-800 dark:text-amber-100 text-[9px] font-mono font-bold">Vị trí (${q.qNum})</span>
                   </div>
-                  <div class="whitespace-pre-line">${q.passage}</div>
+                  <div class="text-xs sm:text-sm font-semibold text-slate-900 dark:text-slate-100 leading-relaxed font-sans pl-1">
+                    "${focusSentence.replace(new RegExp(`\\(${q.qNum}\\)\\s*_{2,}`, 'g'), `<mark class="bg-amber-400 text-amber-950 px-2.5 py-1 rounded-xl font-black shadow-sm ring-2 ring-amber-500 inline-block my-0.5">👉 (${q.qNum}) [ _____ ? _____ ] 👈</mark>`)}"
+                  </div>
+                </div>
+              ` : ''}
+
+              <!-- FULL PASSAGE ACCORDION (Collapsible / Expandable) -->
+              ${q.passage ? `
+                <div class="mb-3.5 bg-slate-50 dark:bg-slate-950/60 rounded-2xl border border-slate-200/90 dark:border-slate-800 overflow-hidden">
+                  <button onclick="togglePassageView('${q.id}')" class="w-full px-3.5 py-2.5 bg-slate-100/70 dark:bg-slate-900 flex items-center justify-between text-left text-xs font-bold text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition-colors">
+                    <span class="flex items-center gap-1.5">
+                      <span>📄</span> Toàn bộ đoạn văn bài đọc (Chỗ trống (${q.qNum}) được highlight)
+                    </span>
+                    <span id="passageToggleIcon_${q.id}" class="text-[11px] text-brand-600 dark:text-brand-400 font-bold">Thu gọn ▲</span>
+                  </button>
+                  <div id="passageContent_${q.id}" class="p-3.5 text-xs text-slate-600 dark:text-slate-300 leading-relaxed font-sans max-h-52 overflow-y-auto whitespace-pre-line border-t border-slate-200/60 dark:border-slate-800">
+                    ${formattedPassage}
+                  </div>
                 </div>
               ` : ''}
 
               <!-- Question text -->
               <h4 class="text-sm font-semibold text-slate-900 dark:text-white leading-relaxed mb-3.5">
-                ${q.question}
+                ${isCloze ? `Chọn từ thích hợp điền vào vị trí <strong class="text-amber-600 dark:text-amber-400 font-mono text-base font-black">(${q.qNum})</strong>:` : q.question}
               </h4>
 
               <!-- Options Grid (Clean, Touch-Friendly, No inline meaning) -->
@@ -1080,7 +1234,7 @@ html_template = '''<!DOCTYPE html>
                       <div class="flex items-center gap-1.5 text-rose-700 dark:text-rose-300 font-black text-xs uppercase tracking-wide">
                         <span class="text-sm">❌</span> BẠN VỪA CHỌN: [${userChoice}] "${userChoiceText}" — TẠI SAO SAI?
                       </div>
-                      <p class="text-xs text-rose-900 dark:text-rose-200 font-semibold leading-relaxed pl-5 border-l-2 border-rose-300 dark:border-rose-700 ml-1">
+                      <p class="text-xs text-rose-900 dark:text-rose-200 font-semibold leading-relaxed pl-5 border-l-2 border-rose-300 dark:border-rose-700 ml-1 whitespace-pre-line">
                         ${specificWrongReason}
                       </p>
                       <div class="mt-0.5 pt-2 border-t border-rose-200/80 dark:border-rose-900/60 flex items-start gap-1.5 text-xs font-bold text-emerald-800 dark:text-emerald-300 pl-1">
@@ -1110,7 +1264,7 @@ html_template = '''<!DOCTYPE html>
                   <!-- 1. DỊCH NGUYÊN VĂN CẢ CÂU HOÀN CHỈNH -->
                   <div class="bg-indigo-50/80 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-900/60 rounded-xl p-3 text-xs shadow-sm">
                     <div class="font-bold text-indigo-950 dark:text-indigo-200 flex items-center gap-1 mb-1 text-[12px]">
-                      <span>🇻🇳</span> DỊCH NGUYÊN VĂN TOÀN BỘ CÂU:
+                      <span>🇻🇳</span> ${isCloze ? 'DỊCH NGHĨA CÂU VĂN CHỨA CHỖ TRỐNG:' : 'DỊCH NGUYÊN VĂN TOÀN BỘ CÂU:'}
                     </div>
                     <p class="text-indigo-900 dark:text-indigo-100 leading-relaxed font-semibold text-xs">
                       "${q.explanation?.translation || 'Bản dịch đang được cập nhật.'}"
@@ -1125,12 +1279,12 @@ html_template = '''<!DOCTYPE html>
                     <div class="grid grid-cols-1 ${q.part === 'TRANSFORMATION' ? '' : 'sm:grid-cols-2'} gap-1.5 text-xs">
                       ${choices.map(c => {
                         const isAns = c.originalKey === q.correctAnswer;
-                        const boxBorder = (q.part === 'TRANSFORMATION' && isAns)
+                        const boxBorder = isAns
                           ? 'border-emerald-300 dark:border-emerald-800 bg-emerald-50/60 dark:bg-emerald-950/20'
                           : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800';
                         return `
                           <div class="${boxBorder} p-2.5 rounded-lg border">
-                            <strong class="font-mono ${isAns && q.part === 'TRANSFORMATION' ? 'text-emerald-700 dark:text-emerald-400' : 'text-brand-600 dark:text-brand-400'}">${c.displayKey}. ${c.text}:</strong>
+                            <strong class="font-mono ${isAns ? 'text-emerald-700 dark:text-emerald-400' : 'text-brand-600 dark:text-brand-400'}">${c.displayKey}. ${c.text}:</strong>
                             <span class="text-slate-700 dark:text-slate-300 ml-1 font-medium">${q.choice_breakdown?.[c.originalKey] || ''}</span>
                           </div>
                         `;
@@ -1557,4 +1711,4 @@ out_html_path = os.path.join(BASE_DIR, 'index.html')
 with open(out_html_path, 'w', encoding='utf-8') as f:
     f.write(html_template)
 
-print('Updated index.html with FULL MOBILE RESPONSIVE UI and TIPS TAB! Size:', os.path.getsize(out_html_path))
+print('Updated index.html with ENHANCED CLOZE UI & TIPS! Size:', os.path.getsize(out_html_path))

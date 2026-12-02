@@ -1239,17 +1239,18 @@
     "correctAnswer": "B",
     "passage": "Many people enjoy watching films at home, but small independent cinemas are still popular in some towns. Unlike large multiplexes, they often show foreign films, documentaries, and older movies that are not easy to find elsewhere. Some organize special evenings where directors or actors talk to the audience after a screening.\n\nThe Riverside Cinema is one example. It opened in 1998 in a former railway building. The owners wanted to create a place where local people could enjoy films and meet others who shared their interests. In recent years, the cinema has introduced online booking and improved its sound system. However, the owners have kept the original seats in the oldest screening room because many customers like its traditional atmosphere.\n\nThe cinema also works with local schools. Students can attend special screenings and discuss how films tell stories through images, music, and dialogue. Although running a small cinema can be expensive, the owners believe it provides something valuable that streaming services cannot fully replace: a shared experience.",
     "explanation": {
-      "translation": "Mục đích chính / Ý chính của bài đọc là gì?",
-      "why": "Đáp án B thâu tóm toàn bộ nội dung của bài đọc một cách bao quát và chính xác nhất.",
-      "wrong": "Các phương án khác chỉ là chi tiết phụ hoặc không được đề cập trong bài.",
-      "tip": "MẸO QUA MÔN: Câu hỏi 'main purpose / main idea' thường nằm ở câu chủ đề đoạn 1 và đoạn kết luận!",
-      "topic": "Kỹ năng đọc hiểu tổng quát"
+      "topic": "Ý chính (Main Idea)",
+      "translation": "Mục đích chính của bài đọc là gì?",
+      "evidence": "The Riverside Cinema is one example. It opened in 1998 in a former railway building.",
+      "why": "Cả 3 đoạn văn lần lượt giới thiệu về rạp chiếu phim độc lập, lấy ví dụ rạp Riverside Cinema (năm mở cửa, cơ sở vật chất, ghế ngồi truyền thống) và các hoạt động của rạp (chiếu phim nước ngoài/tài liệu, giao lưu đạo diễn, hợp tác với trường học) → Chọn [B].",
+      "wrong": "A (cách làm phim), C (so sánh các dịch vụ xem phim trực tuyến), D (hướng dẫn mua vé/chỗ ngồi) đều chỉ là chi tiết bịa thêm hoặc không phải trọng tâm toàn bài.",
+      "tip": "MẸO 3S: Câu hỏi 'main purpose / main idea' → Đọc câu đầu đoạn 1 ('small independent cinemas') + câu đầu đoạn 2 ('The Riverside Cinema') + đoạn 3 ('works with local schools') → Thấy ngay đáp án chứa 'independent cinema and its activities'!"
     },
     "choice_breakdown": {
-      "A": "động từ nguyên mẫu có to (to explain how to make a film)",
-      "B": "động từ nguyên mẫu có to (to describe an independent cinema and its activities)",
-      "C": "động từ nguyên mẫu có to (to compare different streaming services)",
-      "D": "động từ nguyên mẫu có to (to give instructions for buying cinema seats)"
+      "A": "Để giải thích cách làm một bộ phim — ❌ Sai (bài không dạy cách sản xuất phim).",
+      "B": "Để mô tả một rạp chiếu phim độc lập và các hoạt động của nó — ✅ Đúng (bao quát cả 3 đoạn về rạp Riverside).",
+      "C": "Để so sánh các dịch vụ xem phim trực tuyến khác nhau — ❌ Sai (cuối bài chỉ nhắc lướt 'streaming services' để đối chiếu trải nghiệm chung).",
+      "D": "Để đưa ra hướng dẫn mua chỗ ngồi trong rạp — ❌ Sai (bài chỉ nhắc có đặt vé online và giữ ghế cũ)."
     },
     "vocab_in_question": []
   },
@@ -1269,17 +1270,18 @@
     "correctAnswer": "C",
     "passage": "Many people enjoy watching films at home, but small independent cinemas are still popular in some towns. Unlike large multiplexes, they often show foreign films, documentaries, and older movies that are not easy to find elsewhere. Some organize special evenings where directors or actors talk to the audience after a screening.\n\nThe Riverside Cinema is one example. It opened in 1998 in a former railway building. The owners wanted to create a place where local people could enjoy films and meet others who shared their interests. In recent years, the cinema has introduced online booking and improved its sound system. However, the owners have kept the original seats in the oldest screening room because many customers like its traditional atmosphere.\n\nThe cinema also works with local schools. Students can attend special screenings and discuss how films tell stories through images, music, and dialogue. Although running a small cinema can be expensive, the owners believe it provides something valuable that streaming services cannot fully replace: a shared experience.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What kind of films might small independent cinemas show?",
-      "why": "Phương án [C] 'Foreign films and documentaries' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 1 (Reading 1)"
+      "topic": "Đọc quét chi tiết (Scanning)",
+      "translation": "Các rạp chiếu phim độc lập nhỏ có thể chiếu loại phim nào?",
+      "evidence": "Unlike large multiplexes, they often show foreign films, documentaries, and older movies that are not easy to find elsewhere.",
+      "why": "Đoạn 1 câu 2 ghi rõ: 'they often show foreign films, documentaries, and older movies...' (chúng thường chiếu phim nước ngoài, phim tài liệu và phim cũ) → Trùng khớp hoàn toàn với đáp án [C].",
+      "wrong": "A (chỉ phim hành động mới nhất) sai vì bài nói 'older movies'; B (chỉ phim thiếu nhi) và D (chỉ có trên mạng) đều không đúng nội dung bài.",
+      "tip": "MẸO 3S: Thấy từ khóa 'small independent cinemas show' → Quét đoạn 1 tìm động từ 'show' → Thấy ngay cụm 'foreign films, documentaries'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Only the newest action films\"",
-      "B": "phương án: \"Only films for children\"",
-      "C": "phương án: \"Foreign films and documentaries\"",
-      "D": "phương án: \"Films that are available only online\""
+      "A": "Chỉ những bộ phim hành động mới nhất — ❌ Sai (rạp độc lập chiếu cả phim cũ, không phải chỉ phim mới).",
+      "B": "Chỉ phim dành cho trẻ em — ❌ Sai (không hề giới hạn cho trẻ em).",
+      "C": "Phim nước ngoài và phim tài liệu — ✅ Đúng (nêu nguyên văn ở đoạn 1: 'foreign films, documentaries').",
+      "D": "Những phim chỉ có sẵn trực tuyến — ❌ Sai (bài nói khó tìm ở nơi khác, không phải chỉ chiếu online)."
     },
     "vocab_in_question": []
   },
@@ -1299,17 +1301,18 @@
     "correctAnswer": "B",
     "passage": "Many people enjoy watching films at home, but small independent cinemas are still popular in some towns. Unlike large multiplexes, they often show foreign films, documentaries, and older movies that are not easy to find elsewhere. Some organize special evenings where directors or actors talk to the audience after a screening.\n\nThe Riverside Cinema is one example. It opened in 1998 in a former railway building. The owners wanted to create a place where local people could enjoy films and meet others who shared their interests. In recent years, the cinema has introduced online booking and improved its sound system. However, the owners have kept the original seats in the oldest screening room because many customers like its traditional atmosphere.\n\nThe cinema also works with local schools. Students can attend special screenings and discuss how films tell stories through images, music, and dialogue. Although running a small cinema can be expensive, the owners believe it provides something valuable that streaming services cannot fully replace: a shared experience.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: When did the Riverside Cinema open?",
-      "why": "Phương án [B] '1998' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 1 (Reading 1)"
+      "topic": "Đọc quét con số (Scanning Year)",
+      "translation": "Rạp chiếu phim Riverside mở cửa vào năm nào?",
+      "evidence": "It opened in 1998 in a former railway building.",
+      "why": "Đoạn 2 câu thứ 2 nêu trực tiếp: 'It opened in 1998 in a former railway building.' (Nó mở cửa vào năm 1998 trong một tòa nhà ga đường sắt cũ) → Chọn [B] 1998.",
+      "wrong": "Các năm 1988 (A), 2008 (C), 2018 (D) đều là số năm nhiễu, không có trong bài.",
+      "tip": "MẸO 3S: Câu hỏi 'When... open?' → Quét mắt thật nhanh tìm con số năm 4 chữ số trong đoạn nói về Riverside Cinema → Thấy ngay 'opened in 1998'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"1988\"",
-      "B": "phương án: \"1998\"",
-      "C": "phương án: \"2008\"",
-      "D": "phương án: \"2018\""
+      "A": "Năm 1988 — ❌ Sai (không có trong bài).",
+      "B": "Năm 1998 — ✅ Đúng (đoạn 2 viết rõ: 'It opened in 1998').",
+      "C": "Năm 2008 — ❌ Sai (không có trong bài).",
+      "D": "Năm 2018 — ❌ Sai (không có trong bài)."
     },
     "vocab_in_question": []
   },
@@ -1329,17 +1332,18 @@
     "correctAnswer": "B",
     "passage": "Many people enjoy watching films at home, but small independent cinemas are still popular in some towns. Unlike large multiplexes, they often show foreign films, documentaries, and older movies that are not easy to find elsewhere. Some organize special evenings where directors or actors talk to the audience after a screening.\n\nThe Riverside Cinema is one example. It opened in 1998 in a former railway building. The owners wanted to create a place where local people could enjoy films and meet others who shared their interests. In recent years, the cinema has introduced online booking and improved its sound system. However, the owners have kept the original seats in the oldest screening room because many customers like its traditional atmosphere.\n\nThe cinema also works with local schools. Students can attend special screenings and discuss how films tell stories through images, music, and dialogue. Although running a small cinema can be expensive, the owners believe it provides something valuable that streaming services cannot fully replace: a shared experience.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Why have the owners kept the original seats in one screening room?",
-      "why": "Phương án [B] 'Customers appreciate the traditional atmosphere' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 1 (Reading 1)"
+      "topic": "Nguyên nhân - Kết quả (Why)",
+      "translation": "Tại sao các chủ rạp vẫn giữ lại những chiếc ghế ban đầu trong một phòng chiếu?",
+      "evidence": "However, the owners have kept the original seats in the oldest screening room because many customers like its traditional atmosphere.",
+      "why": "Câu cuối đoạn 2 giải thích rõ sau chữ 'because': '...because many customers like its traditional atmosphere.' (vì nhiều khách hàng thích bầu không khí truyền thống của nó). Trong đáp án, 'like' được viết lại bằng từ đồng nghĩa 'appreciate' (đánh giá cao/ưa thích) → Chọn [B].",
+      "wrong": "A (không có ghế mới), C (phòng không bao giờ dùng), D (luật pháp yêu cầu) đều sai sự thật so với bài đọc.",
+      "tip": "MẸO 3S: Thấy 'original seats' → Quét đoạn 2 thấy ngay '...original seats... because many customers like its traditional atmosphere' → Chốt đáp án có 'traditional atmosphere'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"New seats are not available\"",
-      "B": "phương án: \"Customers appreciate the traditional atmosphere\"",
-      "C": "phương án: \"The room is never used\"",
-      "D": "phương án: \"The seats are required by law\""
+      "A": "Ghế mới không có sẵn — ❌ Sai (không đề cập thiếu ghế mới).",
+      "B": "Khách hàng ưa thích bầu không khí truyền thống — ✅ Đúng ('like' = 'appreciate its traditional atmosphere').",
+      "C": "Phòng đó không bao giờ được sử dụng — ❌ Sai (vẫn đang chiếu phim đón khách).",
+      "D": "Những chiếc ghế là bắt buộc theo luật — ❌ Sai (giữ vì sở thích khách hàng, không phải do luật)."
     },
     "vocab_in_question": []
   },
@@ -1359,17 +1363,18 @@
     "correctAnswer": "B",
     "passage": "Many people enjoy watching films at home, but small independent cinemas are still popular in some towns. Unlike large multiplexes, they often show foreign films, documentaries, and older movies that are not easy to find elsewhere. Some organize special evenings where directors or actors talk to the audience after a screening.\n\nThe Riverside Cinema is one example. It opened in 1998 in a former railway building. The owners wanted to create a place where local people could enjoy films and meet others who shared their interests. In recent years, the cinema has introduced online booking and improved its sound system. However, the owners have kept the original seats in the oldest screening room because many customers like its traditional atmosphere.\n\nThe cinema also works with local schools. Students can attend special screenings and discuss how films tell stories through images, music, and dialogue. Although running a small cinema can be expensive, the owners believe it provides something valuable that streaming services cannot fully replace: a shared experience.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What does the cinema do with local schools?",
-      "why": "Phương án [B] 'It offers special film screenings and discussions' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 1 (Reading 1)"
+      "topic": "Đọc quét chi tiết (Scanning)",
+      "translation": "Rạp chiếu phim làm gì cùng với các trường học địa phương?",
+      "evidence": "The cinema also works with local schools. Students can attend special screenings and discuss how films tell stories through images, music, and dialogue.",
+      "why": "Đầu đoạn 3 viết: 'The cinema also works with local schools. Students can attend special screenings and discuss...' (Học sinh có thể tham dự các buổi chiếu đặc biệt và thảo luận...) → Khớp chính xác với [B].",
+      "wrong": "A (dạy học sinh xây rạp), C (cung cấp thiết bị làm phim miễn phí), D (mời học sinh làm diễn viên) đều không được nhắc tới.",
+      "tip": "MẸO 3S: Từ khóa 'local schools' → Nhìn ngay đầu đoạn 3 → Thấy 'attend special screenings and discuss' → Chọn ngay đáp án B!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"It teaches students to build cinemas\"",
-      "B": "phương án: \"It offers special film screenings and discussions\"",
-      "C": "phương án: \"It provides free film equipment\"",
-      "D": "phương án: \"It asks students to work as actors\""
+      "A": "Nó dạy học sinh cách xây dựng rạp chiếu phim — ❌ Sai.",
+      "B": "Nó tổ chức các buổi chiếu phim đặc biệt và các buổi thảo luận — ✅ Đúng (đoạn 3: 'special screenings and discuss').",
+      "C": "Nó cung cấp thiết bị làm phim miễn phí — ❌ Sai.",
+      "D": "Nó yêu cầu học sinh làm việc như diễn viên — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -1389,17 +1394,18 @@
     "correctAnswer": "C",
     "passage": "Sea turtles spend most of their lives in the ocean, but females return to beaches to lay their eggs. After the eggs hatch, the baby turtles move toward the sea. This journey can be dangerous because birds and other animals may eat them, while artificial lights from roads and hotels can lead them away from the water.\n\nPlastic pollution is another serious problem. Turtles sometimes mistake plastic bags for food, and fishing nets can trap them underwater. To help protect them, conservation groups organize beach clean-ups and work with local businesses to reduce light pollution during nesting season. Volunteers also record the number of nests they find so that researchers can understand whether turtle populations are increasing or decreasing.\n\nTourists can help, too. They should avoid leaving rubbish on the beach, keep a safe distance from nests, and follow local instructions. Small actions may seem unimportant, but when many people make responsible choices, they can help protect wildlife for the future.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Where do female sea turtles lay their eggs?",
-      "why": "Phương án [C] 'On beaches' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 2 (Reading 2)"
+      "topic": "Đọc quét vị trí (Where)",
+      "translation": "Rùa biển cái đẻ trứng ở đâu?",
+      "evidence": "Sea turtles spend most of their lives in the ocean, but females return to beaches to lay their eggs.",
+      "why": "Ngay câu đầu tiên của bài đọc viết: '...but females return to beaches to lay their eggs.' (nhưng con cái quay trở lại các bãi biển để đẻ trứng) → Chọn [C] On beaches.",
+      "wrong": "A (dưới đại dương) là nơi sống phần lớn cuộc đời, không phải nơi đẻ trứng; B (trong lưới đánh cá) và D (gần đường bộ) là mối nguy hiểm.",
+      "tip": "MẸO 3S: Câu hỏi 'Where... lay their eggs?' → Đọc ngay câu 1 đoạn 1 → Thấy 'return to beaches to lay their eggs' → Chọn 'On beaches'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"In the ocean\"",
-      "B": "phương án: \"In fishing nets\"",
-      "C": "phương án: \"On beaches\"",
-      "D": "phương án: \"Near roads\""
+      "A": "Trong đại dương — ❌ Sai (chúng sống ở đại dương nhưng lên bãi biển đẻ trứng).",
+      "B": "Trong lưới đánh cá — ❌ Sai (lưới đánh cá là bẫy gây hại).",
+      "C": "Trên các bãi biển — ✅ Đúng (câu 1: 'females return to beaches to lay their eggs').",
+      "D": "Gần những con đường — ❌ Sai (đèn từ đường làm rùa con lạc hướng)."
     },
     "vocab_in_question": []
   },
@@ -1419,17 +1425,18 @@
     "correctAnswer": "A",
     "passage": "Sea turtles spend most of their lives in the ocean, but females return to beaches to lay their eggs. After the eggs hatch, the baby turtles move toward the sea. This journey can be dangerous because birds and other animals may eat them, while artificial lights from roads and hotels can lead them away from the water.\n\nPlastic pollution is another serious problem. Turtles sometimes mistake plastic bags for food, and fishing nets can trap them underwater. To help protect them, conservation groups organize beach clean-ups and work with local businesses to reduce light pollution during nesting season. Volunteers also record the number of nests they find so that researchers can understand whether turtle populations are increasing or decreasing.\n\nTourists can help, too. They should avoid leaving rubbish on the beach, keep a safe distance from nests, and follow local instructions. Small actions may seem unimportant, but when many people make responsible choices, they can help protect wildlife for the future.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: How can artificial lights harm baby turtles?",
-      "why": "Phương án [A] 'They can lead them away from the sea' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 2 (Reading 2)"
+      "topic": "Đọc quét chi tiết (How)",
+      "translation": "Ánh sáng nhân tạo có thể gây hại cho rùa con như thế nào?",
+      "evidence": "This journey can be dangerous because birds and other animals may eat them, while artificial lights from roads and hotels can lead them away from the water.",
+      "why": "Cuối đoạn 1 nêu rõ: '...while artificial lights from roads and hotels can lead them away from the water.' (ánh sáng nhân tạo từ đường sá và khách sạn có thể dẫn chúng đi xa khỏi mặt nước/biển) → Trùng khớp 100% với [A] 'lead them away from the sea'.",
+      "wrong": "B (làm trứng nở sớm), C (thu hút nhiều thức ăn hơn), D (làm nước lạnh hơn) đều không đúng.",
+      "tip": "MẸO 3S: Thấy từ khóa 'artificial lights' → Quét cuối đoạn 1 thấy ngay 'lead them away from the water' (= away from the sea)!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"They can lead them away from the sea\"",
-      "B": "phương án: \"They make the eggs hatch too early\"",
-      "C": "phương án: \"They attract more food\"",
-      "D": "phương án: \"They make the water colder\""
+      "A": "Chúng có thể dẫn rùa con đi lạc xa khỏi biển — ✅ Đúng (đoạn 1: 'lead them away from the water').",
+      "B": "Chúng khiến trứng nở quá sớm — ❌ Sai.",
+      "C": "Chúng thu hút nhiều thức ăn hơn — ❌ Sai.",
+      "D": "Chúng làm cho nước biển lạnh hơn — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -1449,17 +1456,18 @@
     "correctAnswer": "B",
     "passage": "Sea turtles spend most of their lives in the ocean, but females return to beaches to lay their eggs. After the eggs hatch, the baby turtles move toward the sea. This journey can be dangerous because birds and other animals may eat them, while artificial lights from roads and hotels can lead them away from the water.\n\nPlastic pollution is another serious problem. Turtles sometimes mistake plastic bags for food, and fishing nets can trap them underwater. To help protect them, conservation groups organize beach clean-ups and work with local businesses to reduce light pollution during nesting season. Volunteers also record the number of nests they find so that researchers can understand whether turtle populations are increasing or decreasing.\n\nTourists can help, too. They should avoid leaving rubbish on the beach, keep a safe distance from nests, and follow local instructions. Small actions may seem unimportant, but when many people make responsible choices, they can help protect wildlife for the future.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What is one danger caused by plastic pollution?",
-      "why": "Phương án [B] 'Turtles may eat plastic by mistake' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 2 (Reading 2)"
+      "topic": "Đọc quét chi tiết (Scanning)",
+      "translation": "Một mối nguy hiểm gây ra bởi ô nhiễm nhựa là gì?",
+      "evidence": "Turtles sometimes mistake plastic bags for food, and fishing nets can trap them underwater.",
+      "why": "Đầu đoạn 2 viết: 'Plastic pollution is another serious problem. Turtles sometimes mistake plastic bags for food...' (Rùa đôi khi nhầm túi ni lông là thức ăn). Cụm 'mistake X for food' đồng nghĩa với 'eat plastic by mistake' (ăn nhầm nhựa) → Chọn [B].",
+      "wrong": "A (không tìm được bãi biển), C (biển quá sâu), D (chim ngừng ghé bờ) đều sai thông tin.",
+      "tip": "MẸO 3S: Thấy 'plastic pollution' → Nhìn ngay đầu đoạn 2 → 'mistake plastic bags for food' = 'eat plastic by mistake'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Turtles cannot find beaches\"",
-      "B": "phương án: \"Turtles may eat plastic by mistake\"",
-      "C": "phương án: \"The ocean becomes too deep\"",
-      "D": "phương án: \"Birds stop visiting the coast\""
+      "A": "Rùa không thể tìm thấy bãi biển — ❌ Sai.",
+      "B": "Rùa có thể ăn nhầm nhựa — ✅ Đúng ('mistake plastic bags for food' = ăn nhầm nhựa).",
+      "C": "Đại dương trở nên quá sâu — ❌ Sai.",
+      "D": "Các loài chim ngừng ghé thăm bờ biển — ❌ Sai."
     },
     "vocab_in_question": [
       {
@@ -1484,17 +1492,18 @@
     "correctAnswer": "B",
     "passage": "Sea turtles spend most of their lives in the ocean, but females return to beaches to lay their eggs. After the eggs hatch, the baby turtles move toward the sea. This journey can be dangerous because birds and other animals may eat them, while artificial lights from roads and hotels can lead them away from the water.\n\nPlastic pollution is another serious problem. Turtles sometimes mistake plastic bags for food, and fishing nets can trap them underwater. To help protect them, conservation groups organize beach clean-ups and work with local businesses to reduce light pollution during nesting season. Volunteers also record the number of nests they find so that researchers can understand whether turtle populations are increasing or decreasing.\n\nTourists can help, too. They should avoid leaving rubbish on the beach, keep a safe distance from nests, and follow local instructions. Small actions may seem unimportant, but when many people make responsible choices, they can help protect wildlife for the future.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Why do volunteers record the number of nests?",
-      "why": "Phương án [B] 'To help researchers monitor turtle populations' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 2 (Reading 2)"
+      "topic": "Mục đích hành động (Why)",
+      "translation": "Tại sao các tình nguyện viên ghi chép lại số lượng tổ rùa?",
+      "evidence": "Volunteers also record the number of nests they find so that researchers can understand whether turtle populations are increasing or decreasing.",
+      "why": "Câu cuối đoạn 2 viết: 'Volunteers also record the number of nests they find so that researchers can understand whether turtle populations are increasing or decreasing.' (để các nhà nghiên cứu hiểu được quần thể rùa đang tăng hay giảm → tức là theo dõi/giám sát số lượng rùa: 'monitor turtle populations') → Chọn [B].",
+      "wrong": "A (quyết định nơi xây khách sạn), C (thu hút du khách), D (đếm thuyền đánh cá) đều sai.",
+      "tip": "MẸO 3S: Thấy 'volunteers record the number of nests' → Đọc ngay sau chữ 'so that': 'researchers can understand... turtle populations' → Chọn đáp án có 'researchers... turtle populations'!"
     },
     "choice_breakdown": {
-      "A": "nên làm (lời khuyên)",
-      "B": "động từ nguyên mẫu có to (to help researchers monitor turtle populations)",
-      "C": "động từ nguyên mẫu có to (to attract more tourists)",
-      "D": "động từ nguyên mẫu có to (to count the number of fishing boats)"
+      "A": "Để quyết định nơi nên xây khách sạn — ❌ Sai.",
+      "B": "Để giúp các nhà nghiên cứu theo dõi quần thể rùa — ✅ Đúng ('researchers... turtle populations').",
+      "C": "Để thu hút thêm nhiều khách du lịch — ❌ Sai.",
+      "D": "Để đếm số lượng tàu thuyền đánh cá — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -1514,17 +1523,18 @@
     "correctAnswer": "C",
     "passage": "Sea turtles spend most of their lives in the ocean, but females return to beaches to lay their eggs. After the eggs hatch, the baby turtles move toward the sea. This journey can be dangerous because birds and other animals may eat them, while artificial lights from roads and hotels can lead them away from the water.\n\nPlastic pollution is another serious problem. Turtles sometimes mistake plastic bags for food, and fishing nets can trap them underwater. To help protect them, conservation groups organize beach clean-ups and work with local businesses to reduce light pollution during nesting season. Volunteers also record the number of nests they find so that researchers can understand whether turtle populations are increasing or decreasing.\n\nTourists can help, too. They should avoid leaving rubbish on the beach, keep a safe distance from nests, and follow local instructions. Small actions may seem unimportant, but when many people make responsible choices, they can help protect wildlife for the future.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What is the main message of the final paragraph?",
-      "why": "Phương án [C] 'Small responsible actions can help protect wildlife' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 2 (Reading 2)"
+      "topic": "Thông điệp đoạn kết (Main Message)",
+      "translation": "Thông điệp chính của đoạn văn cuối cùng là gì?",
+      "evidence": "Small actions may seem unimportant, but when many people make responsible choices, they can help protect wildlife for the future.",
+      "why": "Câu kết bài khẳng định: 'Small actions may seem unimportant, but when many people make responsible choices, they can help protect wildlife for the future.' (Những hành động nhỏ có trách nhiệm có thể giúp bảo vệ động vật hoang dã cho tương lai) → Khớp hoàn toàn với [C].",
+      "wrong": "A (chỉ nhà khoa học mới bảo vệ được) sai vì bài nói 'Tourists can help, too'; B (tránh mọi bãi biển) sai vì chỉ cần giữ khoảng cách và không xả rác; D (không còn nguy hiểm) sai.",
+      "tip": "MẸO 3S: Hỏi 'message of the final paragraph' → Đọc câu cuối cùng của bài: 'Small actions... responsible choices... protect wildlife' → Chọn đáp án C!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Only scientists can protect wildlife\"",
-      "B": "nên làm (lời khuyên)",
-      "C": "phương án: \"Small responsible actions can help protect wildlife\"",
-      "D": "phương án: \"Sea turtles are no longer in danger\""
+      "A": "Chỉ các nhà khoa học mới có thể bảo vệ động vật hoang dã — ❌ Sai (du khách cũng giúp được).",
+      "B": "Du khách nên tránh tất cả các bãi biển — ❌ Sai (chỉ cần không xả rác và giữ khoảng cách an toàn).",
+      "C": "Những hành động nhỏ có trách nhiệm có thể giúp bảo vệ động vật hoang dã — ✅ Đúng (trùng khớp câu kết bài).",
+      "D": "Rùa biển không còn gặp nguy hiểm nữa — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -2759,17 +2769,18 @@
     "correctAnswer": "A",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Mục đích chính / Ý chính của bài đọc là gì?",
-      "why": "Đáp án A thâu tóm toàn bộ nội dung của bài đọc một cách bao quát và chính xác nhất.",
-      "wrong": "Các phương án khác chỉ là chi tiết phụ hoặc không được đề cập trong bài.",
-      "tip": "MẸO QUA MÔN: Câu hỏi 'main purpose / main idea' thường nằm ở câu chủ đề đoạn 1 và đoạn kết luận!",
-      "topic": "Kỹ năng đọc hiểu tổng quát"
+      "topic": "Ý chính (Main Idea)",
+      "translation": "Mục đích chính của bài đọc là gì?",
+      "evidence": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre.",
+      "why": "Toàn bài mô tả dự án 'Car-Free Saturday' (Thứ Bảy không xe hơi) ở thị trấn Bellport: lý do ra đời, thời gian hoạt động, tác động tích cực lên cửa hàng/môi trường và một vài nhược điểm nhỏ → Chọn [A].",
+      "wrong": "B (cách làm nhà chim), C (so sánh tàu hỏa với máy bay), D (tranh luận cấm xe ở mọi thị trấn) đều sai phạm vi bài đọc.",
+      "tip": "MẸO 3S: Đọc câu 1 đoạn 1 thấy ngay tên dự án 'Car-Free Saturday' của thị trấn Bellport, đoạn 3 nói kết quả tăng doanh số, đoạn 4 nói hạn chế → Chọn A ('a town's car-free weekend project and its effects')!"
     },
     "choice_breakdown": {
-      "A": "động từ nguyên mẫu có to (to describe a town's car-free weekend project and its effects.)",
-      "B": "động từ nguyên mẫu có to (to explain how to build birdhouses.)",
-      "C": "động từ nguyên mẫu có to (to compare train travel with flying.)",
-      "D": "nên làm (lời khuyên)"
+      "A": "Mô tả dự án cuối tuần không xe hơi của một thị trấn và các tác động của nó — ✅ Đúng.",
+      "B": "Giải thích cách đóng tổ chim — ❌ Sai (đây chỉ là 1 chi tiết phụ ở đoạn 3).",
+      "C": "So sánh việc đi tàu hỏa với đi máy bay — ❌ Sai (không hề nhắc tới máy bay).",
+      "D": "Lập luận rằng ô tô nên bị cấm ở mọi thị trấn — ❌ Sai (chỉ kể về dự án tại Bellport)."
     },
     "vocab_in_question": []
   },
@@ -2789,17 +2800,18 @@
     "correctAnswer": "C",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Why was the project first introduced?",
-      "why": "Phương án [C] 'Because residents complained about traffic noise and air pollution.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Nguyên nhân (Why)",
+      "translation": "Tại sao dự án này lần đầu tiên được đưa vào áp dụng?",
+      "evidence": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre.",
+      "why": "Ngay câu đầu tiên đoạn 1 viết: '...introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre.' (sau khi cư dân phàn nàn về tiếng ồn giao thông và ô nhiễm không khí) → Chọn [C].",
+      "wrong": "A (thu hút người nổi tiếng), B (đường quá hẹp cho xe buýt), D (giảm giá vé tàu) đều không có trong bài.",
+      "tip": "MẸO 3S: Thấy 'introduced' trong câu hỏi → Nhìn ngay câu 1 đoạn 1 thấy '...introduced... after residents complained about traffic noise and air pollution' → Chọn C!"
     },
     "choice_breakdown": {
-      "A": "động từ nguyên mẫu có to (to attract international celebrities.)",
-      "B": "được/bị thực hiện (thể bị động Quá khứ đơn)",
-      "C": "sự ô nhiễm môi trường",
-      "D": "động từ nguyên mẫu có to (to reduce the price of train tickets.)"
+      "A": "Để thu hút các ngôi sao quốc tế — ❌ Sai.",
+      "B": "Vì đường chính quá hẹp cho xe buýt — ❌ Sai (xe buýt vẫn được đi qua bình thường).",
+      "C": "Vì người dân phàn nàn về tiếng ồn giao thông và ô nhiễm không khí — ✅ Đúng (trích nguyên văn câu 1).",
+      "D": "Để giảm giá vé tàu hỏa — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -2819,17 +2831,18 @@
     "correctAnswer": "B",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: When is the main street closed to private cars?",
-      "why": "Phương án [B] 'On Saturdays from 9 a.m. to 6 p.m., from May to September.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét thời gian (When)",
+      "translation": "Khi nào con đường chính bị đóng cửa đối với xe ô tô cá nhân?",
+      "evidence": "From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m.",
+      "why": "Câu 2 đoạn 1 ghi chính xác: 'From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m.' (Từ tháng 5 đến tháng 9, vào mỗi thứ Bảy từ 9 giờ sáng đến 6 giờ chiều) → Chọn [B].",
+      "wrong": "A (mọi ngày trong tuần), C (Chủ nhật mùa đông), D (chỉ giờ ăn trưa) đều sai lịch trình nêu trong bài.",
+      "tip": "MẸO 3S: Câu hỏi 'When... closed to private cars?' → Quét đoạn 1 lấy đủ 3 mốc: 'May to September' + 'every Saturday' + '9 a.m. and 6 p.m.' → Chọn B!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Every weekday, from 9 a.m. to 6 p.m.\"",
-      "B": "phương án: \"On Saturdays from 9 a.m. to 6 p.m., from May to September.\"",
-      "C": "phương án: \"Every Sunday in winter.\"",
-      "D": "phương án: \"Only around lunchtime.\""
+      "A": "Mỗi ngày trong tuần, từ 9h sáng đến 6h chiều — ❌ Sai (chỉ thứ Bảy).",
+      "B": "Vào các ngày thứ Bảy từ 9h sáng đến 6h chiều, từ tháng 5 đến tháng 9 — ✅ Đúng.",
+      "C": "Mỗi Chủ nhật vào mùa đông — ❌ Sai.",
+      "D": "Chỉ vào khoảng giờ ăn trưa — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -2849,17 +2862,18 @@
     "correctAnswer": "D",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: How far is the train station from the town centre?",
-      "why": "Phương án [D] 'A ten-minute walk.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét khoảng cách (How far)",
+      "translation": "Nhà ga xe lửa cách trung tâm thị trấn bao xa?",
+      "evidence": "The train station is only a ten-minute walk from the town centre.",
+      "why": "Câu đầu đoạn 2 viết: 'The train station is only a ten-minute walk from the town centre.' (chỉ mất 10 phút đi bộ từ trung tâm thị trấn) → Chọn [D] A ten-minute walk.",
+      "wrong": "A (cạnh cảng cũ), B (1 giờ lái xe), C (20 phút đi xe buýt - nhầm với tần suất xe buýt trung chuyển miễn phí chạy 20 phút/chuyến) đều sai.",
+      "tip": "MẸO 3S: Thấy 'How far... train station' → Nhìn đầu đoạn 2 thấy ngay 'ten-minute walk' → Đừng bị bẫy 'twenty minutes' ở câu sau (đó là tần suất shuttle bus)!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"It is next to the old harbour.\"",
-      "B": "phương án: \"A one-hour drive.\"",
-      "C": "phương án: \"A twenty-minute bus ride.\"",
-      "D": "phương án: \"A ten-minute walk.\""
+      "A": "Nó nằm ngay cạnh cảng cũ — ❌ Sai.",
+      "B": "Một giờ lái xe — ❌ Sai.",
+      "C": "Hai mươi phút đi xe buýt — ❌ Sai (bẫy từ 'every twenty minutes' là tần suất xe trung chuyển).",
+      "D": "Mười phút đi bộ — ✅ Đúng (đoạn 2: 'only a ten-minute walk')."
     },
     "vocab_in_question": []
   },
@@ -2879,17 +2893,18 @@
     "correctAnswer": "C",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What can visitors do with local volunteers?",
-      "why": "Phương án [C] 'Join a guided walk around the harbour and wetland.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét chi tiết (Scanning)",
+      "translation": "Du khách có thể làm gì cùng với các tình nguyện viên địa phương?",
+      "evidence": "Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.",
+      "why": "Đoạn 2 nói: '...or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland...' (tham gia chuyến đi bộ có hướng dẫn do tình nguyện viên dẫn đầu đi qua bến cảng cũ và vùng đất ngập nước) → Chọn [C].",
+      "wrong": "A (xây ga tàu mới), B (xem bóng đá chuyên nghiệp), D (đi thuyền sang nước khác) đều không có trong bài.",
+      "tip": "MẸO 3S: Thấy từ khóa 'volunteers' → Quét đoạn 2 thấy ngay 'join a guided walk led by volunteers... old harbour and a nearby wetland' → Chọn C!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Build a new train station.\"",
-      "B": "phương án: \"Attend a professional football match.\"",
-      "C": "phương án: \"Join a guided walk around the harbour and wetland.\"",
-      "D": "phương án: \"Take a boat to another country.\""
+      "A": "Xây dựng một nhà ga xe lửa mới — ❌ Sai.",
+      "B": "Tham dự một trận bóng đá chuyên nghiệp — ❌ Sai.",
+      "C": "Tham gia chuyến đi bộ có hướng dẫn quanh bến cảng và vùng đất ngập nước — ✅ Đúng.",
+      "D": "Đi thuyền đến một quốc gia khác — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -2909,17 +2924,18 @@
     "correctAnswer": "A",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Why were some shop owners worried at first?",
-      "why": "Phương án [A] 'They expected fewer drivers to mean fewer customers.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét tâm lý / nguyên nhân",
+      "translation": "Tại sao một số chủ cửa hàng ban đầu lại cảm thấy lo lắng?",
+      "evidence": "At first, some shop owners worried that fewer drivers would mean fewer customers.",
+      "why": "Câu đầu tiên đoạn 3 nêu trực tiếp: 'At first, some shop owners worried that fewer drivers would mean fewer customers.' (họ lo rằng ít người lái xe hơn sẽ đồng nghĩa với ít khách hàng hơn) → Chọn [A].",
+      "wrong": "B (nghĩ thư viện đóng cửa), C (không muốn khách thuê xe đạp), D (bị buộc chuyển cửa hàng) đều sai.",
+      "tip": "MẸO 3S: Thấy 'shop owners worried at first' → Đọc ngay câu đầu đoạn 3 thấy 'fewer drivers would mean fewer customers' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"They expected fewer drivers to mean fewer customers.\"",
-      "B": "phương án: \"They thought the library would close.\"",
-      "C": "phương án: \"They did not want visitors to rent bicycles.\"",
-      "D": "được/bị thực hiện (thể bị động Quá khứ đơn)"
+      "A": "Họ dự đoán ít người lái xe hơn sẽ đồng nghĩa ít khách hàng hơn — ✅ Đúng.",
+      "B": "Họ nghĩ thư viện sẽ đóng cửa — ❌ Sai.",
+      "C": "Họ không muốn du khách thuê xe đạp — ❌ Sai.",
+      "D": "Họ bị yêu cầu di dời cửa hàng — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -2939,17 +2955,18 @@
     "correctAnswer": "D",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What happened to several local businesses after the project began?",
-      "why": "Phương án [D] 'They reported higher weekend sales than before.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét kết quả (What happened)",
+      "translation": "Điều gì đã xảy ra với một vài doanh nghiệp địa phương sau khi dự án bắt đầu?",
+      "evidence": "Several businesses reported higher weekend sales than before the project began.",
+      "why": "Đoạn 3 viết: 'Several businesses reported higher weekend sales than before the project began.' (Nhiều cơ sở kinh doanh báo cáo doanh thu cuối tuần cao hơn trước khi dự án bắt đầu) → Trùng khớp từng chữ với [D].",
+      "wrong": "A (chuyển ra ga tàu), B (phải đóng cửa cuối tuần), C (ngừng bán đồ ăn uống) đều trái ngược với bài đọc.",
+      "tip": "MẸO 3S: Thấy 'several local businesses' → Quét đoạn 3 thấy 'Several businesses reported higher weekend sales' → Chọn D!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"They moved to the train station.\"",
-      "B": "phương án: \"They had to close at weekends.\"",
-      "C": "sân trượt băng (ice rink)",
-      "D": "phương án: \"They reported higher weekend sales than before.\""
+      "A": "Họ chuyển ra nhà ga xe lửa — ❌ Sai.",
+      "B": "Họ phải đóng cửa vào cuối tuần — ❌ Sai (doanh thu cuối tuần tăng vọt).",
+      "C": "Họ ngừng bán đồ ăn và thức uống — ❌ Sai (du khách ngồi quán cà phê nhiều hơn).",
+      "D": "Họ báo cáo doanh thu cuối tuần cao hơn trước đây — ✅ Đúng (nêu nguyên văn ở đoạn 3)."
     },
     "vocab_in_question": []
   },
@@ -2969,17 +2986,18 @@
     "correctAnswer": "B",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Who takes part in the library's birdhouse workshop?",
-      "why": "Phương án [B] 'Local children.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét đối tượng (Who)",
+      "translation": "Ai tham gia vào buổi workshop làm tổ chim của thư viện?",
+      "evidence": "Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.",
+      "why": "Câu cuối đoạn 3 viết: 'Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses...' ('they' ở đây chính là 'Local children' - trẻ em địa phương) → Chọn [B].",
+      "wrong": "A (cảnh sát), C (chỉ khách nước ngoài), D (chủ cửa hàng) đều sai.",
+      "tip": "MẸO 3S: Thấy 'birdhouse workshop' → Đọc câu cuối đoạn 3 → Chủ ngữ đứng trước dấu hai chấm là 'Local children' → Chọn B!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Police officers.\"",
-      "B": "phương án: \"Local children.\"",
-      "C": "phương án: \"Foreign tourists only.\"",
-      "D": "phương án: \"Shop owners.\""
+      "A": "Cảnh sát — ❌ Sai.",
+      "B": "Trẻ em địa phương — ✅ Đúng (câu cuối đoạn 3: 'Local children... library runs a workshop where they build birdhouses').",
+      "C": "Chỉ du khách nước ngoài — ❌ Sai.",
+      "D": "Các chủ cửa hàng — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -2999,17 +3017,18 @@
     "correctAnswer": "B",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Which problem with the scheme is mentioned?",
-      "why": "Phương án [B] 'Buses can become crowded around lunchtime.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét vấn đề (Which problem)",
+      "translation": "Vấn đề nào của kế hoạch này được nhắc tới trong bài?",
+      "evidence": "The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime.",
+      "why": "Hai câu đầu đoạn cuối viết: 'The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime.' (xe buýt có thể trở nên đông đúc vào khoảng giờ ăn trưa) → Khớp chính xác với [B].",
+      "wrong": "A (cấm đi bộ gần cảng), C (mọi cửa hàng đóng thứ Bảy), D (không có ga tàu) đều sai thông tin bài đọc.",
+      "tip": "MẸO 3S: Thấy từ khóa 'problem with the scheme' → Nhảy thẳng xuống đầu đoạn cuối (đoạn 4) → Thấy ngay 'buses can become crowded around lunchtime' → Chọn B!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Visitors are not allowed to walk near the harbour.\"",
-      "B": "đông đúc, chen chúc",
-      "C": "phương án: \"All local shops are closed on Saturdays.\"",
-      "D": "phương án: \"The town has no train station.\""
+      "A": "Du khách không được đi bộ gần bến cảng — ❌ Sai (có tour đi bộ qua bến cảng).",
+      "B": "Xe buýt có thể trở nên đông đúc vào khoảng giờ ăn trưa — ✅ Đúng (trích nguyên văn đoạn 4).",
+      "C": "Tất cả cửa hàng địa phương đóng cửa vào thứ Bảy — ❌ Sai.",
+      "D": "Thị trấn không có nhà ga xe lửa — ❌ Sai (ga tàu cách trung tâm 10 phút đi bộ)."
     },
     "vocab_in_question": []
   },
@@ -3029,17 +3048,18 @@
     "correctAnswer": "A",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train.\n \n The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n \n At first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n \n The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Từ trong bài đọc gần nghĩa nhất với từ nào?",
-      "why": "Trong ngữ cảnh bài đọc, từ này đồng nghĩa với 'a project or plan'.",
-      "wrong": "Các từ khác mang nghĩa hoàn toàn khác hoặc không phù hợp ngữ cảnh.",
-      "tip": "MẸO QUA MÔN: Thay thế từ đáp án vào câu văn chứa từ gốc để kiểm tra xem câu có giữ nguyên nghĩa logic không!",
-      "topic": "Từ vựng trong ngữ cảnh"
+      "topic": "Từ vựng trong ngữ cảnh",
+      "translation": "Trong đoạn văn cuối, từ \"scheme\" gần nghĩa nhất với ____.",
+      "evidence": "The scheme has a few problems.",
+      "why": "Trong toàn bài, 'Car-Free Saturday' ban đầu được gọi là 'a project' (một dự án), sau gọi là 'the programme' (chương trình), và ở đoạn cuối gọi là 'The scheme' (kế hoạch/dự án). Vậy 'scheme' đồng nghĩa với 'a project or plan' → Chọn [A].",
+      "wrong": "B (chuyến đi), C (hình phạt), D (loại phương tiện) đều sai nghĩa của từ 'scheme'.",
+      "tip": "MẸO 3S: Từ vựng 'scheme' = 'project / plan' (dự án / kế hoạch quy mô lớn). Trong đoạn trước vừa nhắc 'project' và 'programme' → Chọn ngay 'a project or plan'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"a project or plan\"",
-      "B": "phương án: \"a journey\"",
-      "C": "hình phạt, mức phạt",
-      "D": "phương án: \"a type of vehicle\""
+      "A": "một dự án hoặc kế hoạch — ✅ Đúng ('scheme' = project/plan).",
+      "B": "một chuyến hành trình — ❌ Sai.",
+      "C": "một hình phạt — ❌ Sai.",
+      "D": "một loại phương tiện giao thông — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -4279,17 +4299,18 @@
     "correctAnswer": "A",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Mục đích chính / Ý chính của bài đọc là gì?",
-      "why": "Đáp án A thâu tóm toàn bộ nội dung của bài đọc một cách bao quát và chính xác nhất.",
-      "wrong": "Các phương án khác chỉ là chi tiết phụ hoặc không được đề cập trong bài.",
-      "tip": "MẸO QUA MÔN: Câu hỏi 'main purpose / main idea' thường nằm ở câu chủ đề đoạn 1 và đoạn kết luận!",
-      "topic": "Kỹ năng đọc hiểu tổng quát"
+      "topic": "Ý chính (Main Idea)",
+      "translation": "Mục đích chính của bài đọc là gì?",
+      "evidence": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre.",
+      "why": "Toàn bài mô tả dự án 'Car-Free Saturday' (Thứ Bảy không xe hơi) ở thị trấn Bellport: lý do ra đời, thời gian hoạt động, tác động tích cực lên cửa hàng/môi trường và một vài nhược điểm nhỏ → Chọn [A].",
+      "wrong": "B (cách làm nhà chim), C (so sánh tàu hỏa với máy bay), D (tranh luận cấm xe ở mọi thị trấn) đều sai phạm vi bài đọc.",
+      "tip": "MẸO 3S: Đọc câu 1 đoạn 1 thấy ngay tên dự án 'Car-Free Saturday' của thị trấn Bellport, đoạn 3 nói kết quả tăng doanh số, đoạn 4 nói hạn chế → Chọn A ('a town's car-free weekend project and its effects')!"
     },
     "choice_breakdown": {
-      "A": "động từ nguyên mẫu có to (to describe a town's car-free weekend project and its effects.)",
-      "B": "động từ nguyên mẫu có to (to explain how to build birdhouses.)",
-      "C": "động từ nguyên mẫu có to (to compare train travel with flying.)",
-      "D": "nên làm (lời khuyên)"
+      "A": "Mô tả dự án cuối tuần không xe hơi của một thị trấn và các tác động của nó — ✅ Đúng.",
+      "B": "Giải thích cách đóng tổ chim — ❌ Sai (đây chỉ là 1 chi tiết phụ ở đoạn 3).",
+      "C": "So sánh việc đi tàu hỏa với đi máy bay — ❌ Sai (không hề nhắc tới máy bay).",
+      "D": "Lập luận rằng ô tô nên bị cấm ở mọi thị trấn — ❌ Sai (chỉ kể về dự án tại Bellport)."
     },
     "vocab_in_question": []
   },
@@ -4309,17 +4330,18 @@
     "correctAnswer": "C",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Why was the project first introduced?",
-      "why": "Phương án [C] 'Because residents complained about traffic noise and air pollution.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Nguyên nhân (Why)",
+      "translation": "Tại sao dự án này lần đầu tiên được đưa vào áp dụng?",
+      "evidence": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre.",
+      "why": "Ngay câu đầu tiên đoạn 1 viết: '...introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre.' (sau khi cư dân phàn nàn về tiếng ồn giao thông và ô nhiễm không khí) → Chọn [C].",
+      "wrong": "A (thu hút người nổi tiếng), B (đường quá hẹp cho xe buýt), D (giảm giá vé tàu) đều không có trong bài.",
+      "tip": "MẸO 3S: Thấy 'introduced' trong câu hỏi → Nhìn ngay câu 1 đoạn 1 thấy '...introduced... after residents complained about traffic noise and air pollution' → Chọn C!"
     },
     "choice_breakdown": {
-      "A": "động từ nguyên mẫu có to (to attract international celebrities.)",
-      "B": "được/bị thực hiện (thể bị động Quá khứ đơn)",
-      "C": "sự ô nhiễm môi trường",
-      "D": "động từ nguyên mẫu có to (to reduce the price of train tickets.)"
+      "A": "Để thu hút các ngôi sao quốc tế — ❌ Sai.",
+      "B": "Vì đường chính quá hẹp cho xe buýt — ❌ Sai (xe buýt vẫn được đi qua bình thường).",
+      "C": "Vì người dân phàn nàn về tiếng ồn giao thông và ô nhiễm không khí — ✅ Đúng (trích nguyên văn câu 1).",
+      "D": "Để giảm giá vé tàu hỏa — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -4339,17 +4361,18 @@
     "correctAnswer": "B",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: When is the main street closed to private cars?",
-      "why": "Phương án [B] 'On Saturdays from 9 a.m. to 6 p.m., from May to September.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét thời gian (When)",
+      "translation": "Khi nào con đường chính bị đóng cửa đối với xe ô tô cá nhân?",
+      "evidence": "From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m.",
+      "why": "Câu 2 đoạn 1 ghi chính xác: 'From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m.' (Từ tháng 5 đến tháng 9, vào mỗi thứ Bảy từ 9 giờ sáng đến 6 giờ chiều) → Chọn [B].",
+      "wrong": "A (mọi ngày trong tuần), C (Chủ nhật mùa đông), D (chỉ giờ ăn trưa) đều sai lịch trình nêu trong bài.",
+      "tip": "MẸO 3S: Câu hỏi 'When... closed to private cars?' → Quét đoạn 1 lấy đủ 3 mốc: 'May to September' + 'every Saturday' + '9 a.m. and 6 p.m.' → Chọn B!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Every weekday, from 9 a.m. to 6 p.m.\"",
-      "B": "phương án: \"On Saturdays from 9 a.m. to 6 p.m., from May to September.\"",
-      "C": "phương án: \"Every Sunday in winter.\"",
-      "D": "phương án: \"Only around lunchtime.\""
+      "A": "Mỗi ngày trong tuần, từ 9h sáng đến 6h chiều — ❌ Sai (chỉ thứ Bảy).",
+      "B": "Vào các ngày thứ Bảy từ 9h sáng đến 6h chiều, từ tháng 5 đến tháng 9 — ✅ Đúng.",
+      "C": "Mỗi Chủ nhật vào mùa đông — ❌ Sai.",
+      "D": "Chỉ vào khoảng giờ ăn trưa — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -4369,17 +4392,18 @@
     "correctAnswer": "D",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: How far is the train station from the town centre?",
-      "why": "Phương án [D] 'A ten-minute walk.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét khoảng cách (How far)",
+      "translation": "Nhà ga xe lửa cách trung tâm thị trấn bao xa?",
+      "evidence": "The train station is only a ten-minute walk from the town centre.",
+      "why": "Câu đầu đoạn 2 viết: 'The train station is only a ten-minute walk from the town centre.' (chỉ mất 10 phút đi bộ từ trung tâm thị trấn) → Chọn [D] A ten-minute walk.",
+      "wrong": "A (cạnh cảng cũ), B (1 giờ lái xe), C (20 phút đi xe buýt - nhầm với tần suất xe buýt trung chuyển miễn phí chạy 20 phút/chuyến) đều sai.",
+      "tip": "MẸO 3S: Thấy 'How far... train station' → Nhìn đầu đoạn 2 thấy ngay 'ten-minute walk' → Đừng bị bẫy 'twenty minutes' ở câu sau (đó là tần suất shuttle bus)!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"It is next to the old harbour.\"",
-      "B": "phương án: \"A one-hour drive.\"",
-      "C": "phương án: \"A twenty-minute bus ride.\"",
-      "D": "phương án: \"A ten-minute walk.\""
+      "A": "Nó nằm ngay cạnh cảng cũ — ❌ Sai.",
+      "B": "Một giờ lái xe — ❌ Sai.",
+      "C": "Hai mươi phút đi xe buýt — ❌ Sai (bẫy từ 'every twenty minutes' là tần suất xe trung chuyển).",
+      "D": "Mười phút đi bộ — ✅ Đúng (đoạn 2: 'only a ten-minute walk')."
     },
     "vocab_in_question": []
   },
@@ -4399,17 +4423,18 @@
     "correctAnswer": "C",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What can visitors do with local volunteers?",
-      "why": "Phương án [C] 'Join a guided walk around the harbour and wetland.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét chi tiết (Scanning)",
+      "translation": "Du khách có thể làm gì cùng với các tình nguyện viên địa phương?",
+      "evidence": "Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.",
+      "why": "Đoạn 2 nói: '...or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland...' (tham gia chuyến đi bộ có hướng dẫn do tình nguyện viên dẫn đầu đi qua bến cảng cũ và vùng đất ngập nước) → Chọn [C].",
+      "wrong": "A (xây ga tàu mới), B (xem bóng đá chuyên nghiệp), D (đi thuyền sang nước khác) đều không có trong bài.",
+      "tip": "MẸO 3S: Thấy từ khóa 'volunteers' → Quét đoạn 2 thấy ngay 'join a guided walk led by volunteers... old harbour and a nearby wetland' → Chọn C!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Build a new train station.\"",
-      "B": "phương án: \"Attend a professional football match.\"",
-      "C": "phương án: \"Join a guided walk around the harbour and wetland.\"",
-      "D": "phương án: \"Take a boat to another country.\""
+      "A": "Xây dựng một nhà ga xe lửa mới — ❌ Sai.",
+      "B": "Tham dự một trận bóng đá chuyên nghiệp — ❌ Sai.",
+      "C": "Tham gia chuyến đi bộ có hướng dẫn quanh bến cảng và vùng đất ngập nước — ✅ Đúng.",
+      "D": "Đi thuyền đến một quốc gia khác — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -4429,17 +4454,18 @@
     "correctAnswer": "A",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Why were some shop owners worried at first?",
-      "why": "Phương án [A] 'They expected fewer drivers to mean fewer customers.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét tâm lý / nguyên nhân",
+      "translation": "Tại sao một số chủ cửa hàng ban đầu lại cảm thấy lo lắng?",
+      "evidence": "At first, some shop owners worried that fewer drivers would mean fewer customers.",
+      "why": "Câu đầu tiên đoạn 3 nêu trực tiếp: 'At first, some shop owners worried that fewer drivers would mean fewer customers.' (họ lo rằng ít người lái xe hơn sẽ đồng nghĩa với ít khách hàng hơn) → Chọn [A].",
+      "wrong": "B (nghĩ thư viện đóng cửa), C (không muốn khách thuê xe đạp), D (bị buộc chuyển cửa hàng) đều sai.",
+      "tip": "MẸO 3S: Thấy 'shop owners worried at first' → Đọc ngay câu đầu đoạn 3 thấy 'fewer drivers would mean fewer customers' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"They expected fewer drivers to mean fewer customers.\"",
-      "B": "phương án: \"They thought the library would close.\"",
-      "C": "phương án: \"They did not want visitors to rent bicycles.\"",
-      "D": "được/bị thực hiện (thể bị động Quá khứ đơn)"
+      "A": "Họ dự đoán ít người lái xe hơn sẽ đồng nghĩa ít khách hàng hơn — ✅ Đúng.",
+      "B": "Họ nghĩ thư viện sẽ đóng cửa — ❌ Sai.",
+      "C": "Họ không muốn du khách thuê xe đạp — ❌ Sai.",
+      "D": "Họ bị yêu cầu di dời cửa hàng — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -4459,17 +4485,18 @@
     "correctAnswer": "D",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What happened to several local businesses after the project began?",
-      "why": "Phương án [D] 'They reported higher weekend sales than before.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét kết quả (What happened)",
+      "translation": "Điều gì đã xảy ra với một vài doanh nghiệp địa phương sau khi dự án bắt đầu?",
+      "evidence": "Several businesses reported higher weekend sales than before the project began.",
+      "why": "Đoạn 3 viết: 'Several businesses reported higher weekend sales than before the project began.' (Nhiều cơ sở kinh doanh báo cáo doanh thu cuối tuần cao hơn trước khi dự án bắt đầu) → Trùng khớp từng chữ với [D].",
+      "wrong": "A (chuyển ra ga tàu), B (phải đóng cửa cuối tuần), C (ngừng bán đồ ăn uống) đều trái ngược với bài đọc.",
+      "tip": "MẸO 3S: Thấy 'several local businesses' → Quét đoạn 3 thấy 'Several businesses reported higher weekend sales' → Chọn D!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"They moved to the train station.\"",
-      "B": "phương án: \"They had to close at weekends.\"",
-      "C": "sân trượt băng (ice rink)",
-      "D": "phương án: \"They reported higher weekend sales than before.\""
+      "A": "Họ chuyển ra nhà ga xe lửa — ❌ Sai.",
+      "B": "Họ phải đóng cửa vào cuối tuần — ❌ Sai (doanh thu cuối tuần tăng vọt).",
+      "C": "Họ ngừng bán đồ ăn và thức uống — ❌ Sai (du khách ngồi quán cà phê nhiều hơn).",
+      "D": "Họ báo cáo doanh thu cuối tuần cao hơn trước đây — ✅ Đúng (nêu nguyên văn ở đoạn 3)."
     },
     "vocab_in_question": []
   },
@@ -4489,17 +4516,18 @@
     "correctAnswer": "B",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Who takes part in the library's birdhouse workshop?",
-      "why": "Phương án [B] 'Local children.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét đối tượng (Who)",
+      "translation": "Ai tham gia vào buổi workshop làm tổ chim của thư viện?",
+      "evidence": "Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.",
+      "why": "Câu cuối đoạn 3 viết: 'Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses...' ('they' ở đây chính là 'Local children' - trẻ em địa phương) → Chọn [B].",
+      "wrong": "A (cảnh sát), C (chỉ khách nước ngoài), D (chủ cửa hàng) đều sai.",
+      "tip": "MẸO 3S: Thấy 'birdhouse workshop' → Đọc câu cuối đoạn 3 → Chủ ngữ đứng trước dấu hai chấm là 'Local children' → Chọn B!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Police officers.\"",
-      "B": "phương án: \"Local children.\"",
-      "C": "phương án: \"Foreign tourists only.\"",
-      "D": "phương án: \"Shop owners.\""
+      "A": "Cảnh sát — ❌ Sai.",
+      "B": "Trẻ em địa phương — ✅ Đúng (câu cuối đoạn 3: 'Local children... library runs a workshop where they build birdhouses').",
+      "C": "Chỉ du khách nước ngoài — ❌ Sai.",
+      "D": "Các chủ cửa hàng — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -4519,17 +4547,18 @@
     "correctAnswer": "B",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Which problem with the scheme is mentioned?",
-      "why": "Phương án [B] 'Buses can become crowded around lunchtime.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét vấn đề (Which problem)",
+      "translation": "Vấn đề nào của kế hoạch này được nhắc tới trong bài?",
+      "evidence": "The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime.",
+      "why": "Hai câu đầu đoạn cuối viết: 'The scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime.' (xe buýt có thể trở nên đông đúc vào khoảng giờ ăn trưa) → Khớp chính xác với [B].",
+      "wrong": "A (cấm đi bộ gần cảng), C (mọi cửa hàng đóng thứ Bảy), D (không có ga tàu) đều sai thông tin bài đọc.",
+      "tip": "MẸO 3S: Thấy từ khóa 'problem with the scheme' → Nhảy thẳng xuống đầu đoạn cuối (đoạn 4) → Thấy ngay 'buses can become crowded around lunchtime' → Chọn B!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Visitors are not allowed to walk near the harbour.\"",
-      "B": "đông đúc, chen chúc",
-      "C": "phương án: \"All local shops are closed on Saturdays.\"",
-      "D": "phương án: \"The town has no train station.\""
+      "A": "Du khách không được đi bộ gần bến cảng — ❌ Sai (có tour đi bộ qua bến cảng).",
+      "B": "Xe buýt có thể trở nên đông đúc vào khoảng giờ ăn trưa — ✅ Đúng (trích nguyên văn đoạn 4).",
+      "C": "Tất cả cửa hàng địa phương đóng cửa vào thứ Bảy — ❌ Sai.",
+      "D": "Thị trấn không có nhà ga xe lửa — ❌ Sai (ga tàu cách trung tâm 10 phút đi bộ)."
     },
     "vocab_in_question": []
   },
@@ -4549,17 +4578,18 @@
     "correctAnswer": "A",
     "passage": "Two years ago, the seaside town of Bellport introduced a project called Car-Free Saturday after residents complained about traffic noise and air pollution in the town centre. From May to September, the main street is closed to private cars every Saturday between 9 a.m. and 6 p.m. Buses and emergency vehicles are still allowed through, but most visitors are encouraged to arrive by train. The train station is only a ten-minute walk from the town centre. For older visitors and people with limited mobility, a free shuttle runs every twenty minutes. Once downtown, visitors can rent bicycles from three local shops or join a guided walk led by volunteers. The route passes the old harbour and a nearby wetland where many kinds of birds stop during their migration.\n\nAt first, some shop owners worried that fewer drivers would mean fewer customers. However, the opposite happened. Without traffic moving past them, people began to walk more slowly, look in shop windows, and spend time in cafés. Several businesses reported higher weekend sales than before the project began. Local children also enjoy the programme: each month, the library runs a workshop where they build birdhouses using recycled wood.\n\nThe scheme has a few problems. On rainy days, fewer people come, and the buses can become crowded around lunchtime. The town council is now considering adding more bus services rather than extending the hours when cars are banned. In a recent survey, 72 percent of visitors said the town felt more relaxing without traffic, and many planned to return. The council hopes that Car-Free Saturday will help protect the local environment while keeping the town centre lively.",
     "explanation": {
-      "translation": "Từ trong bài đọc gần nghĩa nhất với từ nào?",
-      "why": "Trong ngữ cảnh bài đọc, từ này đồng nghĩa với 'a project or plan'.",
-      "wrong": "Các từ khác mang nghĩa hoàn toàn khác hoặc không phù hợp ngữ cảnh.",
-      "tip": "MẸO QUA MÔN: Thay thế từ đáp án vào câu văn chứa từ gốc để kiểm tra xem câu có giữ nguyên nghĩa logic không!",
-      "topic": "Từ vựng trong ngữ cảnh"
+      "topic": "Từ vựng trong ngữ cảnh",
+      "translation": "Trong đoạn văn cuối, từ \"scheme\" gần nghĩa nhất với ____.",
+      "evidence": "The scheme has a few problems.",
+      "why": "Trong toàn bài, 'Car-Free Saturday' ban đầu được gọi là 'a project' (một dự án), sau gọi là 'the programme' (chương trình), và ở đoạn cuối gọi là 'The scheme' (kế hoạch/dự án). Vậy 'scheme' đồng nghĩa với 'a project or plan' → Chọn [A].",
+      "wrong": "B (chuyến đi), C (hình phạt), D (loại phương tiện) đều sai nghĩa của từ 'scheme'.",
+      "tip": "MẸO 3S: Từ vựng 'scheme' = 'project / plan' (dự án / kế hoạch quy mô lớn). Trong đoạn trước vừa nhắc 'project' và 'programme' → Chọn ngay 'a project or plan'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"a project or plan\"",
-      "B": "phương án: \"a journey\"",
-      "C": "hình phạt, mức phạt",
-      "D": "phương án: \"a type of vehicle\""
+      "A": "một dự án hoặc kế hoạch — ✅ Đúng ('scheme' = project/plan).",
+      "B": "một chuyến hành trình — ❌ Sai.",
+      "C": "một hình phạt — ❌ Sai.",
+      "D": "một loại phương tiện giao thông — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -5823,17 +5853,18 @@
     "correctAnswer": "A",
     "passage": "In recent years, the concept of sustainable dining has gained widespread popularity among restaurant owners and food lovers alike. Traditional food production and transportation contribute significantly to global carbon emissions and environmental waste. To combat this issue, a growing number of eateries are adopting \"farm-to-table\" practices. These restaurants buy fresh ingredients directly from local farmers rather than relying on food transported over long distances by trucks or airplanes.\n\nBy sourcing ingredients locally, sustainable restaurants reduce fuel consumption and support nearby agricultural communities. Additionally, seasonal menus are created to use fruits and vegetables that grow naturally during specific times of the year. This approach ensures that food is fresher, tastes better, and does not require artificial preservation methods.\n\nMinimizing food waste is another crucial aspect of sustainable dining. Many kitchens now practice zero-waste cooking, where every part of an ingredient—such as vegetable peels and meat trimmings—is utilized to create stocks, sauces, or compost. While operating a sustainable restaurant can present financial and logistical challenges, owners believe that educating consumers and protecting the environment make the efforts worthwhile.",
     "explanation": {
-      "translation": "Mục đích chính / Ý chính của bài đọc là gì?",
-      "why": "Đáp án A thâu tóm toàn bộ nội dung của bài đọc một cách bao quát và chính xác nhất.",
-      "wrong": "Các phương án khác chỉ là chi tiết phụ hoặc không được đề cập trong bài.",
-      "tip": "MẸO QUA MÔN: Câu hỏi 'main purpose / main idea' thường nằm ở câu chủ đề đoạn 1 và đoạn kết luận!",
-      "topic": "Kỹ năng đọc hiểu tổng quát"
+      "topic": "Ý chính (Main Idea)",
+      "translation": "Mục đích chính của bài đọc là gì?",
+      "evidence": "In recent years, the concept of sustainable dining has gained widespread popularity among restaurant owners and food lovers alike.",
+      "why": "Bài đọc giới thiệu về 'sustainable dining' (ẩm thực bền vững): mua nông sản địa phương (farm-to-table) để giảm khí thải, dùng thực đơn theo mùa và nấu ăn không rác thải (zero-waste) để bảo vệ môi trường → Chọn [A].",
+      "wrong": "B (cách mở trang trại thương mại), C (so sánh đồ ăn nhanh và quán cà phê đắt tiền), D (cách nấu súp rau từng bước) đều không có trong bài.",
+      "tip": "MẸO 3S: Đọc câu 1 đoạn 1 thấy ngay chủ đề 'sustainable dining', đoạn 2 'reduce fuel consumption', đoạn 3 'protecting the environment' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "động từ nguyên mẫu có to (to describe sustainable dining practices and their environmental benefits.)",
-      "B": "động từ nguyên mẫu có to (to explain how to start a commercial farming business.)",
-      "C": "động từ nguyên mẫu có to (to compare fast food restaurants with expensive cafes.)",
-      "D": "động từ nguyên mẫu có to (to provide step-by-step instructions for cooking vegetable soup.)"
+      "A": "Mô tả các hoạt động ẩm thực bền vững và lợi ích môi trường của chúng — ✅ Đúng.",
+      "B": "Giải thích cách bắt đầu kinh doanh nông trại thương mại — ❌ Sai.",
+      "C": "So sánh nhà hàng đồ ăn nhanh với quán cà phê đắt đỏ — ❌ Sai.",
+      "D": "Cung cấp hướng dẫn từng bước nấu món súp rau củ — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -5853,17 +5884,18 @@
     "correctAnswer": "A",
     "passage": "In recent years, the concept of sustainable dining has gained widespread popularity among restaurant owners and food lovers alike. Traditional food production and transportation contribute significantly to global carbon emissions and environmental waste. To combat this issue, a growing number of eateries are adopting \"farm-to-table\" practices. These restaurants buy fresh ingredients directly from local farmers rather than relying on food transported over long distances by trucks or airplanes.\n\nBy sourcing ingredients locally, sustainable restaurants reduce fuel consumption and support nearby agricultural communities. Additionally, seasonal menus are created to use fruits and vegetables that grow naturally during specific times of the year. This approach ensures that food is fresher, tastes better, and does not require artificial preservation methods.\n\nMinimizing food waste is another crucial aspect of sustainable dining. Many kitchens now practice zero-waste cooking, where every part of an ingredient—such as vegetable peels and meat trimmings—is utilized to create stocks, sauces, or compost. While operating a sustainable restaurant can present financial and logistical challenges, owners believe that educating consumers and protecting the environment make the efforts worthwhile.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: According to the text, why do farm-to-table restaurants buy food locally?",
-      "why": "Phương án [A] 'To reduce fuel consumption and support local farming communities.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 1 (Reading 1)"
+      "topic": "Nguyên nhân - Mục đích (Why)",
+      "translation": "Theo bài đọc, tại sao các nhà hàng 'từ nông trại đến bàn ăn' mua thực phẩm tại địa phương?",
+      "evidence": "By sourcing ingredients locally, sustainable restaurants reduce fuel consumption and support nearby agricultural communities.",
+      "why": "Câu đầu đoạn 2 viết rõ: 'By sourcing ingredients locally, sustainable restaurants reduce fuel consumption and support nearby agricultural communities.' (giảm tiêu thụ nhiên liệu và hỗ trợ cộng đồng nông nghiệp lân cận) → Chọn [A].",
+      "wrong": "B (thực phẩm nhập khẩu bị luật cấm), C (rẻ hơn đồ ăn nhanh), D (thực phẩm địa phương không bao giờ hỏng) đều sai sự thật.",
+      "tip": "MẸO 3S: Thấy 'buy food locally' → Nhìn đầu đoạn 2 thấy 'sourcing ingredients locally... reduce fuel consumption and support nearby agricultural communities' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "động từ nguyên mẫu có to (to reduce fuel consumption and support local farming communities.)",
-      "B": "phương án: \"Because imported food is banned by law.\"",
-      "C": "thực đơn món ăn",
-      "D": "phương án: \"Because local food never spoils.\""
+      "A": "Để giảm tiêu thụ nhiên liệu và hỗ trợ cộng đồng nông nghiệp địa phương — ✅ Đúng.",
+      "B": "Vì thực phẩm nhập khẩu bị cấm theo luật pháp — ❌ Sai.",
+      "C": "Để làm thực đơn rẻ hơn các quán đồ ăn nhanh — ❌ Sai.",
+      "D": "Vì thực phẩm địa phương không bao giờ bị hỏng — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -5883,17 +5915,18 @@
     "correctAnswer": "A",
     "passage": "In recent years, the concept of sustainable dining has gained widespread popularity among restaurant owners and food lovers alike. Traditional food production and transportation contribute significantly to global carbon emissions and environmental waste. To combat this issue, a growing number of eateries are adopting \"farm-to-table\" practices. These restaurants buy fresh ingredients directly from local farmers rather than relying on food transported over long distances by trucks or airplanes.\n\nBy sourcing ingredients locally, sustainable restaurants reduce fuel consumption and support nearby agricultural communities. Additionally, seasonal menus are created to use fruits and vegetables that grow naturally during specific times of the year. This approach ensures that food is fresher, tastes better, and does not require artificial preservation methods.\n\nMinimizing food waste is another crucial aspect of sustainable dining. Many kitchens now practice zero-waste cooking, where every part of an ingredient—such as vegetable peels and meat trimmings—is utilized to create stocks, sauces, or compost. While operating a sustainable restaurant can present financial and logistical challenges, owners believe that educating consumers and protecting the environment make the efforts worthwhile.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What is one advantage of using seasonal ingredients mentioned in paragraph 2?",
-      "why": "Phương án [A] 'The food is fresher and does not need artificial preservation.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 1 (Reading 1)"
+      "topic": "Đọc quét chi tiết (Advantage)",
+      "translation": "Một lợi ích của việc sử dụng nguyên liệu theo mùa được đề cập ở đoạn 2 là gì?",
+      "evidence": "This approach ensures that food is fresher, tastes better, and does not require artificial preservation methods.",
+      "why": "Câu cuối đoạn 2 nêu rõ: 'This approach ensures that food is fresher, tastes better, and does not require artificial preservation methods.' (thực phẩm tươi hơn, ngon hơn và không cần phương pháp bảo quản nhân tạo) → Khớp chuẩn xác với [A].",
+      "wrong": "B (giữ nguyên 1 thực đơn cả năm) trái nghĩa với 'seasonal menus' (thực đơn theo mùa); C (ăn miễn phí dịp lễ) và D (không cần nấu) đều bịa đặt.",
+      "tip": "MẸO 3S: Hỏi 'advantage... mentioned in paragraph 2' → Đọc ngay câu cuối đoạn 2: 'fresher... does not require artificial preservation methods' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"The food is fresher and does not need artificial preservation.\"",
-      "B": "thực đơn món ăn",
-      "C": "phương án: \"Customers receive free meals during holidays.\"",
-      "D": "nguyên liệu, thành phần món ăn"
+      "A": "Thực phẩm tươi hơn và không cần chất bảo quản nhân tạo — ✅ Đúng (nguyên văn cuối đoạn 2).",
+      "B": "Nhà hàng có thể giữ nguyên một thực đơn suốt cả năm — ❌ Sai (thực đơn thay đổi theo mùa).",
+      "C": "Khách hàng được nhận bữa ăn miễn phí vào các ngày lễ — ❌ Sai.",
+      "D": "Nhân viên bếp không cần nấu các nguyên liệu — ❌ Sai."
     },
     "vocab_in_question": [
       {
@@ -5918,17 +5951,18 @@
     "correctAnswer": "A",
     "passage": "In recent years, the concept of sustainable dining has gained widespread popularity among restaurant owners and food lovers alike. Traditional food production and transportation contribute significantly to global carbon emissions and environmental waste. To combat this issue, a growing number of eateries are adopting \"farm-to-table\" practices. These restaurants buy fresh ingredients directly from local farmers rather than relying on food transported over long distances by trucks or airplanes.\n\nBy sourcing ingredients locally, sustainable restaurants reduce fuel consumption and support nearby agricultural communities. Additionally, seasonal menus are created to use fruits and vegetables that grow naturally during specific times of the year. This approach ensures that food is fresher, tastes better, and does not require artificial preservation methods.\n\nMinimizing food waste is another crucial aspect of sustainable dining. Many kitchens now practice zero-waste cooking, where every part of an ingredient—such as vegetable peels and meat trimmings—is utilized to create stocks, sauces, or compost. While operating a sustainable restaurant can present financial and logistical challenges, owners believe that educating consumers and protecting the environment make the efforts worthwhile.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: How do zero-waste kitchens reduce food waste?",
-      "why": "Phương án [A] 'By using every part of ingredients to make stocks, sauces, or compost.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 1 (Reading 1)"
+      "topic": "Đọc quét cách thức (How)",
+      "translation": "Các nhà bếp không rác thải (zero-waste) giảm lãng phí thực phẩm bằng cách nào?",
+      "evidence": "Many kitchens now practice zero-waste cooking, where every part of an ingredient—such as vegetable peels and meat trimmings—is utilized to create stocks, sauces, or compost.",
+      "why": "Đoạn 3 câu thứ 2 viết: '...every part of an ingredient—such as vegetable peels and meat trimmings—is utilized to create stocks, sauces, or compost.' (mọi phần nguyên liệu được tận dụng làm nước dùng, nước sốt hoặc phân bón hữu cơ) → Chọn [A].",
+      "wrong": "B (vứt đồ ăn mỗi giờ), C (phục vụ suất nhỏ hơn), D (bắt khách tự nấu) đều sai thông tin.",
+      "tip": "MẸO 3S: Thấy từ khóa 'zero-waste kitchens' → Quét đoạn 3 thấy 'every part... utilized to create stocks, sauces, or compost' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "nguyên liệu, thành phần món ăn",
-      "B": "phương án: \"By throwing away unused food at the end of every hour.\"",
-      "C": "phương án: \"By serving smaller meals to all customers.\"",
-      "D": "phương án: \"By requiring customers to cook their own food.\""
+      "A": "Bằng cách dùng mọi phần của nguyên liệu để làm nước dùng, nước sốt hoặc phân hữu cơ — ✅ Đúng.",
+      "B": "Bằng cách vứt bỏ thức ăn thừa sau mỗi giờ — ❌ Sai (làm vậy là gây lãng phí thêm).",
+      "C": "Bằng cách phục vụ các phần ăn nhỏ hơn cho mọi khách — ❌ Sai.",
+      "D": "Bằng cách yêu cầu khách hàng tự nấu đồ ăn — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -5948,17 +5982,18 @@
     "correctAnswer": "A",
     "passage": "In recent years, the concept of sustainable dining has gained widespread popularity among restaurant owners and food lovers alike. Traditional food production and transportation contribute significantly to global carbon emissions and environmental waste. To combat this issue, a growing number of eateries are adopting \"farm-to-table\" practices. These restaurants buy fresh ingredients directly from local farmers rather than relying on food transported over long distances by trucks or airplanes.\n\nBy sourcing ingredients locally, sustainable restaurants reduce fuel consumption and support nearby agricultural communities. Additionally, seasonal menus are created to use fruits and vegetables that grow naturally during specific times of the year. This approach ensures that food is fresher, tastes better, and does not require artificial preservation methods.\n\nMinimizing food waste is another crucial aspect of sustainable dining. Many kitchens now practice zero-waste cooking, where every part of an ingredient—such as vegetable peels and meat trimmings—is utilized to create stocks, sauces, or compost. While operating a sustainable restaurant can present financial and logistical challenges, owners believe that educating consumers and protecting the environment make the efforts worthwhile.",
     "explanation": {
-      "translation": "Từ trong bài đọc gần nghĩa nhất với từ nào?",
-      "why": "Trong ngữ cảnh bài đọc, từ này đồng nghĩa với 'extremely important and essential'.",
-      "wrong": "Các từ khác mang nghĩa hoàn toàn khác hoặc không phù hợp ngữ cảnh.",
-      "tip": "MẸO QUA MÔN: Thay thế từ đáp án vào câu văn chứa từ gốc để kiểm tra xem câu có giữ nguyên nghĩa logic không!",
-      "topic": "Từ vựng trong ngữ cảnh"
+      "topic": "Từ vựng trong ngữ cảnh",
+      "translation": "Từ \"crucial\" trong đoạn văn thứ 3 gần nghĩa nhất với:",
+      "evidence": "Minimizing food waste is another crucial aspect of sustainable dining.",
+      "why": "Tính từ 'crucial' có nghĩa là 'cực kỳ quan trọng, thiết yếu' (câu: Giảm thiểu rác thải thực phẩm là một khía cạnh cực kỳ quan trọng khác của ẩm thực bền vững) → Đồng nghĩa với [A] 'extremely important and essential'.",
+      "wrong": "B (rất chậm), C (khó hiểu), D (rẻ và đơn giản) đều không phải nghĩa của 'crucial'.",
+      "tip": "MẸO 3S: Ghi nhớ cặp từ tủ: 'crucial = vital = essential = extremely important' (cực kỳ quan trọng)!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"extremely important and essential\"",
-      "B": "phương án: \"very slow\"",
-      "C": "phương án: \"difficult to understand\"",
-      "D": "phương án: \"cheap and simple\""
+      "A": "cực kỳ quan trọng và thiết yếu — ✅ Đúng ('crucial' = extremely important / essential).",
+      "B": "rất chậm chạp — ❌ Sai.",
+      "C": "khó để hiểu — ❌ Sai.",
+      "D": "rẻ và đơn giản — ❌ Sai."
     },
     "vocab_in_question": [
       {
@@ -5983,17 +6018,18 @@
     "correctAnswer": "A",
     "passage": "Marine reserves are areas of the ocean where human activities, such as commercial fishing and industrial mining, are strictly regulated or entirely prohibited. Similar to national parks on land, these underwater sanctuaries are designed to safeguard fragile ecosystems and threatened marine species. Overfishing, plastic pollution, and climate change have damaged ocean habitats worldwide, making marine reserves more vital than ever.\n\nWhen a marine reserve is established, fish populations inside its boundaries have the opportunity to recover and reproduce without disturbance. Over time, as fish numbers increase, adult fish and larvae spill over into neighboring areas where fishing is permitted. This process, known as the \"spillover effect,\" actually benefits local fishing communities by improving catches outside the protected zone.\n\nEco-tourism also plays a significant role in supporting marine reserves. Responsible activities such as scuba diving, snorkeling, and guided boat tours generate revenue for local conservation projects. However, wildlife experts emphasize that tourists must adhere to strict guidelines: touching coral reefs, feeding marine animals, and leaving trash behind are forbidden. When managed effectively, marine reserves prove that conservation and local economies can thrive together.",
     "explanation": {
-      "translation": "Mục đích chính / Ý chính của bài đọc là gì?",
-      "why": "Đáp án A thâu tóm toàn bộ nội dung của bài đọc một cách bao quát và chính xác nhất.",
-      "wrong": "Các phương án khác chỉ là chi tiết phụ hoặc không được đề cập trong bài.",
-      "tip": "MẸO QUA MÔN: Câu hỏi 'main purpose / main idea' thường nằm ở câu chủ đề đoạn 1 và đoạn kết luận!",
-      "topic": "Kỹ năng đọc hiểu tổng quát"
+      "topic": "Ý chính (Main Idea)",
+      "translation": "Ý chính của bài đọc là gì?",
+      "evidence": "When managed effectively, marine reserves prove that conservation and local economies can thrive together.",
+      "why": "Bài đọc nói về vai trò của khu bảo tồn biển ('marine reserves') trong việc bảo vệ sinh vật biển/hệ sinh thái đại dương (đoạn 1), giúp tăng sản lượng cá cho ngư dân (đoạn 2) và phát triển du lịch sinh thái hỗ trợ kinh tế địa phương (đoạn 3) → Chọn [A].",
+      "wrong": "B (lịch sử đánh bắt ở châu Âu), C (tại sao lặn biển nguy hiểm nhất), D (làm rạn san hô từ rác nhựa) đều sai hoàn toàn.",
+      "tip": "MẸO 3S: Thấy lặp lại 'marine reserves' xuyên suốt 3 đoạn và câu kết 'conservation and local economies can thrive together' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"The importance of marine reserves in protecting ocean ecosystems and supporting local communities.\"",
-      "B": "phương án: \"The history of commercial fishing techniques in Europe.\"",
-      "C": "phương án: \"Why scuba diving is the most dangerous water sport.\"",
-      "D": "phương án: \"How to build artificial coral reefs using plastic waste.\""
+      "A": "Tầm quan trọng của các khu bảo tồn biển trong việc bảo vệ hệ sinh thái đại dương và hỗ trợ cộng đồng địa phương — ✅ Đúng.",
+      "B": "Lịch sử các kỹ thuật đánh bắt cá thương mại ở châu Âu — ❌ Sai.",
+      "C": "Tại sao lặn biển là môn thể thao dưới nước nguy hiểm nhất — ❌ Sai.",
+      "D": "Cách xây dựng rạn san hô nhân tạo bằng rác thải nhựa — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -6013,17 +6049,18 @@
     "correctAnswer": "A",
     "passage": "Marine reserves are areas of the ocean where human activities, such as commercial fishing and industrial mining, are strictly regulated or entirely prohibited. Similar to national parks on land, these underwater sanctuaries are designed to safeguard fragile ecosystems and threatened marine species. Overfishing, plastic pollution, and climate change have damaged ocean habitats worldwide, making marine reserves more vital than ever.\n\nWhen a marine reserve is established, fish populations inside its boundaries have the opportunity to recover and reproduce without disturbance. Over time, as fish numbers increase, adult fish and larvae spill over into neighboring areas where fishing is permitted. This process, known as the \"spillover effect,\" actually benefits local fishing communities by improving catches outside the protected zone.\n\nEco-tourism also plays a significant role in supporting marine reserves. Responsible activities such as scuba diving, snorkeling, and guided boat tours generate revenue for local conservation projects. However, wildlife experts emphasize that tourists must adhere to strict guidelines: touching coral reefs, feeding marine animals, and leaving trash behind are forbidden. When managed effectively, marine reserves prove that conservation and local economies can thrive together.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Why have marine reserves become more vital according to paragraph 1?",
-      "why": "Phương án [A] 'Because ocean habitats face damage from overfishing, pollution, and climate change.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 2 (Reading 2)"
+      "topic": "Nguyên nhân (Why)",
+      "translation": "Theo đoạn 1, tại sao các khu bảo tồn biển ngày càng trở nên thiết yếu hơn?",
+      "evidence": "Overfishing, plastic pollution, and climate change have damaged ocean habitats worldwide, making marine reserves more vital than ever.",
+      "why": "Câu cuối đoạn 1 nêu nguyên nhân trực tiếp: 'Overfishing, plastic pollution, and climate change have damaged ocean habitats worldwide, making marine reserves more vital than ever.' (Đánh bắt quá mức, ô nhiễm nhựa và biến đổi khí hậu đã tàn phá môi trường sống đại dương) → Chọn [A].",
+      "wrong": "B (du khách không muốn ra biển), C (mọi loài cá tự nhiên biến mất), D (vườn quốc gia trên cạn quá đông) đều sai.",
+      "tip": "MẸO 3S: Thấy 'more vital' + 'paragraph 1' → Nhìn ngay câu cuối đoạn 1: 'Overfishing, plastic pollution, and climate change have damaged ocean habitats' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "thiệt hại, sự hư hỏng",
-      "B": "phương án: \"Because tourists no longer want to visit beaches.\"",
-      "C": "phương án: \"Because all wild fish species have disappeared.\"",
-      "D": "đông đúc, chen chúc"
+      "A": "Vì môi trường sống đại dương bị tàn phá bởi đánh bắt quá mức, ô nhiễm và biến đổi khí hậu — ✅ Đúng.",
+      "B": "Vì khách du lịch không còn muốn đến bãi biển nữa — ❌ Sai.",
+      "C": "Vì tất cả các loài cá hoang dã đã biến mất — ❌ Sai.",
+      "D": "Vì các vườn quốc gia trên đất liền quá đông đúc — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -6043,17 +6080,18 @@
     "correctAnswer": "A",
     "passage": "Marine reserves are areas of the ocean where human activities, such as commercial fishing and industrial mining, are strictly regulated or entirely prohibited. Similar to national parks on land, these underwater sanctuaries are designed to safeguard fragile ecosystems and threatened marine species. Overfishing, plastic pollution, and climate change have damaged ocean habitats worldwide, making marine reserves more vital than ever.\n\nWhen a marine reserve is established, fish populations inside its boundaries have the opportunity to recover and reproduce without disturbance. Over time, as fish numbers increase, adult fish and larvae spill over into neighboring areas where fishing is permitted. This process, known as the \"spillover effect,\" actually benefits local fishing communities by improving catches outside the protected zone.\n\nEco-tourism also plays a significant role in supporting marine reserves. Responsible activities such as scuba diving, snorkeling, and guided boat tours generate revenue for local conservation projects. However, wildlife experts emphasize that tourists must adhere to strict guidelines: touching coral reefs, feeding marine animals, and leaving trash behind are forbidden. When managed effectively, marine reserves prove that conservation and local economies can thrive together.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What is the \"spillover effect\" described in the second paragraph?",
-      "why": "Phương án [A] 'Fish populations grow inside the reserve and move into adjacent fishing areas.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 2 (Reading 2)"
+      "topic": "Đọc quét khái niệm (Spillover effect)",
+      "translation": "\"Hiệu ứng tràn\" (spillover effect) được mô tả trong đoạn 2 là gì?",
+      "evidence": "Over time, as fish numbers increase, adult fish and larvae spill over into neighboring areas where fishing is permitted. This process, known as the \"spillover effect,\" actually benefits local fishing communities by improving catches outside the protected zone.",
+      "why": "Đoạn 2 giải thích: khi số lượng cá trong khu bảo tồn tăng lên, cá trưởng thành và ấu trùng cá tràn sang các vùng lân cận ('neighboring areas' = 'adjacent fishing areas') nơi cho phép đánh bắt → Chọn [A].",
+      "wrong": "B (ô nhiễm nước chảy sang thị trấn), C (du khách xả rác), D (tàu cá đi nhầm vào vùng cấm) đều hiểu sai nghĩa 'spillover effect'.",
+      "tip": "MẸO 3S: Thấy thuật ngữ trong ngoặc kép '\"spillover effect\"' → Đọc câu ngay trước nó trong đoạn 2: 'fish numbers increase... spill over into neighboring areas' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Fish populations grow inside the reserve and move into adjacent fishing areas.\"",
-      "B": "sự ô nhiễm môi trường",
-      "C": "phương án: \"Tourists leave trash along coastal beaches.\"",
-      "D": "phương án: \"Fishing boats accidentally enter protected waters.\""
+      "A": "Quần thể cá phát triển bên trong khu bảo tồn và di chuyển sang các vùng đánh bắt lân cận — ✅ Đúng ('neighboring areas' = 'adjacent fishing areas').",
+      "B": "Ô nhiễm nước chảy từ vùng bảo tồn sang các thị trấn gần đó — ❌ Sai.",
+      "C": "Khách du lịch xả rác dọc theo các bãi biển ven bờ — ❌ Sai.",
+      "D": "Tàu đánh cá vô tình đi vào vùng nước được bảo vệ — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -6073,17 +6111,18 @@
     "correctAnswer": "A",
     "passage": "Marine reserves are areas of the ocean where human activities, such as commercial fishing and industrial mining, are strictly regulated or entirely prohibited. Similar to national parks on land, these underwater sanctuaries are designed to safeguard fragile ecosystems and threatened marine species. Overfishing, plastic pollution, and climate change have damaged ocean habitats worldwide, making marine reserves more vital than ever.\n\nWhen a marine reserve is established, fish populations inside its boundaries have the opportunity to recover and reproduce without disturbance. Over time, as fish numbers increase, adult fish and larvae spill over into neighboring areas where fishing is permitted. This process, known as the \"spillover effect,\" actually benefits local fishing communities by improving catches outside the protected zone.\n\nEco-tourism also plays a significant role in supporting marine reserves. Responsible activities such as scuba diving, snorkeling, and guided boat tours generate revenue for local conservation projects. However, wildlife experts emphasize that tourists must adhere to strict guidelines: touching coral reefs, feeding marine animals, and leaving trash behind are forbidden. When managed effectively, marine reserves prove that conservation and local economies can thrive together.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What rule must tourists follow when visiting marine reserves?",
-      "why": "Phương án [A] 'They must not touch coral reefs or feed marine animals.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu 2 (Reading 2)"
+      "topic": "Quy định bắt buộc (Rule)",
+      "translation": "Khách du lịch phải tuân theo quy tắc nào khi đến thăm các khu bảo tồn biển?",
+      "evidence": "However, wildlife experts emphasize that tourists must adhere to strict guidelines: touching coral reefs, feeding marine animals, and leaving trash behind are forbidden.",
+      "why": "Đoạn 3 liệt kê các điều bị cấm ('are forbidden'): chạm vào rạn san hô, cho động vật biển ăn và xả rác ('touching coral reefs, feeding marine animals, and leaving trash behind are forbidden') → Tức là không được phép làm những điều này → Chọn [A].",
+      "wrong": "B (tự bắt cá ăn trưa), C (lặn không cần hướng dẫn viên), D (chỉ được thăm vào mùa đông) đều không có trong bài.",
+      "tip": "MẸO 3S: Thấy 'rule must tourists follow' → Tìm các từ chỉ quy định ở đoạn 3 như 'strict guidelines / forbidden' → Thấy ngay 'touching coral reefs, feeding marine animals... forbidden' → Chọn A!"
     },
     "choice_breakdown": {
-      "A": "chắc hẳn là (suy đoán chắc chắn đúng)",
-      "B": "phương án: \"They are required to catch their own fish for lunch.\"",
-      "C": "chắc hẳn là (suy đoán chắc chắn đúng)",
-      "D": "phương án: \"They are only allowed to visit during winter.\""
+      "A": "Họ không được chạm vào rạn san hô hoặc cho động vật biển ăn — ✅ Đúng (đoạn 3: 'touching coral reefs, feeding marine animals... are forbidden').",
+      "B": "Họ bắt buộc phải tự bắt cá cho bữa trưa — ❌ Sai.",
+      "C": "Họ phải lặn mà không có hướng dẫn viên địa phương — ❌ Sai.",
+      "D": "Họ chỉ được phép ghé thăm vào mùa đông — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -6103,17 +6142,18 @@
     "correctAnswer": "A",
     "passage": "Marine reserves are areas of the ocean where human activities, such as commercial fishing and industrial mining, are strictly regulated or entirely prohibited. Similar to national parks on land, these underwater sanctuaries are designed to safeguard fragile ecosystems and threatened marine species. Overfishing, plastic pollution, and climate change have damaged ocean habitats worldwide, making marine reserves more vital than ever.\n\nWhen a marine reserve is established, fish populations inside its boundaries have the opportunity to recover and reproduce without disturbance. Over time, as fish numbers increase, adult fish and larvae spill over into neighboring areas where fishing is permitted. This process, known as the \"spillover effect,\" actually benefits local fishing communities by improving catches outside the protected zone.\n\nEco-tourism also plays a significant role in supporting marine reserves. Responsible activities such as scuba diving, snorkeling, and guided boat tours generate revenue for local conservation projects. However, wildlife experts emphasize that tourists must adhere to strict guidelines: touching coral reefs, feeding marine animals, and leaving trash behind are forbidden. When managed effectively, marine reserves prove that conservation and local economies can thrive together.",
     "explanation": {
-      "translation": "Từ trong bài đọc gần nghĩa nhất với từ nào?",
-      "why": "Trong ngữ cảnh bài đọc, từ này đồng nghĩa với 'income or money earned'.",
-      "wrong": "Các từ khác mang nghĩa hoàn toàn khác hoặc không phù hợp ngữ cảnh.",
-      "tip": "MẸO QUA MÔN: Thay thế từ đáp án vào câu văn chứa từ gốc để kiểm tra xem câu có giữ nguyên nghĩa logic không!",
-      "topic": "Từ vựng trong ngữ cảnh"
+      "topic": "Từ vựng trong ngữ cảnh",
+      "translation": "Từ \"revenue\" trong đoạn văn thứ 3 gần nghĩa nhất với:",
+      "evidence": "Responsible activities such as scuba diving, snorkeling, and guided boat tours generate revenue for local conservation projects.",
+      "why": "Trong câu: 'Các hoạt động du lịch có trách nhiệm như lặn biển, đi thuyền có hướng dẫn tạo ra nguồn thu (revenue) cho các dự án bảo tồn địa phương'. Danh từ 'revenue' nghĩa là 'doanh thu, nguồn thu nhập' → Đồng nghĩa với [A] 'income or money earned'.",
+      "wrong": "B (ô nhiễm đại dương), C (thiết bị an toàn), D (sinh vật biển) đều sai nghĩa.",
+      "tip": "MẸO 3S: Thấy cụm 'generate revenue for projects' (tạo ra ... cho các dự án) → Chỉ có tiền / thu nhập mới dùng để tài trợ dự án → Chọn ngay 'income or money earned'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"income or money earned\"",
-      "B": "sự ô nhiễm môi trường",
-      "C": "phương án: \"safety equipment\"",
-      "D": "phương án: \"marine species\""
+      "A": "thu nhập hoặc tiền kiếm được — ✅ Đúng ('revenue' = doanh thu/thu nhập).",
+      "B": "ô nhiễm đại dương — ❌ Sai.",
+      "C": "thiết bị an toàn — ❌ Sai.",
+      "D": "các loài sinh vật biển — ❌ Sai."
     },
     "vocab_in_question": [
       {
@@ -7348,17 +7388,18 @@
     "correctAnswer": "C",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Mục đích chính / Ý chính của bài đọc là gì?",
-      "why": "Đáp án C thâu tóm toàn bộ nội dung của bài đọc một cách bao quát và chính xác nhất.",
-      "wrong": "Các phương án khác chỉ là chi tiết phụ hoặc không được đề cập trong bài.",
-      "tip": "MẸO QUA MÔN: Câu hỏi 'main purpose / main idea' thường nằm ở câu chủ đề đoạn 1 và đoạn kết luận!",
-      "topic": "Kỹ năng đọc hiểu tổng quát"
+      "topic": "Ý chính (Main Idea)",
+      "translation": "Ý chính của bài đọc là gì?",
+      "evidence": "At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table.",
+      "why": "Cả 4 đoạn văn đều xoay quanh nhà hàng dưới nước độc đáo mang tên 'Ithaa' ở Maldives: độ sâu, lối vào, thực đơn hải sản, cấu trúc kính acrylic, thách thức làm mát và giá cả trải nghiệm → Chọn [C].",
+      "wrong": "A (lịch sử Maldives), B (cách xây công trình dưới nước), D (mối nguy khi ăn gần cá mập) đều sai trọng tâm.",
+      "tip": "MẸO 3S: Câu hỏi 'main idea' → Nhìn từ riêng lặp lại nhiều nhất là 'Ithaa' + 'underwater restaurant' ngay đoạn 1 → Chọn ngay C!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"The history of the Maldives.\"",
-      "B": "phương án: \"How to build an underwater building.\"",
-      "C": "phương án: \"A unique underwater restaurant called Ithaa.\"",
-      "D": "phương án: \"The dangers of eating near sharks.\""
+      "A": "Lịch sử của quần đảo Maldives — ❌ Sai.",
+      "B": "Cách xây dựng một tòa nhà dưới nước — ❌ Sai.",
+      "C": "Một nhà hàng dưới nước độc đáo mang tên Ithaa — ✅ Đúng (bao trùm toàn bộ 4 đoạn).",
+      "D": "Những mối nguy hiểm khi ăn uống gần cá mập — ❌ Sai (ngắm cá mập bơi qua là trải nghiệm thú vị)."
     },
     "vocab_in_question": []
   },
@@ -7378,17 +7419,18 @@
     "correctAnswer": "B",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: How deep underwater is the restaurant located?",
-      "why": "Phương án [B] '5 meters.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét con số (Depth)",
+      "translation": "Nhà hàng nằm ở độ sâu bao nhiêu mét dưới mặt nước?",
+      "evidence": "Imagine eating dinner five meters below the surface of the ocean.",
+      "why": "Ngay câu mở đầu đoạn 1 viết: 'Imagine eating dinner five meters below the surface of the ocean.' (năm mét dưới bề mặt đại dương) → Chọn [B] 5 meters.",
+      "wrong": "14 là số ghế ngồi (14 seats); 180 là góc nhìn (180-degree); 300 là giá tiền ($300) — đây là các con số bẫy có trong bài ở chỗ khác!",
+      "tip": "MẸO 3S: Hỏi độ sâu 'How deep...?' → Đọc ngay câu đầu tiên: 'five meters below the surface' → Chọn 5 meters! Cẩn thận các số nhiễu 14 (ghế), 180 (độ), 300 (đô)!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"14 meters.\"",
-      "B": "phương án: \"5 meters.\"",
-      "C": "phương án: \"180 meters.\"",
-      "D": "phương án: \"300 meters.\""
+      "A": "14 mét — ❌ Sai (14 là số chỗ ngồi '14 seats').",
+      "B": "5 mét — ✅ Đúng (câu đầu tiên: 'five meters below the surface').",
+      "C": "180 mét — ❌ Sai (180 là góc nhìn toàn cảnh '180-degree').",
+      "D": "300 mét — ❌ Sai (300 là giá bữa tối 'over $300')."
     },
     "vocab_in_question": []
   },
@@ -7408,17 +7450,18 @@
     "correctAnswer": "B",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What does the name \"Ithaa\" mean?",
-      "why": "Phương án [B] 'Mother of pearl.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét định nghĩa (Meaning)",
+      "translation": "Tên gọi \"Ithaa\" có nghĩa là gì?",
+      "evidence": "Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.",
+      "why": "Câu 3 đoạn 1 giải thích rõ: 'Ithaa, which means 'mother of pearl' in the local language...' (có nghĩa là 'xà cừ / ngọc trai' trong tiếng địa phương) → Chọn [B] Mother of pearl.",
+      "wrong": "A (vẻ đẹp dưới nước), C (mặt trời nhiệt đới), D (rạn san hô) là các cụm từ xuất hiện ở các đoạn khác, không phải nghĩa tên Ithaa.",
+      "tip": "MẸO 3S: Thấy '\"Ithaa\" mean?' → Quét đoạn 1 tìm chữ 'means' → Thấy ngay 'means mother of pearl'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Underwater beauty.\"",
-      "B": "phương án: \"Mother of pearl.\"",
-      "C": "phương án: \"Tropical sun.\"",
-      "D": "phương án: \"Coral reef.\""
+      "A": "Vẻ đẹp dưới nước — ❌ Sai.",
+      "B": "Ngọc trai / Xà cừ (Mother of pearl) — ✅ Đúng (trích nguyên văn đoạn 1).",
+      "C": "Mặt trời nhiệt đới — ❌ Sai.",
+      "D": "Rạn san hô — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -7438,17 +7481,18 @@
     "correctAnswer": "C",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: How do guests enter the restaurant?",
-      "why": "Phương án [C] 'They walk down a spiral staircase.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét cách thức (How)",
+      "translation": "Khách đi vào nhà hàng bằng cách nào?",
+      "evidence": "To get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water.",
+      "why": "Câu đầu đoạn 2 viết: 'To get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water.' (Thực khách phải đi bộ xuống một cầu thang xoắn ốc) → Khớp chuẩn xác với [C].",
+      "wrong": "A (lặn xuống nước), B (thang máy kính), D (tàu ngầm nhỏ) đều là chi tiết bịa đặt.",
+      "tip": "MẸO 3S: Hỏi 'enter the restaurant' → Nhìn câu đầu đoạn 2 ('To get to the restaurant') thấy ngay 'walk down a spiral staircase' → Chọn C!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"They dive into the water.\"",
-      "B": "phương án: \"They take a glass elevator.\"",
-      "C": "cầu thang xoắn ốc",
-      "D": "phương án: \"They ride in a small submarine.\""
+      "A": "Họ lặn xuống nước — ❌ Sai.",
+      "B": "Họ đi thang máy bằng kính — ❌ Sai.",
+      "C": "Họ đi bộ xuống một cầu thang xoắn ốc — ✅ Đúng (đoạn 2: 'walk down a spiral staircase').",
+      "D": "Họ đi trong một chiếc tàu ngầm nhỏ — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -7468,17 +7512,18 @@
     "correctAnswer": "B",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Why is it necessary to book a table well in advance?",
-      "why": "Phương án [B] 'Because it only has 14 seats.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Nguyên nhân - Kết quả (Why)",
+      "translation": "Tại sao cần phải đặt bàn trước thật sớm?",
+      "evidence": "The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance.",
+      "why": "Câu 2 đoạn 2 viết rõ: 'The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance.' (Phòng ăn rất nhỏ, chỉ có 14 chỗ ngồi, vì vậy cần thiết đặt bàn trước hàng tuần thậm chí hàng tháng) → Chọn [B].",
+      "wrong": "A (chỉ mở mùa hè), C (đầu bếp nổi tiếng), D (món ăn nấu lâu) đều không được đề cập.",
+      "tip": "MẸO 3S: Thấy 'book a table... in advance' → Đọc ngay vế trước chữ 'so' ở đoạn 2: 'only 14 seats available' → Chọn B!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Because the restaurant is only open in summer.\"",
-      "B": "phương án: \"Because it only has 14 seats.\"",
-      "C": "phương án: \"Because the chef is very famous.\"",
-      "D": "phương án: \"Because the food takes a long time to prepare.\""
+      "A": "Vì nhà hàng chỉ mở cửa vào mùa hè — ❌ Sai.",
+      "B": "Vì nhà hàng chỉ có 14 chỗ ngồi — ✅ Đúng (đoạn 2: 'with only 14 seats available, so... book a table... in advance').",
+      "C": "Vì đầu bếp rất nổi tiếng — ❌ Sai.",
+      "D": "Vì đồ ăn mất nhiều thời gian để chế biến — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -7498,17 +7543,18 @@
     "correctAnswer": "C",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What kind of food is Ithaa most famous for?",
-      "why": "Phương án [C] 'Fresh seafood.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét chi tiết (Food)",
+      "translation": "Nhà hàng Ithaa nổi tiếng nhất với loại đồ ăn nào?",
+      "evidence": "The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.",
+      "why": "Câu cuối đoạn 2 viết: '...but the restaurant is most famous for its fresh, high-quality seafood.' (nhưng nhà hàng nổi tiếng nhất với hải sản tươi sống chất lượng cao) → Chọn [C] Fresh seafood.",
+      "wrong": "A (món chay cay), B (đồ ăn nhanh phương Tây), D (món tráng miệng ngọt) đều sai.",
+      "tip": "MẸO 3S: Thấy từ khóa 'most famous for' → Quét cuối đoạn 2 thấy nguyên cụm 'most famous for its fresh, high-quality seafood' → Chọn 'Fresh seafood'!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Spicy vegetarian dishes.\"",
-      "B": "phương án: \"Traditional Western fast food.\"",
-      "C": "phương án: \"Fresh seafood.\"",
-      "D": "món tráng miệng (ăn sau cùng bữa ăn)"
+      "A": "Các món chay cay — ❌ Sai.",
+      "B": "Đồ ăn nhanh truyền thống phương Tây — ❌ Sai (thực đơn có món phương Tây sang trọng, không phải đồ ăn nhanh, và nổi tiếng nhất vẫn là hải sản).",
+      "C": "Hải sản tươi sống — ✅ Đúng (đoạn 2: 'most famous for its fresh, high-quality seafood').",
+      "D": "Các món tráng miệng ngọt — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -7528,17 +7574,18 @@
     "correctAnswer": "D",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What material is the restaurant mostly made of?",
-      "why": "Phương án [D] 'Transparent acrylic.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét vật liệu (Material)",
+      "translation": "Nhà hàng chủ yếu được làm bằng vật liệu gì?",
+      "evidence": "Because the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside.",
+      "why": "Câu đầu đoạn 3 viết: 'Because the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic)...' (được làm gần như hoàn toàn bằng nhựa acrylic trong suốt) → Chọn [D] Transparent acrylic.",
+      "wrong": "A (thủy tinh/kính - bẫy cực hay nhầm!), B (gỗ - chỉ có bục gỗ phía trên mặt nước), C (kim loại) đều không phải vật liệu chính.",
+      "tip": "MẸO 3S: Hỏi 'made of' → Đọc ngay đầu đoạn 3 thấy 'made almost entirely of transparent acrylic' → Đừng bị bẫy chọn Glass (kính)!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Glass.\"",
-      "B": "phương án: \"Wood.\"",
-      "C": "phương án: \"Metal.\"",
-      "D": "nhựa acrylic trong suốt chịu lực cực tốt"
+      "A": "Thủy tinh (Kính) — ❌ Sai (đây là bẫy, bài giải thích nó là acrylic - một loại nhựa siêu bền).",
+      "B": "Gỗ — ❌ Sai (chỉ có bục gỗ ở phía trên mặt nước).",
+      "C": "Kim loại — ❌ Sai.",
+      "D": "Nhựa acrylic trong suốt — ✅ Đúng (trích nguyên văn đầu đoạn 3)."
     },
     "vocab_in_question": []
   },
@@ -7558,17 +7605,18 @@
     "correctAnswer": "C",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: What is a major challenge for the restaurant?",
-      "why": "Phương án [C] 'Keeping the dining room cool.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét thách thức (Challenge)",
+      "translation": "Một thách thức lớn đối với nhà hàng là gì?",
+      "evidence": "However, keeping the restaurant cool is a major challenge for the engineers.",
+      "why": "Câu 2 đoạn 3 viết thẳng: 'However, keeping the restaurant cool is a major challenge for the engineers.' (giữ cho nhà hàng mát mẻ là một thách thức lớn đối với các kỹ sư, do ánh nắng nhiệt đới chiếu xuyên qua nước và mái vòm trong suốt) → Chọn [C].",
+      "wrong": "A (xua đuổi cá mập), B (tìm đủ hải sản tươi), D (vệ sinh bên ngoài mái vòm) đều không có trong bài.",
+      "tip": "MẸO 3S: Thấy từ khóa 'major challenge' → Quét đoạn 3 thấy ngay 'keeping the restaurant cool is a major challenge' → Chọn C!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"Keeping the sharks away from the glass.\"",
-      "B": "phương án: \"Finding enough fresh seafood.\"",
-      "C": "phương án: \"Keeping the dining room cool.\"",
-      "D": "phương án: \"Cleaning the outside of the roof.\""
+      "A": "Giữ cho cá mập tránh xa mặt kính — ❌ Sai.",
+      "B": "Tìm đủ nguồn hải sản tươi — ❌ Sai.",
+      "C": "Giữ cho phòng ăn mát mẻ — ✅ Đúng (đoạn 3: 'keeping the restaurant cool is a major challenge').",
+      "D": "Lau chùi mặt ngoài của mái vòm — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -7588,17 +7636,18 @@
     "correctAnswer": "C",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: How much does a dinner at Ithaa cost?",
-      "why": "Phương án [C] 'Over $300 per person.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Đọc quét giá tiền (How much)",
+      "translation": "Một bữa tối tại Ithaa có giá bao nhiêu?",
+      "evidence": "Eating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks.",
+      "why": "Câu đầu đoạn cuối viết: '...a standard dinner can cost over $300 per person, not including drinks.' (một bữa tối tiêu chuẩn có thể tốn hơn 300 đô la mỗi người, chưa bao gồm đồ uống) → Khớp chuẩn xác với [C] 'Over $300 per person'.",
+      "wrong": "A (đúng $300 bao gồm đồ uống) sai ở cả 'exact' và 'including'; B (dưới $300) sai hoàn toàn; D (miễn phí cho khách khách sạn) sai.",
+      "tip": "MẸO 3S: Hỏi 'How much... dinner' → Đọc câu đầu đoạn 4 thấy 'over $300 per person, not including drinks' → Chọn ngay 'Over $300 per person'!"
     },
     "choice_breakdown": {
-      "A": "sân trượt băng (ice rink)",
-      "B": "phương án: \"Less than $300 per person.\"",
-      "C": "phương án: \"Over $300 per person.\"",
-      "D": "phương án: \"It is free for hotel guests.\""
+      "A": "Chính xác 300 đô bao gồm tất cả đồ uống — ❌ Sai (hơn $300 và KHÔNG bao gồm đồ uống).",
+      "B": "Dưới 300 đô mỗi người — ❌ Sai.",
+      "C": "Hơn 300 đô mỗi người — ✅ Đúng (đoạn 4: 'cost over $300 per person').",
+      "D": "Miễn phí cho khách nghỉ tại khách sạn — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -7618,17 +7667,18 @@
     "correctAnswer": "B",
     "passage": "Imagine eating dinner five meters below the surface of the ocean. At Ithaa, an exclusive underwater restaurant in the Maldives, guests can enjoy a delicious meal while watching sharks, stingrays, and turtles swim right past their table. Ithaa, which means 'mother of pearl' in the local language, was opened in 2005 and is often considered one of the most beautiful restaurants in the world.\n\nTo get to the restaurant, diners must walk down a spiral staircase from a wooden platform above the water. The dining room is quite small, with only 14 seats available, so it is essential to book a table weeks or even months in advance. The menu offers a luxurious mix of local Maldivian flavors and Western dishes, but the restaurant is most famous for its fresh, high-quality seafood.\n\nBecause the restaurant is made almost entirely of transparent acrylic (a type of extremely strong plastic), it offers a 180-degree panoramic view of the colorful coral reef outside. However, keeping the restaurant cool is a major challenge for the engineers. The hot tropical sun shines directly through the water and the clear acrylic roof. Therefore, the air conditioning must be kept on high at all times to ensure the guests are comfortable during their meal.\n\nEating at Ithaa is not cheap; a standard dinner can cost over $300 per person, not including drinks. However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag. Diners often describe it as a 'once in a lifetime' experience that they will never forget.",
     "explanation": {
-      "translation": "Nội dung câu hỏi: How do most reviewers feel about the cost of the restaurant?",
-      "why": "Phương án [B] 'They feel the experience is worth the high price.' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Đọc hiểu (Reading Comprehension)"
+      "topic": "Thái độ / Đánh giá (How feel)",
+      "translation": "Đa số người đánh giá cảm thấy thế nào về mức giá của nhà hàng?",
+      "evidence": "However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag.",
+      "why": "Câu 2 đoạn cuối viết: 'However, according to many online reviews, the incredible atmosphere and top-quality food make it worth the heavy price tag.' (bầu không khí tuyệt vời và đồ ăn thượng hạng khiến nó xứng đáng với cái giá đắt đỏ đó) → Chọn [B].",
+      "wrong": "A (lãng phí tiền), C (than phiền đồ ăn không ngon), D (nghĩ đồ uống quá đắt) đều trái với nhận xét tích cực trong bài.",
+      "tip": "MẸO 3S: Thấy 'reviewers feel about the cost' → Quét đoạn cuối thấy 'reviews... worth the heavy price tag' → Chọn B ('worth the high price')!"
     },
     "choice_breakdown": {
-      "A": "phương án: \"They think it is a waste of money.\"",
-      "B": "phương án: \"They feel the experience is worth the high price.\"",
-      "C": "phương án: \"They complain that the food is not good enough.\"",
-      "D": "sân trượt băng (ice rink)"
+      "A": "Họ nghĩ đó là sự lãng phí tiền bạc — ❌ Sai.",
+      "B": "Họ cảm thấy trải nghiệm này xứng đáng với mức giá cao — ✅ Đúng ('worth the heavy price tag').",
+      "C": "Họ phàn nàn rằng đồ ăn chưa đủ ngon — ❌ Sai ('top-quality food').",
+      "D": "Họ nghĩ đồ uống quá đắt đỏ — ❌ Sai."
     },
     "vocab_in_question": []
   }

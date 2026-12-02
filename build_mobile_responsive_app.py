@@ -282,7 +282,7 @@ html_template = '''<!DOCTYPE html>
   </div>
 
   <!-- MAIN CONTENT CONTAINER -->
-  <main class="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 flex-1 w-full flex flex-col lg:flex-row gap-5">
+  <main class="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-6 flex-1 w-full flex flex-col lg:flex-row gap-5">
 
     <!-- DEDICATED TIPS & TRICKS VIEW CONTAINER -->
     <div id="tipsViewContainer" class="hidden flex-1 flex flex-col gap-4 sm:gap-5 w-full">
@@ -474,6 +474,44 @@ html_template = '''<!DOCTYPE html>
         </div>
       </div>
 
+
+      <!-- DEDICATED GUIDE BOX FOR READING (Shown on Tổng Đọc Hiểu) -->
+      <div id="readingGuideBox" class="hidden bg-white dark:bg-slate-900 rounded-2xl border-2 border-indigo-300 dark:border-indigo-700/60 shadow-sm overflow-hidden">
+        <button onclick="document.getElementById('readingGuideContent').classList.toggle('hidden'); document.getElementById('readingGuideArrow').classList.toggle('rotate-180')" class="w-full px-4 py-3 bg-gradient-to-r from-indigo-50 to-sky-50 dark:from-indigo-950/50 dark:to-sky-950/30 flex items-center justify-between text-left">
+          <div class="flex items-center gap-2">
+            <span class="text-lg">🧭</span>
+            <div>
+              <div class="text-xs sm:text-sm font-black text-indigo-950 dark:text-indigo-200 uppercase tracking-tight">BÍ KÍP ĐỌC HIỂU 3S: KHÔNG CẦN DỊCH HẾT CẢ BÀI VẪN ĐÚNG 10/10</div>
+              <div class="text-[11px] text-indigo-700 dark:text-indigo-300 font-medium">Bấm để mở chiến thuật tìm đáp án theo từ khóa & dẫn chứng • Đã bật chế độ 2 cột (Bài đọc cố định bên trái)</div>
+            </div>
+          </div>
+          <span id="readingGuideArrow" class="text-indigo-700 dark:text-indigo-300 font-bold text-sm transition-transform">▼</span>
+        </button>
+        <div id="readingGuideContent" class="hidden p-4 border-t border-indigo-200 dark:border-indigo-800/50 text-xs text-slate-700 dark:text-slate-200 flex flex-col gap-3">
+          <p class="leading-relaxed bg-indigo-50 dark:bg-indigo-950/40 p-2.5 rounded-xl border border-indigo-200 dark:border-indigo-900/50 text-indigo-900 dark:text-indigo-200 font-medium">
+            💡 <strong>Nguyên tắc vàng:</strong> Đừng đọc từ đầu tới cuối rồi mới làm! Hãy <strong>đọc câu hỏi trước → gạch chân TỪ KHÓA (số năm, tên riêng, động từ chính) → quét mắt tìm đúng câu chứa từ khóa trong đoạn văn</strong>! Trên máy tính bài đọc luôn ghim ở cột trái; trên điện thoại bấm <strong>"📖 Đọc đoạn văn"</strong> ngay tại câu đang làm!
+          </p>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-2.5">
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-indigo-600 dark:text-indigo-400 mb-1">1. Câu hỏi Ý chính (Main Idea / Purpose)</div>
+              <div>• Thường là câu đầu tiên (Câu 41 hoặc 46).<br>• Đọc <strong>câu đầu đoạn 1 + câu đầu các đoạn sau + câu kết</strong> để nắm chủ đề chính.<br>• Loại ngay đáp án quá hẹp (chỉ là 1 chi tiết nhỏ) hoặc bịa thêm ý không có trong bài.</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-indigo-600 dark:text-indigo-400 mb-1">2. Câu hỏi Chi tiết (When / Where / Why / How)</div>
+              <div>• Bắt từ khóa: <em>When</em> (tìm năm/giờ), <em>How much</em> (tìm tiền $), <em>Why</em> (tìm chữ <em>because / so / to</em>).<br>• Đáp án đúng thường <strong>thay từ đồng nghĩa</strong> (VD: <em>like = appreciate</em>, <em>neighboring = adjacent</em>).</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-indigo-600 dark:text-indigo-400 mb-1">3. Câu hỏi Từ vựng (Closest in meaning)</div>
+              <div>• Tìm từ trong ngoặc kép ở đúng đoạn được chỉ định (VD: <em>scheme</em>, <em>crucial</em>, <em>revenue</em>).<br>• Thay từng đáp án A, B, C, D vào câu đó xem từ nào hợp nghĩa tự nhiên nhất.</div>
+            </div>
+            <div class="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700">
+              <div class="font-black text-indigo-600 dark:text-indigo-400 mb-1">4. Tránh bẫy thi kinh điển</div>
+              <div>• Cẩn thận các từ cực đoan như <strong>only / never / always / every / all</strong> — trong bài thường nói <em>some / most / often</em>.<br>• Cẩn thận bẫy đổi con số (VD: <em>14 seats</em> vs <em>5 meters</em> vs <em>$300</em>).</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
       <!-- PASSAGE SELECTOR SUB-BAR (Shown on Tổng Điền Từ & Tổng Đọc Hiểu) -->
       <div id="passageSelectorBar" class="hidden flex items-center gap-2 overflow-x-auto scrollbar-none py-1 bg-white dark:bg-slate-900 p-2 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm">
         <span class="text-[11px] font-black uppercase tracking-wider text-rose-600 dark:text-rose-400 flex items-center gap-1 flex-shrink-0 px-2">
@@ -511,7 +549,7 @@ html_template = '''<!DOCTYPE html>
     </div>
 
     <!-- RIGHT: QUESTION PALETTE GRID (Visible on Desktop) -->
-    <div id="paletteDesktopContainer" class="hidden lg:block w-80 flex-shrink-0">
+    <div id="paletteDesktopContainer" class="hidden lg:block w-72 flex-shrink-0">
       <div class="sticky top-[135px] bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col gap-3.5 max-h-[calc(100vh-160px)] overflow-hidden">
         
         <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
@@ -591,6 +629,40 @@ html_template = '''<!DOCTYPE html>
       </div>
       <div id="paletteGridMobile" class="p-4 overflow-y-auto flex flex-col gap-3">
         <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </div>
+
+  <!-- QUICK PASSAGE PEEK MODAL (Zero-scroll passage viewer for Mobile & Evidence Highlight) -->
+  <div id="quickPassageModal" class="fixed inset-0 z-50 bg-slate-900/70 backdrop-blur-sm hidden flex items-end sm:items-center justify-center sm:p-4">
+    <div onclick="closeQuickPassageModal()" class="absolute inset-0"></div>
+    <div class="relative z-10 bg-white dark:bg-slate-900 rounded-t-3xl sm:rounded-3xl max-w-3xl w-full max-h-[86vh] flex flex-col shadow-2xl border border-slate-200 dark:border-slate-800 overflow-hidden">
+      <!-- Header -->
+      <div class="px-4 sm:px-5 py-3.5 border-b border-slate-200 dark:border-slate-800 flex items-center justify-between bg-gradient-to-r from-indigo-50 to-slate-50 dark:from-indigo-950/50 dark:to-slate-900">
+        <div class="flex items-center gap-2 min-w-0">
+          <span class="text-xl flex-shrink-0">📖</span>
+          <div class="min-w-0">
+            <h3 id="quickPassageTitle" class="font-black text-xs sm:text-sm text-slate-900 dark:text-white truncate">ĐOẠN VĂN BÀI ĐỌC</h3>
+            <p id="quickPassageSubtitle" class="text-[11px] text-slate-500 dark:text-slate-400 truncate">Xem nhanh không làm mất vị trí câu đang làm</p>
+          </div>
+        </div>
+        <button onclick="closeQuickPassageModal()" class="w-8 h-8 rounded-full bg-slate-200 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-300 flex items-center justify-center text-sm font-bold flex-shrink-0">✕</button>
+      </div>
+
+      <!-- Current Question Reminder Strip -->
+      <div id="quickPassageQuestionBar" class="px-4 sm:px-5 py-2.5 bg-amber-50 dark:bg-amber-950/40 border-b border-amber-200 dark:border-amber-800/60 text-xs text-amber-950 dark:text-amber-100 font-semibold">
+      </div>
+
+      <!-- Scrollable Passage Body -->
+      <div id="quickPassageBody" class="p-4 sm:p-6 overflow-y-auto flex-1 text-xs sm:text-sm text-slate-800 dark:text-slate-100 leading-loose font-sans">
+      </div>
+
+      <!-- Footer -->
+      <div class="px-4 sm:px-5 py-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between bg-slate-50 dark:bg-slate-950 pb-safe">
+        <span id="quickPassageEvidenceHint" class="text-[11px] text-slate-500 dark:text-slate-400"></span>
+        <button onclick="closeQuickPassageModal()" class="px-4 py-2 bg-brand-600 hover:bg-brand-700 text-white font-bold rounded-xl text-xs shadow-sm transition-all active:scale-95">
+          Quay lại chọn đáp án ➔
+        </button>
       </div>
     </div>
   </div>
@@ -842,6 +914,10 @@ html_template = '''<!DOCTYPE html>
     let wrongSubFilter = 'all'; // 'all' (đang sai) | 'heavy' (sai >= 2 lần) | 'history' (tất cả từng sai) | 'fixed' (đã sửa đúng)
     let wrongSortOrder = 'most_wrong'; // 'most_wrong' | 'order'
 
+    // Passage UX State (preserve sticky & scroll across re-renders)
+    let pinnedPassageIds = new Set();
+    let passageScrollTops = {};
+
     // Tips State
     let currentTipCategory = 'all';
     let tipsSearchQuery = '';
@@ -937,20 +1013,108 @@ html_template = '''<!DOCTYPE html>
       }
     }
 
+    function escapeHtml(str) {
+      if (!str) return '';
+      return str.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+    }
+
+    function formatReadingPassageHtml(passage, highlightEvidence = '') {
+      if (!passage) return '';
+      const paragraphs = passage.split(/\\n\\s*\\n/).map(p => p.trim()).filter(Boolean);
+      const htmlParagraphs = paragraphs.map((para, idx) => {
+        let paraHtml = escapeHtml(para);
+        if (highlightEvidence && para.includes(highlightEvidence)) {
+          const escapedEv = escapeHtml(highlightEvidence);
+          paraHtml = paraHtml.replace(
+            escapedEv,
+            `<mark id="quickEvidenceMark" class="bg-amber-300 dark:bg-amber-400 text-slate-950 px-1.5 py-0.5 rounded-md font-bold ring-2 ring-amber-500 shadow-sm">${escapedEv}</mark>`
+          );
+        }
+        return `
+          <div class="mb-3 last:mb-0">
+            <span class="inline-block mr-1.5 px-1.5 py-0.5 rounded-md bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 font-bold text-[10px] font-mono align-middle">Đoạn ${idx + 1}</span>
+            <span>${paraHtml}</span>
+          </div>
+        `;
+      });
+      return htmlParagraphs.join('');
+    }
+
     function togglePassageSticky(passageId) {
+      if (pinnedPassageIds.has(passageId)) {
+        pinnedPassageIds.delete(passageId);
+      } else {
+        pinnedPassageIds.add(passageId);
+      }
       const box = document.getElementById(`passageBox_${passageId}`);
       const btn = document.getElementById(`stickyBtn_${passageId}`);
       if (!box || !btn) return;
 
-      const isSticky = box.classList.toggle('sticky');
-      box.classList.toggle('top-[130px]');
-      box.classList.toggle('z-20');
-      box.classList.toggle('shadow-xl');
-      
-      btn.textContent = isSticky ? 'Tháo ghim' : '📌 Ghim';
-      btn.className = isSticky 
-        ? 'px-2.5 py-1 rounded-lg border border-amber-400 bg-amber-500 text-white font-bold text-[11px] shadow-sm'
-        : 'px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+      const isSticky = pinnedPassageIds.has(passageId);
+      box.classList.toggle('sticky', isSticky);
+      box.classList.toggle('top-[128px]', isSticky);
+      box.classList.toggle('z-20', isSticky);
+      box.classList.toggle('max-h-[34vh]', isSticky);
+      box.classList.toggle('overflow-y-auto', isSticky);
+      box.classList.toggle('shadow-xl', isSticky);
+      box.classList.toggle('border-amber-400', isSticky);
+
+      btn.textContent = isSticky ? '📌 Đang ghim (Bấm tháo)' : '📌 Ghim lên trên';
+      btn.className = isSticky
+        ? 'md:hidden px-2.5 py-1 rounded-lg border border-amber-400 bg-amber-500 text-white font-bold text-[11px] shadow-sm'
+        : 'md:hidden px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors';
+    }
+
+    function openQuickPassageModal(qId, forceHighlight = false) {
+      const q = questionsData.find(item => item.id === qId) || (currentExamTarget === 'mixed' ? mixedExamQuestions.find(item => item.id === qId) : null);
+      if (!q || !q.passage) return;
+
+      const userChoice = currentMode === 'exam' ? examAnswers[q.id] : userAnswers[q.id];
+      const hasAnswered = !!userChoice;
+      const canShowEvidence = forceHighlight || ((currentMode === 'study' || currentMode === 'wrong') && hasAnswered) || (currentMode === 'exam' && examSubmitted);
+
+      const isCloze = q.part === 'CLOZE' || (q.qNum >= 31 && q.qNum <= 40);
+      document.getElementById('quickPassageTitle').textContent = isCloze
+        ? `ĐOẠN VĂN ĐIỀN TỪ • Đề ${q.exam} (Câu ${q.qNum})`
+        : `BÀI ĐỌC HIỂU • Đề ${q.exam} (Đang xem Câu ${q.qNum})`;
+      document.getElementById('quickPassageSubtitle').textContent = canShowEvidence && q.explanation?.evidence
+        ? 'Đã tô sáng dẫn chứng trả lời trực tiếp trong bài!'
+        : 'Đọc xong bấm Đóng để quay lại ngay câu đang làm';
+
+      document.getElementById('quickPassageQuestionBar').innerHTML = isCloze
+        ? `❓ Đang làm vị trí <strong>(${q.qNum})</strong>: Chọn từ điền vào chỗ trống tương ứng.`
+        : `❓ Câu ${q.qNum}: <span class="font-bold">${escapeHtml(q.question)}</span>` + (q.explanation?.translation && canShowEvidence ? `<div class="text-[11px] text-amber-800 dark:text-amber-300 mt-0.5 font-normal">🇻🇳 ${escapeHtml(q.explanation.translation)}</div>` : '');
+
+      const bodyEl = document.getElementById('quickPassageBody');
+      if (isCloze) {
+        const sameGroupQs = questionsData.filter(item => item.exam === q.exam && item.passage === q.passage);
+        bodyEl.innerHTML = `<div class="whitespace-pre-line leading-loose">${formatInteractivePassage(q.passage, sameGroupQs)}</div>`;
+      } else {
+        const ev = (canShowEvidence && q.explanation?.evidence) ? q.explanation.evidence : '';
+        bodyEl.innerHTML = formatReadingPassageHtml(q.passage, ev);
+      }
+
+      const hintEl = document.getElementById('quickPassageEvidenceHint');
+      if (hintEl) {
+        hintEl.textContent = (canShowEvidence && q.explanation?.evidence)
+          ? '✨ Phần tô vàng chính là dẫn chứng trong bài!'
+          : '💡 Mẹo: Quét từ khóa chính trong câu hỏi';
+      }
+
+      document.getElementById('quickPassageModal').classList.remove('hidden');
+
+      if (canShowEvidence && q.explanation?.evidence) {
+        setTimeout(() => {
+          const mark = document.getElementById('quickEvidenceMark');
+          if (mark) mark.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }, 80);
+      } else {
+        bodyEl.scrollTop = 0;
+      }
+    }
+
+    function closeQuickPassageModal() {
+      document.getElementById('quickPassageModal').classList.add('hidden');
     }
 
     function extractFocusSentence(passage, qNum) {
@@ -1026,6 +1190,7 @@ html_template = '''<!DOCTYPE html>
       const tipsContainer = document.getElementById('tipsViewContainer');
       const clozeGuide = document.getElementById('clozeGuideBox');
       const transGuide = document.getElementById('transformationGuideBox');
+      const readingGuide = document.getElementById('readingGuideBox');
       const passageBar = document.getElementById('passageSelectorBar');
 
       [studyBtn, examBtn, wrongBtn, tipsBtn].forEach(b => {
@@ -1044,6 +1209,7 @@ html_template = '''<!DOCTYPE html>
         if (desktopPalette) desktopPalette.classList.add('hidden');
         if (clozeGuide) clozeGuide.classList.add('hidden');
         if (transGuide) transGuide.classList.add('hidden');
+        if (readingGuide) readingGuide.classList.add('hidden');
         if (passageBar) passageBar.classList.add('hidden');
         if (tipsContainer) {
           tipsContainer.classList.remove('hidden');
@@ -1570,7 +1736,7 @@ html_template = '''<!DOCTYPE html>
           } else {
             currentPassageGroup = {
               isPassage: true,
-              id: `passage_${q.exam}_${q.part}`,
+              id: `passage_${q.exam}_${q.part}_${q.qNum}`,
               exam: q.exam,
               part: q.part,
               partName: q.partName || (q.part === 'CLOZE' ? 'Điền từ (Cloze Test)' : 'Đọc hiểu (Reading)'),
@@ -1639,11 +1805,18 @@ html_template = '''<!DOCTYPE html>
               </span>
               ${mistakeBadgeHtml}
             </div>
-            ${q.explanation?.topic ? `
-              <span class="text-[10px] font-bold text-brand-700 dark:text-brand-300 bg-brand-50 dark:bg-brand-950/60 px-2.5 py-1 rounded-lg border border-brand-200/80 dark:border-brand-800">
-                ${q.explanation.topic}
-              </span>
-            ` : ''}
+            <div class="flex items-center gap-1.5 flex-wrap">
+              ${isInsidePassageBlock ? `
+                <button type="button" onclick="openQuickPassageModal('${q.id}')" class="px-2.5 py-1 rounded-lg bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-950/70 dark:hover:bg-indigo-900/70 border border-indigo-200 dark:border-indigo-800 text-indigo-700 dark:text-indigo-300 text-[11px] font-bold flex items-center gap-1 shadow-sm active:scale-95 transition-all" title="Mở nhanh đoạn văn ngay tại đây (không cần lướt lên)">
+                  <span>📖</span> <span>Đọc đoạn văn</span>
+                </button>
+              ` : ''}
+              ${q.explanation?.topic ? `
+                <span class="text-[10px] font-bold text-brand-700 dark:text-brand-300 bg-brand-50 dark:bg-brand-950/60 px-2.5 py-1 rounded-lg border border-brand-200/80 dark:border-brand-800">
+                  ${q.explanation.topic}
+                </span>
+              ` : ''}
+            </div>
           </div>
 
           <!-- FOCUS SENTENCE BANNER: Shown for Cloze questions (NHÌN TRƯỚC NGÓ SAU 3S) -->
@@ -1749,10 +1922,27 @@ html_template = '''<!DOCTYPE html>
             <!-- COMPREHENSIVE STUDY BOX (Sentence Translation + Choice Breakdown + 3s Pass Tip) -->
             <div class="mt-3.5 pt-3.5 border-t border-slate-100 dark:border-slate-800 flex flex-col gap-3">
               
+              ${q.explanation?.evidence ? `
+              <!-- 0. DẪN CHỨNG TRỰC TIẾP TRONG BÀI ĐỌC (READING EVIDENCE) -->
+              <div class="bg-emerald-50/85 dark:bg-emerald-950/35 border border-emerald-200 dark:border-emerald-800/70 rounded-xl p-3 text-xs shadow-sm flex flex-col gap-1.5">
+                <div class="flex items-center justify-between gap-2 flex-wrap">
+                  <div class="font-bold text-emerald-900 dark:text-emerald-200 flex items-center gap-1">
+                    <span>📌</span> DẪN CHỨNG TRONG BÀI ĐỌC:
+                  </div>
+                  <button type="button" onclick="openQuickPassageModal('${q.id}', true)" class="px-2.5 py-0.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white text-[10px] font-bold shadow-sm transition-all active:scale-95">
+                    🔍 Soi vị trí trong bài
+                  </button>
+                </div>
+                <p class="text-emerald-950 dark:text-emerald-100 italic font-medium leading-relaxed bg-white/80 dark:bg-slate-900/60 p-2 rounded-lg border border-emerald-200/70 dark:border-emerald-800/50">
+                  "${q.explanation.evidence}"
+                </p>
+              </div>
+              ` : ''}
+
               <!-- 1. DỊCH NGUYÊN VĂN CẢ CÂU HOÀN CHỈNH -->
               <div class="bg-indigo-50/80 dark:bg-indigo-950/40 border border-indigo-200 dark:border-indigo-900/60 rounded-xl p-3 text-xs shadow-sm">
                 <div class="font-bold text-indigo-950 dark:text-indigo-200 flex items-center gap-1 mb-1 text-[12px]">
-                  <span>🇻🇳</span> ${isCloze ? 'DỊCH NGHĨA CÂU VĂN CHỨA CHỖ TRỐNG:' : 'DỊCH NGUYÊN VĂN TOÀN BỘ CÂU:'}
+                  <span>🇻🇳</span> ${isCloze ? 'DỊCH NGHĨA CÂU VĂN CHỨA CHỖ TRỐNG:' : (q.part === 'READING' ? 'DỊCH NGHĨA CÂU HỎI:' : 'DỊCH NGUYÊN VĂN TOÀN BỘ CÂU:')}
                 </div>
                 <p class="text-indigo-900 dark:text-indigo-100 leading-relaxed font-semibold text-xs">
                   "${q.explanation?.translation || 'Bản dịch đang được cập nhật.'}"
@@ -1762,9 +1952,9 @@ html_template = '''<!DOCTYPE html>
               <!-- 2. NGHĨA CỦA CẢ 4 PHƯƠNG ÁN A, B, C, D -->
               <div class="bg-slate-50 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 rounded-xl p-3 text-xs">
                 <div class="font-bold text-slate-800 dark:text-slate-200 flex items-center gap-1 mb-2">
-                  <span>📚</span> ${q.part === 'TRANSFORMATION' ? 'DỊCH & GIẢI THÍCH TỪNG ĐÁP ÁN A, B, C, D:' : 'NGHĨA CHI TIẾT CỦA CẢ 4 ĐÁP ÁN:'}
+                  <span>📚</span> ${(q.part === 'TRANSFORMATION' || q.part === 'READING') ? 'DỊCH & GIẢI THÍCH TỪNG ĐÁP ÁN A, B, C, D:' : 'NGHĨA CHI TIẾT CỦA CẢ 4 ĐÁP ÁN:'}
                 </div>
-                <div class="grid grid-cols-1 ${q.part === 'TRANSFORMATION' ? '' : 'sm:grid-cols-2'} gap-1.5 text-xs">
+                <div class="grid grid-cols-1 ${(q.part === 'TRANSFORMATION' || q.part === 'READING') ? '' : 'sm:grid-cols-2'} gap-1.5 text-xs">
                   ${choices.map(c => {
                     const isAns = c.originalKey === q.correctAnswer;
                     const boxBorder = isAns
@@ -1896,6 +2086,15 @@ html_template = '''<!DOCTYPE html>
         }
       }
 
+      const readingGuide = document.getElementById('readingGuideBox');
+      if (readingGuide) {
+        if (currentCatType === 'part' && currentCatValue === 'READING' && currentMode !== 'wrong') {
+          readingGuide.classList.remove('hidden');
+        } else {
+          readingGuide.classList.add('hidden');
+        }
+      }
+
       // Handle Passage Selector Bar visibility
       const passageBar = document.getElementById('passageSelectorBar');
       if (passageBar) {
@@ -1916,6 +2115,11 @@ html_template = '''<!DOCTYPE html>
           passageBar.classList.add('hidden');
         }
       }
+
+      // Save scrollTop of any currently visible passageBoxes before re-rendering
+      document.querySelectorAll('[id^="passageBox_"]').forEach(el => {
+        passageScrollTops[el.id] = el.scrollTop;
+      });
 
       // Render Questions Container with Grouped Passages
       const container = document.getElementById('questionsContainer');
@@ -2011,14 +2215,21 @@ html_template = '''<!DOCTYPE html>
             return renderSingleQuestionCard(item.question, false);
           }
 
-          // Passage Group: 1 Single Passage at the top, All Questions Underneath!
+          // Passage Group: Split-View on Desktop (Sticky Passage on Left, Questions on Right) + Quick Peek on Mobile!
           const group = item;
           const isCloze = group.part === 'CLOZE';
           let groupAnswered = 0;
-          group.questions.forEach(q => { if (userAnswers[q.id]) groupAnswered++; });
+          group.questions.forEach(q => {
+            const ch = currentMode === 'exam' ? examAnswers[q.id] : userAnswers[q.id];
+            if (ch) groupAnswered++;
+          });
+          const isPinnedMobile = pinnedPassageIds.has(group.id);
+          const mobilePinClasses = isPinnedMobile
+            ? 'sticky top-[128px] z-20 max-h-[34vh] overflow-y-auto shadow-xl border-amber-400'
+            : '';
 
           return `
-            <div class="passage-block bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-6 border-2 border-brand-200 dark:border-brand-900/70 shadow-sm flex flex-col gap-4">
+            <div class="passage-block bg-white dark:bg-slate-900 rounded-3xl p-4 sm:p-5 border-2 border-brand-200 dark:border-brand-900/70 shadow-sm flex flex-col gap-4">
               
               <!-- Header of the passage block -->
               <div class="flex items-center justify-between flex-wrap gap-2.5 pb-3 border-b border-slate-100 dark:border-slate-800">
@@ -2036,12 +2247,15 @@ html_template = '''<!DOCTYPE html>
                   </div>
                 </div>
                 
-                <div class="flex items-center gap-2">
+                <div class="flex items-center gap-2 flex-wrap">
                   <span class="text-xs font-semibold text-slate-500">
                     Đã làm: <strong class="text-brand-600 dark:text-brand-400 font-bold">${groupAnswered}/${group.questions.length}</strong> câu
                   </span>
-                  <button onclick="togglePassageSticky('${group.id}')" id="stickyBtn_${group.id}" class="px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors" title="Ghim bài đọc khi cuộn">
-                    📌 Ghim
+                  <span class="hidden md:inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-emerald-50 dark:bg-emerald-950/50 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800 text-[11px] font-bold">
+                    📌 Đang chia 2 cột (Không cần cuộn lên)
+                  </span>
+                  <button onclick="togglePassageSticky('${group.id}')" id="stickyBtn_${group.id}" class="${isPinnedMobile ? 'md:hidden px-2.5 py-1 rounded-lg border border-amber-400 bg-amber-500 text-white font-bold text-[11px] shadow-sm' : 'md:hidden px-2.5 py-1 rounded-lg border border-slate-200 dark:border-slate-700 text-[11px] font-bold text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors'}" title="Ghim bài đọc ở đầu màn hình điện thoại">
+                    ${isPinnedMobile ? '📌 Đang ghim (Bấm tháo)' : '📌 Ghim lên trên'}
                   </button>
                 </div>
               </div>
@@ -2067,32 +2281,45 @@ html_template = '''<!DOCTYPE html>
                 }).join('')}
               </div>
 
-              <!-- The Single Passage Content with Interactive Blanks (DUY NHẤT 1 BÀI VĂN Ở ĐÂY) -->
-              <div id="passageBox_${group.id}" class="bg-slate-50/90 dark:bg-slate-950/80 p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 text-xs sm:text-sm text-slate-800 dark:text-slate-100 leading-loose font-sans transition-all">
-                <div class="flex items-center justify-between mb-2 pb-2 border-b border-slate-200/60 dark:border-slate-800/80 text-[11px] font-bold text-slate-400">
-                  <span>📄 ĐOẠN VĂN BÀI ĐỌC (Bấm vào các số để nhảy đến câu hỏi tương ứng):</span>
-                  <span class="text-[10px] text-brand-600 dark:text-brand-400 font-semibold">💡 Chỗ trống tự điền đáp án khi bạn chọn!</span>
-                </div>
-                <div class="whitespace-pre-line text-xs sm:text-sm leading-loose">
-                  ${formatInteractivePassage(group.passage, group.questions)}
-                </div>
-              </div>
+              <!-- SPLIT VIEW CONTAINER: Side-by-side on Desktop (md:flex-row), Stacked + Quick Modal on Mobile -->
+              <div class="flex flex-col md:flex-row gap-4 lg:gap-5 items-start">
 
-              <!-- All Questions Underneath the Passage (TẤT CẢ CÂU HỎI BÊN DƯỚI) -->
-              <div class="flex flex-col gap-4 mt-2">
-                <div class="flex items-center justify-between pt-2 border-t border-slate-100 dark:border-slate-800">
-                  <span class="text-xs font-black uppercase tracking-wider text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
-                    <span>✏️</span> TẤT CẢ ${group.questions.length} CÂU HỎI CỦA BÀI ĐỌC NÀY:
-                  </span>
-                  <span class="text-[11px] text-slate-400">Làm lần lượt từng câu bên dưới</span>
+                <!-- LEFT: STICKY PASSAGE PANEL (Always visible beside questions on Desktop/Tablet!) -->
+                <div id="passageBox_${group.id}" class="w-full md:w-[44%] lg:w-[43%] md:sticky md:top-[132px] md:max-h-[calc(100vh-150px)] md:overflow-y-auto bg-slate-50/95 dark:bg-slate-950/85 p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 text-xs sm:text-sm text-slate-800 dark:text-slate-100 leading-loose font-sans transition-all shadow-sm ${mobilePinClasses}">
+                  <div class="flex items-center justify-between mb-2.5 pb-2 border-b border-slate-200/60 dark:border-slate-800/80 text-[11px] font-bold text-slate-500 dark:text-slate-400 gap-2 flex-wrap">
+                    <span>${isCloze ? '📄 ĐOẠN VĂN BÀI ĐỌC (Bấm số để nhảy tới câu):' : '📄 BÀI ĐỌC HIỂU:'}</span>
+                    <span class="text-[10px] text-brand-600 dark:text-brand-400 font-semibold">${isCloze ? '💡 Chỗ trống tự điền đáp án!' : '💡 Ghim sẵn bên cạnh câu hỏi'}</span>
+                  </div>
+                  ${isCloze
+                    ? `<div class="whitespace-pre-line text-xs sm:text-sm leading-loose">${formatInteractivePassage(group.passage, group.questions)}</div>`
+                    : `<div class="text-xs sm:text-sm leading-relaxed">${formatReadingPassageHtml(group.passage)}</div>`
+                  }
                 </div>
 
-                ${group.questions.map(q => renderSingleQuestionCard(q, true)).join('')}
+                <!-- RIGHT: ALL QUESTIONS LIST -->
+                <div class="w-full md:w-[56%] lg:w-[57%] flex flex-col gap-4">
+                  <div class="flex items-center justify-between px-1">
+                    <span class="text-xs font-black uppercase tracking-wider text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
+                      <span>✏️</span> ${group.questions.length} CÂU HỎI CỦA BÀI ĐỌC NÀY:
+                    </span>
+                    <span class="text-[11px] text-slate-400 hidden sm:inline">Nhìn đoạn văn bên trái ⬅️</span>
+                    <span class="text-[11px] text-indigo-500 font-semibold sm:hidden">Bấm "📖 Đọc đoạn văn" ở từng câu</span>
+                  </div>
+
+                  ${group.questions.map(q => renderSingleQuestionCard(q, true)).join('')}
+                </div>
+
               </div>
 
             </div>
           `;
         }).join('');
+
+        // Restore scrollTop on sticky passage boxes so selecting an answer never jumps the passage back to top!
+        Object.entries(passageScrollTops).forEach(([boxId, topVal]) => {
+          const el = document.getElementById(boxId);
+          if (el) el.scrollTop = topVal;
+        });
       }
 
       // Pagination update

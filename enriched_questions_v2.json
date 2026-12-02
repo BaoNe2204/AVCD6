@@ -15,17 +15,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Bộ phim nhận được nhiều lời khen/gây khó hiểu vì cốt truyện và đoạn kết của nó.",
+      "translation": "Bộ phim nhận được những đánh giá xuất sắc nhờ cốt truyện lôi cuốn và đoạn kết đầy bất ngờ.",
       "why": "Từ 'plot' nghĩa là cốt truyện phim/truyện. Trong ngữ cảnh phim ảnh ('film', 'ending'), 'plot' là từ kết hợp chuẩn nhất.",
       "wrong": "Các phương án khác như court (sân bóng), recipe (công thức nấu), luggage (hành lý), cast (dàn diễn viên) không phù hợp nghĩa câu.",
       "tip": "MẸO QUA MÔN: Thấy 'film/movie' + 'surprising ending / confusing' -> chọn ngay 'plot' (cốt truyện)!",
       "topic": "Từ vựng Điện ảnh"
     },
     "choice_breakdown": {
-      "A": "cốt truyện, tình tiết phim/truyện",
-      "B": "sân đấu (bóng rổ, tennis, cầu lông)",
-      "C": "công thức nấu ăn",
-      "D": "hành lý du lịch"
+      "A": "cốt truyện, tình tiết của phim/truyện — ✅ ĐÚNG (đi với 'surprising ending').",
+      "B": "sân đấu thể thao (bóng rổ, quần vợt, cầu lông) — ❌ Sai ngữ cảnh.",
+      "C": "công thức nấu ăn — ❌ Sai ngữ cảnh.",
+      "D": "hành lý du lịch — ❌ Sai ngữ cảnh."
     },
     "vocab_in_question": []
   },
@@ -75,7 +75,7 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Sân thi đấu thể thao cho các môn bóng rổ, cầu lông, quần vợt (tennis) trong tiếng Anh gọi là 'court'.",
+      "translation": "Các cầu thủ bóng rổ đã tập luyện trên sân bóng suốt hai tiếng trước trận đấu.",
       "why": "Quy tắc tên sân thể thao: Basketball / Tennis / Badminton -> court; Ice hockey / Skating -> rink; Running / Athletics -> track; Football -> pitch/field.",
       "wrong": "rink (sân trượt băng), track (đường chạy điền kinh), field (sân cỏ).",
       "tip": "MẸO QUA MÔN: Basketball, Tennis, Badminton -> COURT; Ice hockey -> RINK; Athletics -> TRACK.",
@@ -105,7 +105,7 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Ăn uống điều độ và tập thể dục thường xuyên giúp bạn giữ dáng, duy trì thể lực tốt.",
+      "translation": "Bạn nên ăn uống cân bằng và tập thể dục đều đặn để giữ dáng khỏe mạnh.",
       "why": "Cụm cố định (Collocation): 'stay in shape' hoặc 'keep in shape' = giữ dáng, khỏe mạnh.",
       "wrong": "in trouble (gặp rắc rối), on tour (lưu diễn), out of order (hỏng máy).",
       "tip": "MẸO QUA MÔN: 'exercise / workout / diet' + 'stay/get in ____' -> luôn là 'shape' (in shape)!",
@@ -230,7 +230,7 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Tất cả hành khách phải xuất trình hộ chiếu và thẻ lên máy bay trước khi lên máy bay.",
+      "translation": "Bạn nên chuẩn bị sẵn thẻ lên máy bay trước khi đi qua cổng kiểm tra an ninh sân bay.",
       "why": "'boarding pass' = thẻ lên máy bay (thẻ xuất trình cùng passport để lên máy bay).",
       "wrong": "soundtrack (nhạc phim), main course (món chính), flying/taking pass (không tồn tại).",
       "tip": "MẸO QUA MÔN: Passport / flight / airport security + '____ pass' -> luôn là 'boarding pass'!",
@@ -260,17 +260,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Gia đình chúng tôi quyết định đi nghỉ xả hơi cuối tuần ở một thị trấn ven biển yên tĩnh.",
+      "translation": "Chúng tôi quyết định đi nghỉ cuối tuần xa thành phố và ở trong một căn nhà gỗ nhỏ trên núi.",
       "why": "Phrasal verb: 'get away' = đi nghỉ ngơi, đi du lịch tạm tránh khỏi sự bận rộn thường nhật.",
       "wrong": "do away (bãi bỏ), make away, take away (mua mang về).",
       "tip": "MẸO QUA MÔN: Thấy '_____ away for the weekend / vacation' -> 100% chọn 'get' (get away)!",
       "topic": "Cụm động từ Du lịch"
     },
     "choice_breakdown": {
-      "A": "phương án: \"get\"",
-      "B": "phương án: \"do\"",
-      "C": "phương án: \"make\"",
-      "D": "phương án: \"take\""
+      "A": "get away: đi nghỉ ngơi, rời xa nơi ồn ào — ✅ ĐÚNG.",
+      "B": "do away (with): bãi bỏ, loại bỏ cái gì — ❌ Sai nghĩa.",
+      "C": "make away (with): tẩu thoát cùng đồ ăn cắp — ❌ Sai nghĩa.",
+      "D": "take away: mang đi (đồ ăn mang về) — ❌ Sai nghĩa."
     },
     "vocab_in_question": []
   },
@@ -290,17 +290,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Ca sĩ hiện đang đi lưu diễn và sẽ biểu diễn ở ba quốc gia nữa.",
+      "translation": "Nam/nữ ca sĩ hiện đang đi lưu diễn và sẽ biểu diễn ở ba quốc gia nữa.",
       "why": "Cụm giới từ cố định: 'be on tour' = đang trong chuyến lưu diễn.",
       "wrong": "at/in/by tour không đúng giới từ tiếng Anh.",
       "tip": "MẸO QUA MÔN: Singer / band + 'currently _____ tour' -> chọn giới từ 'on'!",
       "topic": "Giới từ cố định"
     },
     "choice_breakdown": {
-      "A": "phương án: \"at\"",
-      "B": "phương án: \"on\"",
-      "C": "phương án: \"in\"",
-      "D": "phương án: \"by\""
+      "A": "at (chỉ địa điểm/thời gian cụ thể) — ❌ Không đi với 'tour'.",
+      "B": "on: cụm cố định 'be on tour' (đang đi lưu diễn) — ✅ ĐÚNG.",
+      "C": "in (trong) — ❌ Không đi với 'tour'.",
+      "D": "by (bằng/bởi) — ❌ Không đi với 'tour'."
     },
     "vocab_in_question": []
   },
@@ -320,17 +320,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Chủ ngữ là vật (bộ phim, trung tâm, tiểu thuyết) + thời gian quá khứ (last year, last month, ago) -> Bị động Quá khứ đơn.",
+      "translation": "Loạt phim mới đã được sản xuất bởi một công ty sản xuất phim của Anh vào năm ngoái.",
       "why": "Cấu trúc bị động Quá khứ đơn: S + was/were + V3/ed. Chủ ngữ số ít dùng 'was + V3/ed'.",
       "wrong": "Các phương án chủ động (produced, opened, wrote) là sai vì vật không tự hành động; is/has sai thì.",
       "tip": "MẸO QUA MÔN: Vật + 'last year / ago / by...' -> công thức: WAS/WERE + V3/ed!",
       "topic": "Bị động Quá khứ đơn"
     },
     "choice_breakdown": {
-      "A": "phương án: \"produced\"",
-      "B": "được/bị thực hiện (thể bị động Quá khứ đơn)",
-      "C": "dạng danh động từ V-ing của từ (is produc)",
-      "D": "dạng danh động từ V-ing của từ (has produc)"
+      "A": "produced: Quá khứ đơn chủ động (sai vì loạt phim không tự sản xuất chính nó) — ❌ Sai.",
+      "B": "was produced: Bị động Quá khứ đơn (was + V3/ed, có 'by...' và 'last year') — ✅ ĐÚNG.",
+      "C": "is producing: Hiện tại tiếp diễn chủ động — ❌ Sai thì và sai thể.",
+      "D": "has producing: Sai hẳn cấu trúc ngữ pháp (has + V-ing không tồn tại) — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -350,17 +350,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Chủ ngữ là vật + mốc thời gian tương lai (next Friday, next year) -> Bị động Tương lai đơn.",
+      "translation": "Tập cuối cùng sẽ được phát hành trực tuyến vào thứ Sáu tuần tới.",
       "why": "Công thức bị động Tương lai đơn: S + will be + V3/ed.",
       "wrong": "will announce / will build là chủ động (vật không tự làm được).",
       "tip": "MẸO QUA MÔN: Vật + 'next...' -> công thức: WILL BE + V3/ed!",
       "topic": "Bị động Tương lai đơn"
     },
     "choice_breakdown": {
-      "A": "phương án: \"will release\"",
-      "B": "sẽ được thực hiện (thể bị động Tương lai đơn)",
-      "C": "phương án: \"released\"",
-      "D": "phương án: \"has released\""
+      "A": "will release: Tương lai đơn chủ động (tập phim không thể tự phát hành) — ❌ Sai thể.",
+      "B": "will be released: Bị động Tương lai đơn (will be + V3/ed, có 'next Friday') — ✅ ĐÚNG.",
+      "C": "released: Quá khứ đơn chủ động — ❌ Sai thì và thể.",
+      "D": "has released: Hiện tại hoàn thành chủ động — ❌ Sai thì và thể."
     },
     "vocab_in_question": []
   },
@@ -380,7 +380,7 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Bạn không cần phải làm gì đó vì đã có sẵn / miễn phí ('not necessary').",
+      "translation": "Bạn không cần phải mang theo đồ ăn; bữa trưa sẽ được cung cấp cho mọi người.",
       "why": "'don't have to' = không cần phải làm (không có tính bắt buộc).",
       "wrong": "mustn't (cấm đoán tuyệt đối), shouldn't (không nên), can't (không thể).",
       "tip": "MẸO QUA MÔN: Thấy 'not necessary / free admission' -> chọn 'DON'T HAVE TO' (không cần phải)!",
@@ -410,17 +410,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Câu hỏi đuôi với thì Hiện tại hoàn thành.",
+      "translation": "Bạn chưa từng thử nhà hàng này trước đây, phải không?",
       "why": "Nguyên tắc câu hỏi đuôi: Vế trước PHỦ ĐỊNH ('haven't finished/tried') -> Đuôi KHẲNG ĐỊNH ('have you?').",
       "wrong": "haven't you (trùng phủ định là sai), did you / do you (sai thì HTHT).",
       "tip": "MẸO QUA MÔN: Trước (-) 'haven't' -> Đuôi (+) 'HAVE YOU?'. Ngược dấu!",
       "topic": "Câu hỏi đuôi (Tag question)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"haven't you\"",
-      "B": "phương án: \"did you\"",
-      "C": "phương án: \"have you\"",
-      "D": "phương án: \"do you\""
+      "A": "haven't you: Sai vì vế trước đã phủ định ('haven't tried') thì đuôi phải khẳng định — ❌ Sai.",
+      "B": "did you: Sai trợ động từ (vế trước dùng 'haven't', không phải 'didn't') — ❌ Sai.",
+      "C": "have you: Đuôi khẳng định khớp với trợ động từ 'haven't' ở vế trước — ✅ ĐÚNG.",
+      "D": "do you: Sai trợ động từ (không khớp với Hiện tại hoàn thành) — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -440,17 +440,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Theo sau các động từ như ENJOY, CAN'T STAND, MIND, AVOID luôn là danh động từ V-ING.",
+      "translation": "Tôi rất thích thử các món ăn mới khi đi du lịch ở một quốc gia khác.",
       "why": "Cấu trúc: enjoy + V-ing, can't stand + V-ing, mind + V-ing.",
       "wrong": "Động từ nguyên thể (bare inf) hoặc to-V đều sai ngữ pháp.",
       "tip": "MẸO QUA MÔN: ENJOY / CAN'T STAND / MIND / AVOID -> Chọn ngay V-ING!",
       "topic": "Danh động từ (Gerunds)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"try\"",
-      "B": "động từ nguyên mẫu có to (to try)",
-      "C": "dạng danh động từ V-ing của từ (try)",
-      "D": "phương án: \"tried\""
+      "A": "try: động từ nguyên mẫu không 'to' — ❌ Sau 'enjoy' phải là V-ing.",
+      "B": "to try: động từ nguyên mẫu có 'to' — ❌ Sau 'enjoy' không dùng to-V.",
+      "C": "trying: danh động từ V-ing (cấu trúc chuẩn: enjoy + V-ing) — ✅ ĐÚNG.",
+      "D": "tried: dạng quá khứ/V3 — ❌ Sai cấu trúc."
     },
     "vocab_in_question": []
   },
@@ -470,17 +470,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Câu hỏi gián tiếp lùi thì về Quá khứ hoàn thành.",
+      "translation": "Viên cảnh sát hỏi nhân chứng rằng cô ấy đã nhìn thấy nghi phạm ở đâu.",
       "why": "Động từ trần thuật ở quá khứ ('asked'). Hành động xảy ra trước thời điểm hỏi -> Lùi về Quá khứ hoàn thành: had + V3/ed.",
       "wrong": "sees/parks/goes (hiện tại), has seen (chưa lùi thì), will see (tương lai).",
       "tip": "MẸO QUA MÔN: 'asked ... where/whether ...' -> Chọn phương án có HAD + V3/ed!",
       "topic": "Câu tường thuật lùi thì"
     },
     "choice_breakdown": {
-      "A": "phương án: \"sees\"",
-      "B": "phương án: \"had seen\"",
-      "C": "phương án: \"has seen\"",
-      "D": "phương án: \"will see\""
+      "A": "sees: Hiện tại đơn (sai vì câu gián tiếp phải lùi thì sau 'asked') — ❌ Sai thì.",
+      "B": "had seen: Quá khứ hoàn thành (lùi thì từ quá khứ/HTHT) — ✅ ĐÚNG.",
+      "C": "has seen: Hiện tại hoàn thành (chưa lùi thì) — ❌ Sai thì.",
+      "D": "will see: Tương lai đơn (chưa lùi thành would, sai nghĩa đã xảy ra) — ❌ Sai thì."
     },
     "vocab_in_question": [
       {
@@ -509,17 +509,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ tham gia câu lạc bộ -> Câu điều kiện loại 2.",
+      "translation": "Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ học môn lặn biển.",
       "why": "Mệnh đề chính có 'would + V-nguyên thể' -> Mệnh đề If chia Quá khứ đơn ('had').",
       "wrong": "have (loại 1), will have (sai cấu trúc if không dùng will), would have (mệnh đề if không dùng would).",
       "tip": "MẸO QUA MÔN: Thấy vế kia có 'WOULD + V' -> Vế If chọn QUÁ KHỨ ĐƠN ('had')!",
       "topic": "Câu điều kiện loại 2"
     },
     "choice_breakdown": {
-      "A": "phương án: \"have\"",
-      "B": "phương án: \"had\"",
-      "C": "phương án: \"will have\"",
-      "D": "phương án: \"would have\""
+      "A": "have: Hiện tại đơn (dùng cho If loại 1, không hợp với 'would take up') — ❌ Sai.",
+      "B": "had: Quá khứ đơn (đúng công thức If loại 2: If + S + V2/ed, S + would + V) — ✅ ĐÚNG.",
+      "C": "will have: Không bao giờ dùng 'will' trong mệnh đề If loại 2 — ❌ Sai.",
+      "D": "would have: Không dùng 'would' ngay trong mệnh đề If — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -539,17 +539,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Nếu họ kiểm tra dự báo thời tiết trước, họ đã không lái xe vào tâm bão -> Câu điều kiện loại 3.",
+      "translation": "Nếu họ đã xem dự báo thời tiết trước, họ đã không bị mắc kẹt trong cơn bão.",
       "why": "Mệnh đề If có 'had + V3/ed' (had checked/had left) -> Mệnh đề chính: S + wouldn't have + V3/ed.",
       "wrong": "wouldn't drive (loại 2), won't drive (loại 1), hadn't driven (hai vế had là sai).",
       "tip": "MẸO QUA MÔN: Vế If có 'HAD + V3' -> Vế sau 100% là: WOULD/COULD + HAVE + V3!",
       "topic": "Câu điều kiện loại 3"
     },
     "choice_breakdown": {
-      "A": "phương án: \"wouldn't get\"",
-      "B": "phương án: \"won't get\"",
-      "C": "phương án: \"wouldn't have got\"",
-      "D": "phương án: \"hadn't got\""
+      "A": "wouldn't get: Mệnh đề chính của If loại 2 (sai vì vế If đang chia Quá khứ hoàn thành 'had checked') — ❌ Sai.",
+      "B": "won't get: Tương lai đơn (If loại 1) — ❌ Sai.",
+      "C": "wouldn't have got: Đúng công thức If loại 3 (If + had + V3, S + would/wouldn't have + V3) — ✅ ĐÚNG.",
+      "D": "hadn't got: Dùng sai thì Quá khứ hoàn thành ở mệnh đề chính — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -569,11 +569,11 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Nội dung câu hỏi: You look exhausted. You _____ go to bed earlier tonight.",
-      "why": "Phương án [A] 'should' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Ngữ pháp (Grammar)"
+      "translation": "Trông bạn kiệt sức lắm rồi. Tối nay bạn nên đi ngủ sớm hơn.",
+      "why": "'should + V' dùng để đưa ra lời khuyên chân thành (bạn nên đi ngủ sớm).",
+      "wrong": "mustn't (cấm đoán), can't (không thể), don't have to (không cần thiết) đều sai logic khi thấy bạn mệt.",
+      "tip": "MẸO 3S: Thấy 'look exhausted / tired' → đưa ra lời khuyên → chọn ngay 'SHOULD'!",
+      "topic": "Động từ khuyết thiếu (Lời khuyên)"
     },
     "choice_breakdown": {
       "A": "nên làm (lời khuyên)",
@@ -604,11 +604,11 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Nội dung câu hỏi: Look at those dark clouds. It _____ rain soon.",
-      "why": "Phương án [C] 'might' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Ngữ pháp (Grammar)"
+      "translation": "Hãy nhìn những đám mây đen kia kìa. Trời có thể sắp mưa rồi.",
+      "why": "'might + V' diễn tả khả năng có thể xảy ra ở hiện tại/tương lai gần nhưng chưa chắc chắn 100% (thấy mây đen → có lẽ sắp mưa).",
+      "wrong": "can't (không thể), mustn't (cấm), shouldn't (không nên) đều sai nghĩa dự đoán thời tiết.",
+      "tip": "MẸO 3S: Dự đoán có khả năng xảy ra (chưa chắc 100%) như 'dark clouds → rain' → chọn 'MIGHT'!",
+      "topic": "Động từ khuyết thiếu (Suy đoán)"
     },
     "choice_breakdown": {
       "A": "chắc chắn không thể / không có khả năng",
@@ -946,10 +946,10 @@
       "topic": "Cụm động từ: Get away"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"get\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"do\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"make\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "get: 'get away' = đi nghỉ ngơi thoát khỏi thành phố; hoặc kết hợp cụm cố định — ✅ ĐÚNG",
+      "B": "do: làm (không đi với 'away from the city' hay 'a decision') — ❌ Sai",
+      "C": "make: tạo ra / làm (sai cụm từ ở đây) — ❌ Sai",
+      "D": "take: lấy / cầm / tốn (trong cụm 'take a trip' hoặc 'take away' mang đi) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -976,10 +976,10 @@
       "topic": "Quy định cấm đoán: Mustn't"
     },
     "choice_breakdown": {
-      "A": "phương án: \"must\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"mustn't\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"don't have to\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"might\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "must: bắt buộc phải làm — ❌ Sai",
+      "B": "mustn't: tuyệt đối KHÔNG được phép (cấm đoán theo nội quy) — ✅ ĐÚNG",
+      "C": "don't have to: không cần phải làm (không bắt buộc) — ❌ Sai",
+      "D": "might: có lẽ, có thể — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1006,10 +1006,10 @@
       "topic": "Cấu trúc Go + V-ing"
     },
     "choice_breakdown": {
-      "A": "phương án: \"hike\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"hiking\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"to hiking\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"hiked\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "hike: động từ nguyên mẫu (đi bộ đường dài) — ❌ Sai",
+      "B": "hiking: danh động từ V-ing (sau 'went/go' chỉ hoạt động dã ngoại) — ✅ ĐÚNG",
+      "C": "to hiking: sai ngữ pháp (không có 'to + V-ing' sau go) — ❌ Sai",
+      "D": "hiked: quá khứ đơn (sau 'went/go' không dùng V-ed) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1036,10 +1036,10 @@
       "topic": "Từ vựng: Exhausted (Kiệt sức)"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"exhausted\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"starving\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"tiny\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"spicy\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "exhausted: kiệt sức, mệt nhoài — ✅ ĐÚNG",
+      "B": "starving: đói lả, rất đói — ❌ Sai",
+      "C": "tiny: bé tí, nhỏ xíu — ❌ Sai",
+      "D": "spicy: cay — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1066,10 +1066,10 @@
       "topic": "Câu điều kiện loại 3"
     },
     "choice_breakdown": {
-      "A": "phương án: \"checked\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"had checked\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"would check\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"have checked\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "checked: Quá khứ đơn (sai vì cần lùi về Had + V3 cho If loại 3) — ❌ Sai",
+      "B": "had checked: Quá khứ hoàn thành (chuẩn công thức If loại 3: If + had + V3) — ✅ ĐÚNG",
+      "C": "would check: không dùng 'would' trong mệnh đề If — ❌ Sai",
+      "D": "have checked: Hiện tại hoàn thành (sai thì If loại 3) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1096,10 +1096,10 @@
       "topic": "Cấu trúc Decide + To V"
     },
     "choice_breakdown": {
-      "A": "phương án: \"take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"taking\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"to take\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"took\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "take: lấy / cầm / tốn (trong cụm 'take a trip' hoặc 'take away' mang đi) — ❌ Sai",
+      "B": "taking: V-ing (sau 'decide' phải dùng to-V) — ❌ Sai",
+      "C": "to take: động từ nguyên mẫu có to (chuẩn cấu trúc: decide + to-V) — ✅ ĐÚNG",
+      "D": "took: Quá khứ đơn (sai cấu trúc sau 'decide' / chuẩn If loại 2) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1126,10 +1126,10 @@
       "topic": "Sự thật hiển nhiên: Is home to"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"is\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"are\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"be\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"were\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "is: Hiện tại đơn số ít (chỉ sự thật hiển nhiên, chủ ngữ số ít) — ✅ ĐÚNG",
+      "B": "are: Hiện tại đơn số nhiều — ❌ Sai",
+      "C": "be: nguyên mẫu không 'to' — ❌ Sai",
+      "D": "were: Quá khứ số nhiều — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1156,10 +1156,10 @@
       "topic": "Động từ khuyết thiếu: May be"
     },
     "choice_breakdown": {
-      "A": "phương án: \"can\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"must have\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"may be\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"have\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "can: có thể (diễn tả khả năng hiện tại) — ❌ Sai",
+      "B": "must have: chắc hẳn đã (+ V3) — ❌ Sai",
+      "C": "may be: có thể là (+ V-ing/tính từ/danh từ) — ✅ ĐÚNG",
+      "D": "have: có / trợ động từ — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1186,10 +1186,10 @@
       "topic": "Cấu trúc Recommend + V-ing"
     },
     "choice_breakdown": {
-      "A": "phương án: \"visit\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"to visit\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"visiting\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"visited\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "visit: động từ nguyên mẫu (sau 'recommend' phải dùng V-ing) — ❌ Sai",
+      "B": "to visit: nguyên mẫu có to (sau 'recommend + O' mới dùng to-V, còn trực tiếp phải V-ing) — ❌ Sai",
+      "C": "visiting: V-ing (chuẩn cấu trúc: recommend + V-ing) — ✅ ĐÚNG",
+      "D": "visited: Quá khứ đơn (sai sau 'recommend') — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1216,10 +1216,10 @@
       "topic": "Câu điều kiện loại 2"
     },
     "choice_breakdown": {
-      "A": "phương án: \"will\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"would\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"did\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"have\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "will: thì Tương lai đơn (If loại 1) — ❌ Sai",
+      "B": "would: giả định điều kiện loại 2 ('would be' = sẽ) — ✅ ĐÚNG",
+      "C": "did: trợ động từ quá khứ — ❌ Sai",
+      "D": "have: có / trợ động từ — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -1619,7 +1619,7 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Sân thi đấu thể thao cho các môn bóng rổ, cầu lông, quần vợt (tennis) trong tiếng Anh gọi là 'court'.",
+      "translation": "Bạn cần đặt trước một sân cầu lông nếu muốn chơi cầu lông trong nhà vào mùa đông.",
       "why": "Quy tắc tên sân thể thao: Basketball / Tennis / Badminton -> court; Ice hockey / Skating -> rink; Running / Athletics -> track; Football -> pitch/field.",
       "wrong": "rink (sân trượt băng), track (đường chạy điền kinh), field (sân cỏ).",
       "tip": "MẸO QUA MÔN: Basketball, Tennis, Badminton -> COURT; Ice hockey -> RINK; Athletics -> TRACK.",
@@ -1691,10 +1691,10 @@
       "topic": "Từ vựng Nhà hàng"
     },
     "choice_breakdown": {
-      "A": "thực đơn món ăn",
-      "B": "biên lai, hóa đơn tính tiền",
-      "C": "phương án: \"ingredient\"",
-      "D": "công thức nấu ăn"
+      "A": "menu: thực đơn món ăn — ✅ ĐÚNG.",
+      "B": "receipt: biên lai, hóa đơn tính tiền sau khi ăn — ❌ Sai thời điểm.",
+      "C": "ingredient: nguyên liệu thành phần món ăn — ❌ Không xem để chọn món.",
+      "D": "recipe: công thức hướng dẫn nấu ăn — ❌ Nhà hàng không đưa cái này cho khách chọn món."
     },
     "vocab_in_question": []
   },
@@ -1869,17 +1869,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Chủ ngữ là vật (bộ phim, trung tâm, tiểu thuyết) + thời gian quá khứ (last year, last month, ago) -> Bị động Quá khứ đơn.",
+      "translation": "Trung tâm thể thao mới đã được thị trưởng khánh thành vào tháng trước.",
       "why": "Cấu trúc bị động Quá khứ đơn: S + was/were + V3/ed. Chủ ngữ số ít dùng 'was + V3/ed'.",
       "wrong": "Các phương án chủ động (produced, opened, wrote) là sai vì vật không tự hành động; is/has sai thì.",
       "tip": "MẸO QUA MÔN: Vật + 'last year / ago / by...' -> công thức: WAS/WERE + V3/ed!",
       "topic": "Bị động Quá khứ đơn"
     },
     "choice_breakdown": {
-      "A": "được/bị thực hiện (thể bị động Quá khứ đơn)",
-      "B": "phương án: \"opened\"",
-      "C": "dạng danh động từ V-ing của từ (has open)",
-      "D": "phương án: \"is open\""
+      "A": "was opened: Bị động Quá khứ đơn ('was + V3/ed', có 'by the mayor' và 'last month') — ✅ ĐÚNG.",
+      "B": "opened: Chủ động Quá khứ đơn (trung tâm không tự khánh thành được) — ❌ Sai thể.",
+      "C": "has opening: Sai cấu trúc ngữ pháp hoàn toàn — ❌ Sai.",
+      "D": "is open: Hiện tại đơn (sai thì so với 'last month') — ❌ Sai thì."
     },
     "vocab_in_question": []
   },
@@ -1906,10 +1906,10 @@
       "topic": "Khả năng trong quá khứ"
     },
     "choice_breakdown": {
-      "A": "phương án: \"couldn't\"",
-      "B": "phương án: \"isn't able to\"",
-      "C": "phương án: \"hasn't been able to\"",
-      "D": "phương án: \"won't be able to\""
+      "A": "couldn't: Không thể trong quá khứ (khớp với 'When Maya was six') — ✅ ĐÚNG.",
+      "B": "isn't able to: Hiện tại đơn — ❌ Sai thì quá khứ.",
+      "C": "hasn't been able to: Hiện tại hoàn thành — ❌ Sai thì quá khứ.",
+      "D": "won't be able to: Tương lai đơn — ❌ Sai thì quá khứ."
     },
     "vocab_in_question": []
   },
@@ -1936,10 +1936,10 @@
       "topic": "Câu hỏi đuôi (Tag question)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"do you\"",
-      "B": "phương án: \"are you\"",
-      "C": "phương án: \"did you\"",
-      "D": "phương án: \"don't you\""
+      "A": "do you: Vế trước 'don't eat' (Hiện tại đơn phủ định) → Đuôi khẳng định 'do you' — ✅ ĐÚNG.",
+      "B": "are you: Sai trợ động từ (động từ thường 'eat' không đi với 'are') — ❌ Sai.",
+      "C": "did you: Sai thì (vế trước là Hiện tại đơn 'don't', không phải Quá khứ) — ❌ Sai.",
+      "D": "don't you: Vế trước đã phủ định rồi nên đuôi không được phủ định nữa — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -1989,17 +1989,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Theo sau các động từ như ENJOY, CAN'T STAND, MIND, AVOID luôn là danh động từ V-ING.",
+      "translation": "Tôi không thể chịu nổi việc phải đứng xếp hàng dài ở cửa kiểm tra an ninh sân bay.",
       "why": "Cấu trúc: enjoy + V-ing, can't stand + V-ing, mind + V-ing.",
       "wrong": "Động từ nguyên thể (bare inf) hoặc to-V đều sai ngữ pháp.",
       "tip": "MẸO QUA MÔN: ENJOY / CAN'T STAND / MIND / AVOID -> Chọn ngay V-ING!",
       "topic": "Danh động từ (Gerunds)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"waited\"",
-      "B": "dạng danh động từ V-ing của từ (wait)",
-      "C": "động từ nguyên mẫu có to (to wait)",
-      "D": "phương án: \"wait\""
+      "A": "waited: Quá khứ đơn — ❌ Sau 'can't stand' phải dùng V-ing.",
+      "B": "waiting: Danh động từ V-ing (cấu trúc chuẩn: can't stand + V-ing) — ✅ ĐÚNG.",
+      "C": "to wait: Nguyên mẫu có 'to' — ❌ Sau 'can't stand' không dùng to-V.",
+      "D": "wait: Nguyên mẫu không 'to' — ❌ Sai cấu trúc."
     },
     "vocab_in_question": []
   },
@@ -2019,17 +2019,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Câu hỏi gián tiếp lùi thì về Quá khứ hoàn thành.",
+      "translation": "Anh ấy hỏi tôi liệu tôi đã đặt phòng khách sạn trực tuyến hay chưa.",
       "why": "Động từ trần thuật ở quá khứ ('asked'). Hành động xảy ra trước thời điểm hỏi -> Lùi về Quá khứ hoàn thành: had + V3/ed.",
       "wrong": "sees/parks/goes (hiện tại), has seen (chưa lùi thì), will see (tương lai).",
       "tip": "MẸO QUA MÔN: 'asked ... where/whether ...' -> Chọn phương án có HAD + V3/ed!",
       "topic": "Câu tường thuật lùi thì"
     },
     "choice_breakdown": {
-      "A": "phương án: \"book\"",
-      "B": "phương án: \"had booked\"",
-      "C": "phương án: \"will book\"",
-      "D": "phương án: \"have booked\""
+      "A": "book: Hiện tại đơn (chưa lùi thì) — ❌ Sai thì.",
+      "B": "had booked: Quá khứ hoàn thành (lùi thì trong câu gián tiếp sau 'asked') — ✅ ĐÚNG.",
+      "C": "will book: Tương lai đơn (chưa lùi thì) — ❌ Sai thì.",
+      "D": "have booked: Hiện tại hoàn thành (chưa lùi thì) — ❌ Sai thì."
     },
     "vocab_in_question": []
   },
@@ -2049,17 +2049,17 @@
     "correctAnswer": "D",
     "passage": "",
     "explanation": {
-      "translation": "Nếu tôi là bạn, tôi sẽ nói sự thật cho cô ấy.",
-      "why": "Cấu trúc đưa ra lời khuyên: 'If I were you, I would + V'. Trong câu điều kiện loại 2 trang trọng, to be luôn chia là 'were'.",
+      "translation": "Nếu tôi là một diễn viên nổi tiếng, tôi sẽ dùng tiền của mình để hỗ trợ các nghệ sĩ trẻ.",
+      "why": "Câu điều kiện loại 2 giả định điều không có thật ở hiện tại ('I'd use' = 'I would use'). Trong mệnh đề If loại 2, động từ to-be chia là 'were' cho mọi chủ ngữ.",
       "wrong": "am (hiện tại), was (văn nói thân mật, không chuẩn bài thi), had been (loại 3).",
       "tip": "MẸO QUA MÔN: Thấy 'If I _____ you, I would...' -> Chọn 100% là 'WERE'!",
       "topic": "Câu điều kiện loại 2"
     },
     "choice_breakdown": {
-      "A": "sẽ được thực hiện (thể bị động Tương lai đơn)",
-      "B": "phương án: \"have been\"",
-      "C": "phương án: \"am\"",
-      "D": "phương án: \"were\""
+      "A": "will be: Tương lai đơn (cấm dùng 'will' trong mệnh đề If) — ❌ Sai.",
+      "B": "have been: Hiện tại hoàn thành — ❌ Sai thì.",
+      "C": "am: Hiện tại đơn (sai với 'would use') — ❌ Sai.",
+      "D": "were: Quá khứ giả định cho If loại 2 — ✅ ĐÚNG."
     },
     "vocab_in_question": []
   },
@@ -2079,17 +2079,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Nếu họ kiểm tra dự báo thời tiết trước, họ đã không lái xe vào tâm bão -> Câu điều kiện loại 3.",
+      "translation": "Nếu phi công phát hiện cơn bão sớm hơn, chuyến bay đã không bị hoãn.",
       "why": "Mệnh đề If có 'had + V3/ed' (had checked/had left) -> Mệnh đề chính: S + wouldn't have + V3/ed.",
       "wrong": "wouldn't drive (loại 2), won't drive (loại 1), hadn't driven (hai vế had là sai).",
       "tip": "MẸO QUA MÔN: Vế If có 'HAD + V3' -> Vế sau 100% là: WOULD/COULD + HAVE + V3!",
       "topic": "Câu điều kiện loại 3"
     },
     "choice_breakdown": {
-      "A": "phương án: \"hadn't been\"",
-      "B": "phương án: \"wouldn't have been\"",
-      "C": "phương án: \"wouldn't be\"",
-      "D": "phương án: \"won't be\""
+      "A": "hadn't been: Sai công thức mệnh đề chính If loại 3 (không dùng had ở vế kết quả) — ❌ Sai.",
+      "B": "wouldn't have been: Đúng công thức bị động của mệnh đề chính If loại 3 (wouldn't have been + V3) — ✅ ĐÚNG.",
+      "C": "wouldn't be: Mệnh đề chính của If loại 2 — ❌ Sai vì vế If chia Quá khứ hoàn thành 'had noticed'.",
+      "D": "won't be: Tương lai đơn — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -2109,17 +2109,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Nội dung câu hỏi: \"I've never tried sushi.\" \"Neither ____ I.\"",
-      "why": "Phương án [C] 'have' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Ngữ pháp (Grammar)"
+      "translation": "\"Tôi chưa bao giờ ăn thử món sushi.\" – \"Tôi cũng chưa.\"",
+      "why": "Câu trước có 'I've never tried' = thì Hiện tại hoàn thành (trợ động từ 'have') mang nghĩa PHỦ ĐỊNH ('never'). Đồng tình phủ định phải dùng 'Neither + trợ động từ (have) + I'.",
+      "wrong": "did (quá khứ), do (hiện tại đơn), am (to be) đều sai trợ động từ so với 'I have never tried'.",
+      "tip": "MẸO 3S: Thấy 'I've never...' (Hiện tại hoàn thành + phủ định) → chọn 'Neither HAVE I'!",
+      "topic": "Đồng tình phủ định (Neither)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"did\"",
-      "B": "phương án: \"do\"",
-      "C": "phương án: \"have\"",
-      "D": "phương án: \"am\""
+      "A": "did: Sai thì Quá khứ đơn (câu gốc là 'I've' = I have) — ❌ Sai.",
+      "B": "do: Sai thì Hiện tại đơn — ❌ Sai.",
+      "C": "have: Khớp đúng trợ động từ 'have' của 'I have never tried' — ✅ ĐÚNG.",
+      "D": "am: Sai động từ to-be — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -2139,7 +2139,7 @@
     "correctAnswer": "D",
     "passage": "",
     "explanation": {
-      "translation": "Đèn tắt và cửa khóa / Làm việc 12 tiếng liên tục -> Chắc hẳn là đã rời đi / Chắc hẳn là kiệt sức.",
+      "translation": "Đèn đã tắt và cửa đã khóa. Chắc hẳn họ đã rời đi rồi.",
       "why": "'must + V / must have V3' dùng để đưa ra suy đoán chắc chắn ở hiện tại hoặc quá khứ dựa trên bằng chứng thuyết phục.",
       "wrong": "can't (chắc chắn không), might (có lẽ), should (chỉ lời khuyên).",
       "tip": "MẸO QUA MÔN: Bằng chứng quá rõ ràng -> chọn 'MUST' (chắc hẳn là)!",
@@ -2476,10 +2476,10 @@
       "topic": "Collocation: Have an effect on"
     },
     "choice_breakdown": {
-      "A": "phương án: \"reason\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"cause\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"effect\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"result\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "reason: lý do (thường đi với 'reason for', không dùng 'have a reason on') — ❌ Sai",
+      "B": "cause: nguyên nhân (đi với 'of') — ❌ Sai",
+      "C": "effect: tác động, ảnh hưởng (cụm cố định: 'have an effect on') — ✅ ĐÚNG",
+      "D": "result: kết quả — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2506,10 +2506,10 @@
       "topic": "Bị động quá khứ: Was covered with"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"was\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"is\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"were\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"has been\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "was: Quá khứ số ít — ✅ ĐÚNG",
+      "B": "is: Hiện tại đơn số ít (chỉ sự thật hiển nhiên, chủ ngữ số ít) — ❌ Sai",
+      "C": "were: Quá khứ số nhiều — ❌ Sai",
+      "D": "has been: Hiện tại hoàn thành — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2536,10 +2536,10 @@
       "topic": "Bị động quá khứ đơn: Was sorted"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"was sorted\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"has sort\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"had sorting\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"sorted\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "was sorted: Bị động Quá khứ đơn ('được phân loại') — ✅ ĐÚNG",
+      "B": "has sort: sai ngữ pháp (sau 'has' phải là V3 'sorted') — ❌ Sai",
+      "C": "had sorting: sai ngữ pháp (không có 'had + V-ing') — ❌ Sai",
+      "D": "sorted: chủ động Quá khứ đơn (rác không tự phân loại) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2566,10 +2566,10 @@
       "topic": "Cấu trúc Avoid + V-ing"
     },
     "choice_breakdown": {
-      "A": "phương án: \"used\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"using\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"use\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"to use\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "used: Quá khứ/V3 (sau 'avoid' phải dùng V-ing) — ❌ Sai",
+      "B": "using: V-ing (chuẩn cấu trúc: avoid + V-ing) — ✅ ĐÚNG",
+      "C": "use: nguyên mẫu (sai sau 'avoid') — ❌ Sai",
+      "D": "to use: nguyên mẫu có to (sai sau 'avoid') — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2596,10 +2596,10 @@
       "topic": "Thì quá khứ đơn: Rescued"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"rescued\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"are rescued\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"rescuing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"rescue\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "rescued: V3/ed (rút gọn hoặc ghép sau 'had + V3' / chủ động quá khứ) — ✅ ĐÚNG",
+      "B": "are rescued: bị động hiện tại (sai thì/cấu trúc sau động từ khuyết thiếu) — ❌ Sai",
+      "C": "rescuing: V-ing — ❌ Sai",
+      "D": "rescue: động từ nguyên mẫu (sau 'could' / động từ khiếm khuyết phải dùng V nguyên mẫu) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2626,10 +2626,10 @@
       "topic": "Cụm liên động từ: Get worse"
     },
     "choice_breakdown": {
-      "A": "phương án: \"gets\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"get\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"got\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"getting\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "gets: chia ngôi số ít (sai sau động từ khuyết thiếu 'can' / 'will') — ❌ Sai",
+      "B": "get: 'get away' = đi nghỉ ngơi thoát khỏi thành phố; hoặc kết hợp cụm cố định — ✅ ĐÚNG",
+      "C": "got: Quá khứ đơn — ❌ Sai",
+      "D": "getting: V-ing — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2656,10 +2656,10 @@
       "topic": "Thì hoàn thành: Been on a trip"
     },
     "choice_breakdown": {
-      "A": "phương án: \"go\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"been\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"going\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"be\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "go: đi (nguyên mẫu) — ❌ Sai",
+      "B": "been: V3 của 'be' (câu bị động/hoàn thành: 'has/have been') — ✅ ĐÚNG",
+      "C": "going: V-ing (sau 'recommend' hoặc cụm 'go + V-ing') — ❌ Sai",
+      "D": "be: nguyên mẫu không 'to' — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2686,10 +2686,10 @@
       "topic": "Collocation: Keep raising awareness"
     },
     "choice_breakdown": {
-      "A": "phương án: \"rising\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"growing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"raising\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"doing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "rising: tự tăng lên (nội động từ, KHÔNG đi với tân ngữ 'awareness') — ❌ Sai",
+      "B": "growing: phát triển, lớn lên (không đi với 'awareness') — ❌ Sai",
+      "C": "raising: nâng cao, làm tăng cái gì ('raising awareness' = nâng cao nhận thức) — ✅ ĐÚNG",
+      "D": "doing: làm (không đi với 'awareness') — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2716,10 +2716,10 @@
       "topic": "Câu điều kiện loại 2: Took part in"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"took\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"will take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"would take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "took: Quá khứ đơn (sai cấu trúc sau 'decide' / chuẩn If loại 2) — ✅ ĐÚNG",
+      "B": "will take: Tương lai đơn (không dùng 'will' trong mệnh đề If) — ❌ Sai",
+      "C": "take: lấy / cầm / tốn (trong cụm 'take a trip' hoặc 'take away' mang đi) — ❌ Sai",
+      "D": "would take: không dùng 'would' trong mệnh đề If — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -2746,10 +2746,10 @@
       "topic": "Quá khứ hoàn thành bị động: Had been collected"
     },
     "choice_breakdown": {
-      "A": "phương án: \"have been\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"were\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"are being\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án ĐÚNG: \"had been\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)"
+      "A": "have been: Hiện tại hoàn thành (sai thì quá khứ hoàn thành) — ❌ Sai",
+      "B": "were: Quá khứ số nhiều — ❌ Sai",
+      "C": "are being: Hiện tại tiếp diễn — ❌ Sai",
+      "D": "had been: Quá khứ hoàn thành (diễn tả hành động xảy ra trước thời điểm nói trong quá khứ) — ✅ ĐÚNG"
     },
     "vocab_in_question": []
   },
@@ -3221,10 +3221,10 @@
       "topic": "Từ vựng Thiên tai"
     },
     "choice_breakdown": {
-      "A": "phương án: \"hurricane\"",
-      "B": "lũ lụt, ngập úng (do mưa lớn)",
-      "C": "hạn hán (thiếu nước kéo dài)",
-      "D": "sóng thần khổng lồ (do động đất dưới biển)"
+      "A": "hurricane: bão nhiệt đới có gió xoáy mạnh — ❌ Không sinh ra bởi động đất dưới biển.",
+      "B": "flood: lũ lụt, ngập úng (thường do mưa lớn) — ❌ Sai nguyên nhân.",
+      "C": "drought: hạn hán (thiếu nước kéo dài) — ❌ Sai hoàn toàn.",
+      "D": "tsunami: sóng thần khổng lồ (do động đất dưới biển) — ✅ ĐÚNG."
     },
     "vocab_in_question": []
   },
@@ -3286,10 +3286,10 @@
       "topic": "Từ vựng Máy bay"
     },
     "choice_breakdown": {
-      "A": "cửa sổ (window seat: ghế cạnh cửa sổ)",
-      "B": "lối đi giữa các hàng ghế (aisle seat: ghế cạnh lối đi)",
-      "C": "phương án: \"exit\"",
-      "D": "phương án: \"emergency\""
+      "A": "window (seat): ghế cạnh cửa sổ (khó đi ra ngoài nếu người bên cạnh ngủ) — ❌ Sai ý.",
+      "B": "aisle (seat): ghế cạnh lối đi (dễ đứng dậy đi lại) — ✅ ĐÚNG.",
+      "C": "exit: lối thoát hiểm — ❌ Không phải cụm gọi loại ghế này.",
+      "D": "emergency: khẩn cấp — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -3406,10 +3406,10 @@
       "topic": "Cấu trúc What is... like?"
     },
     "choice_breakdown": {
-      "A": "phương án: \"does / like\"",
-      "B": "phương án: \"would / like\"",
-      "C": "phương án: \"is / like\"",
-      "D": "phương án: \"did / like\""
+      "A": "does / like: 'What does X like?' nghĩa là X thích cái gì, không dùng hỏi miêu tả — ❌ Sai.",
+      "B": "would / like: 'would like' là muốn cái gì (mời mọc) — ❌ Sai nghĩa.",
+      "C": "is / like: Cấu trúc 'What is + S + like?' dùng để hỏi miêu tả tính chất, đặc điểm — ✅ ĐÚNG.",
+      "D": "did / like: Quá khứ hỏi thích gì — ❌ Sai nghĩa."
     },
     "vocab_in_question": []
   },
@@ -3436,10 +3436,10 @@
       "topic": "Khả năng trong quá khứ"
     },
     "choice_breakdown": {
-      "A": "phương án: \"couldn't\"",
-      "B": "phương án: \"isn't able to\"",
-      "C": "phương án: \"hasn't been able to\"",
-      "D": "phương án: \"won't be able to\""
+      "A": "couldn't: Diễn tả không có khả năng làm gì trong quá khứ ('When Maya was six') — ✅ ĐÚNG.",
+      "B": "isn't able to: Hiện tại đơn — ❌ Sai thì.",
+      "C": "hasn't been able to: Hiện tại hoàn thành — ❌ Sai thì.",
+      "D": "won't be able to: Tương lai đơn — ❌ Sai thì."
     },
     "vocab_in_question": []
   },
@@ -3459,17 +3459,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Theo sau các động từ như ENJOY, CAN'T STAND, MIND, AVOID luôn là danh động từ V-ING.",
+      "translation": "Cô ấy không ngại làm việc muộn nếu có một dự án quan trọng cần hoàn thành.",
       "why": "Cấu trúc: enjoy + V-ing, can't stand + V-ing, mind + V-ing.",
       "wrong": "Động từ nguyên thể (bare inf) hoặc to-V đều sai ngữ pháp.",
       "tip": "MẸO QUA MÔN: ENJOY / CAN'T STAND / MIND / AVOID -> Chọn ngay V-ING!",
       "topic": "Danh động từ (Gerunds)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"work\"",
-      "B": "dạng danh động từ V-ing của từ (work)",
-      "C": "động từ nguyên mẫu có to (to work)",
-      "D": "phương án: \"worked\""
+      "A": "work: Nguyên mẫu không 'to' — ❌ Sau 'mind' phải dùng V-ing.",
+      "B": "working: Danh động từ V-ing (cấu trúc chuẩn: mind + V-ing) — ✅ ĐÚNG.",
+      "C": "to work: Nguyên mẫu có 'to' — ❌ Sau 'mind' không dùng to-V.",
+      "D": "worked: Quá khứ/V3 — ❌ Sai cấu trúc."
     },
     "vocab_in_question": []
   },
@@ -3526,10 +3526,10 @@
       "topic": "Bị động Hiện tại tiếp diễn"
     },
     "choice_breakdown": {
-      "A": "phương án: \"is built\"",
-      "B": "phương án: \"has built\"",
-      "C": "được/bị thực hiện (thể bị động Quá khứ đơn)",
-      "D": "đang được thực hiện (thể bị động Hiện tại tiếp diễn)"
+      "A": "is built: Bị động Hiện tại đơn (chỉ sự thật chung, không khớp 'right now') — ❌ Sai thì.",
+      "B": "has built: Hiện tại hoàn thành chủ động — ❌ Sai thể.",
+      "C": "was built: Bị động Quá khứ đơn — ❌ Sai thì so với 'right now'.",
+      "D": "is being built: Bị động Hiện tại tiếp diễn (khớp 'right now' - ngay lúc này) — ✅ ĐÚNG."
     },
     "vocab_in_question": []
   },
@@ -3549,17 +3549,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Câu hỏi gián tiếp lùi thì về Quá khứ hoàn thành.",
+      "translation": "Anh ấy hỏi tôi liệu tôi đã đặt phòng khách sạn trực tuyến hay chưa.",
       "why": "Động từ trần thuật ở quá khứ ('asked'). Hành động xảy ra trước thời điểm hỏi -> Lùi về Quá khứ hoàn thành: had + V3/ed.",
       "wrong": "sees/parks/goes (hiện tại), has seen (chưa lùi thì), will see (tương lai).",
       "tip": "MẸO QUA MÔN: 'asked ... where/whether ...' -> Chọn phương án có HAD + V3/ed!",
       "topic": "Câu tường thuật lùi thì"
     },
     "choice_breakdown": {
-      "A": "phương án: \"book\"",
-      "B": "phương án: \"had booked\"",
-      "C": "phương án: \"will book\"",
-      "D": "phương án: \"have booked\""
+      "A": "book: Hiện tại đơn (chưa lùi thì) — ❌ Sai.",
+      "B": "had booked: Quá khứ hoàn thành (lùi thì sau 'asked') — ✅ ĐÚNG.",
+      "C": "will book: Tương lai đơn — ❌ Sai.",
+      "D": "have booked: Hiện tại hoàn thành (chưa lùi thì) — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -3579,17 +3579,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Câu hỏi đuôi với thì Hiện tại hoàn thành.",
+      "translation": "Bạn chưa thấy chìa khóa xe của tôi quanh đây đúng không?",
       "why": "Nguyên tắc câu hỏi đuôi: Vế trước PHỦ ĐỊNH ('haven't finished/tried') -> Đuôi KHẲNG ĐỊNH ('have you?').",
       "wrong": "haven't you (trùng phủ định là sai), did you / do you (sai thì HTHT).",
       "tip": "MẸO QUA MÔN: Trước (-) 'haven't' -> Đuôi (+) 'HAVE YOU?'. Ngược dấu!",
       "topic": "Câu hỏi đuôi (Tag question)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"have you\"",
-      "B": "phương án: \"haven't you\"",
-      "C": "phương án: \"do you\"",
-      "D": "phương án: \"don't you\""
+      "A": "have you: Đuôi khẳng định khớp với vế trước 'haven't seen' — ✅ ĐÚNG.",
+      "B": "haven't you: Trùng phủ định với vế trước — ❌ Sai quy tắc câu hỏi đuôi.",
+      "C": "do you: Sai trợ động từ — ❌ Sai.",
+      "D": "don't you: Sai cả trợ động từ lẫn thể — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -3609,17 +3609,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Nếu họ kiểm tra dự báo thời tiết trước, họ đã không lái xe vào tâm bão -> Câu điều kiện loại 3.",
+      "translation": "Nếu phi công phát hiện cơn bão sớm hơn, chuyến bay đã không bị hoãn.",
       "why": "Mệnh đề If có 'had + V3/ed' (had checked/had left) -> Mệnh đề chính: S + wouldn't have + V3/ed.",
       "wrong": "wouldn't drive (loại 2), won't drive (loại 1), hadn't driven (hai vế had là sai).",
       "tip": "MẸO QUA MÔN: Vế If có 'HAD + V3' -> Vế sau 100% là: WOULD/COULD + HAVE + V3!",
       "topic": "Câu điều kiện loại 3"
     },
     "choice_breakdown": {
-      "A": "phương án: \"hadn't been\"",
-      "B": "phương án: \"wouldn't have been\"",
-      "C": "phương án: \"wouldn't be\"",
-      "D": "phương án: \"won't be\""
+      "A": "hadn't been: Sai công thức mệnh đề chính If loại 3 — ❌ Sai.",
+      "B": "wouldn't have been: Đúng công thức bị động mệnh đề chính If loại 3 — ✅ ĐÚNG.",
+      "C": "wouldn't be: Mệnh đề chính If loại 2 — ❌ Sai.",
+      "D": "won't be: Mệnh đề chính If loại 1 — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -3639,17 +3639,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Nội dung câu hỏi: \"I really loved that action movie we watched last night.\" - \"____.\"",
-      "why": "Phương án [B] 'So did I' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Ngữ pháp (Grammar)"
+      "translation": "\"Tôi thực sự thích bộ phim hành động chúng ta xem tối qua.\" – \"Tôi cũng vậy.\"",
+      "why": "Câu gốc 'I really loved...' chia ở Quá khứ đơn khẳng định (động từ thường 'loved'). Đồng tình khẳng định dùng 'So + trợ động từ quá khứ (did) + I' → 'So did I'.",
+      "wrong": "Neither dùng cho câu phủ định; So do I dùng cho Hiện tại đơn.",
+      "tip": "MẸO 3S: Thấy động từ quá khứ khẳng định ('loved') → đồng tình khẳng định chọn ngay 'So DID I'!",
+      "topic": "Đồng tình khẳng định (So did I)"
     },
     "choice_breakdown": {
-      "A": "tôi cũng không (đồng tình phủ định)",
-      "B": "tôi cũng vậy (đồng tình khẳng định)",
-      "C": "tôi cũng vậy (đồng tình khẳng định)",
-      "D": "tôi cũng không (đồng tình phủ định)"
+      "A": "Neither did I: Dùng cho câu phủ định ('didn't love') — ❌ Sai vì câu gốc khẳng định.",
+      "B": "So did I: Đúng trợ động từ quá khứ 'did' và nghĩa đồng tình khẳng định — ✅ ĐÚNG.",
+      "C": "So do I: Sai thì Hiện tại đơn (câu gốc là 'loved' ở quá khứ) — ❌ Sai.",
+      "D": "Neither do I: Sai cả thì lẫn thể khẳng định/phủ định — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -3669,7 +3669,7 @@
     "correctAnswer": "D",
     "passage": "",
     "explanation": {
-      "translation": "Đèn tắt và cửa khóa / Làm việc 12 tiếng liên tục -> Chắc hẳn là đã rời đi / Chắc hẳn là kiệt sức.",
+      "translation": "Đèn đã tắt và cửa đã khóa. Chắc hẳn họ đã rời đi rồi.",
       "why": "'must + V / must have V3' dùng để đưa ra suy đoán chắc chắn ở hiện tại hoặc quá khứ dựa trên bằng chứng thuyết phục.",
       "wrong": "can't (chắc chắn không), might (có lẽ), should (chỉ lời khuyên).",
       "tip": "MẸO QUA MÔN: Bằng chứng quá rõ ràng -> chọn 'MUST' (chắc hẳn là)!",
@@ -4006,10 +4006,10 @@
       "topic": "Collocation: Have an effect on"
     },
     "choice_breakdown": {
-      "A": "phương án: \"reason\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"cause\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"effect\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"result\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "reason: lý do (thường đi với 'reason for', không dùng 'have a reason on') — ❌ Sai",
+      "B": "cause: nguyên nhân (đi với 'of') — ❌ Sai",
+      "C": "effect: tác động, ảnh hưởng (cụm cố định: 'have an effect on') — ✅ ĐÚNG",
+      "D": "result: kết quả — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -4036,10 +4036,10 @@
       "topic": "Bị động quá khứ: Was covered with"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"was\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"is\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"were\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"has been\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "was: Quá khứ số ít — ✅ ĐÚNG",
+      "B": "is: Hiện tại đơn số ít (chỉ sự thật hiển nhiên, chủ ngữ số ít) — ❌ Sai",
+      "C": "were: Quá khứ số nhiều — ❌ Sai",
+      "D": "has been: Hiện tại hoàn thành — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -4066,10 +4066,10 @@
       "topic": "Bị động quá khứ đơn: Was sorted"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"was sorted\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"has sort\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"had sorting\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"sorted\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "was sorted: Bị động Quá khứ đơn ('được phân loại') — ✅ ĐÚNG",
+      "B": "has sort: sai ngữ pháp (sau 'has' phải là V3 'sorted') — ❌ Sai",
+      "C": "had sorting: sai ngữ pháp (không có 'had + V-ing') — ❌ Sai",
+      "D": "sorted: chủ động Quá khứ đơn (rác không tự phân loại) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -4096,10 +4096,10 @@
       "topic": "Cấu trúc Avoid + V-ing"
     },
     "choice_breakdown": {
-      "A": "phương án: \"used\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"using\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"use\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"to use\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "used: Quá khứ/V3 (sau 'avoid' phải dùng V-ing) — ❌ Sai",
+      "B": "using: V-ing (chuẩn cấu trúc: avoid + V-ing) — ✅ ĐÚNG",
+      "C": "use: nguyên mẫu (sai sau 'avoid') — ❌ Sai",
+      "D": "to use: nguyên mẫu có to (sai sau 'avoid') — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -4126,10 +4126,10 @@
       "topic": "Động từ sau help: Help to rescue"
     },
     "choice_breakdown": {
-      "A": "phương án: \"rescued\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"are rescued\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"rescuing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án ĐÚNG: \"rescue\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)"
+      "A": "rescued: V3/ed (rút gọn hoặc ghép sau 'had + V3' / chủ động quá khứ) — ❌ Sai",
+      "B": "are rescued: bị động hiện tại (sai thì/cấu trúc sau động từ khuyết thiếu) — ❌ Sai",
+      "C": "rescuing: V-ing — ❌ Sai",
+      "D": "rescue: động từ nguyên mẫu (sau 'could' / động từ khiếm khuyết phải dùng V nguyên mẫu) — ✅ ĐÚNG"
     },
     "vocab_in_question": []
   },
@@ -4156,10 +4156,10 @@
       "topic": "Cụm liên động từ: Get worse"
     },
     "choice_breakdown": {
-      "A": "phương án: \"gets\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"get\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"got\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"getting\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "gets: chia ngôi số ít (sai sau động từ khuyết thiếu 'can' / 'will') — ❌ Sai",
+      "B": "get: 'get away' = đi nghỉ ngơi thoát khỏi thành phố; hoặc kết hợp cụm cố định — ✅ ĐÚNG",
+      "C": "got: Quá khứ đơn — ❌ Sai",
+      "D": "getting: V-ing — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -4186,10 +4186,10 @@
       "topic": "Thì hoàn thành: Been on a trip"
     },
     "choice_breakdown": {
-      "A": "phương án: \"go\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"been\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"going\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"be\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "go: đi (nguyên mẫu) — ❌ Sai",
+      "B": "been: V3 của 'be' (câu bị động/hoàn thành: 'has/have been') — ✅ ĐÚNG",
+      "C": "going: V-ing (sau 'recommend' hoặc cụm 'go + V-ing') — ❌ Sai",
+      "D": "be: nguyên mẫu không 'to' — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -4216,10 +4216,10 @@
       "topic": "Collocation: Keep raising awareness"
     },
     "choice_breakdown": {
-      "A": "phương án: \"rising\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"growing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"raising\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"doing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "rising: tự tăng lên (nội động từ, KHÔNG đi với tân ngữ 'awareness') — ❌ Sai",
+      "B": "growing: phát triển, lớn lên (không đi với 'awareness') — ❌ Sai",
+      "C": "raising: nâng cao, làm tăng cái gì ('raising awareness' = nâng cao nhận thức) — ✅ ĐÚNG",
+      "D": "doing: làm (không đi với 'awareness') — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -4246,10 +4246,10 @@
       "topic": "Câu điều kiện loại 2: Took part in"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"took\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"will take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"would take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "took: Quá khứ đơn (sai cấu trúc sau 'decide' / chuẩn If loại 2) — ✅ ĐÚNG",
+      "B": "will take: Tương lai đơn (không dùng 'will' trong mệnh đề If) — ❌ Sai",
+      "C": "take: lấy / cầm / tốn (trong cụm 'take a trip' hoặc 'take away' mang đi) — ❌ Sai",
+      "D": "would take: không dùng 'would' trong mệnh đề If — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -4276,10 +4276,10 @@
       "topic": "Quá khứ hoàn thành bị động: Had been collected"
     },
     "choice_breakdown": {
-      "A": "phương án: \"have been\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"were\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"are being\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án ĐÚNG: \"had been\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)"
+      "A": "have been: Hiện tại hoàn thành (sai thì quá khứ hoàn thành) — ❌ Sai",
+      "B": "were: Quá khứ số nhiều — ❌ Sai",
+      "C": "are being: Hiện tại tiếp diễn — ❌ Sai",
+      "D": "had been: Quá khứ hoàn thành (diễn tả hành động xảy ra trước thời điểm nói trong quá khứ) — ✅ ĐÚNG"
     },
     "vocab_in_question": []
   },
@@ -4669,7 +4669,7 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Chúng tôi gọi món salad làm món khai vị trước khi vào món chính.",
+      "translation": "Trước bữa ăn chúng tôi không đói lắm nên chỉ gọi một món khai vị nhẹ để bắt đầu.",
       "why": "'appetizer' = món khai vị, ăn trước món chính ('before the main course').",
       "wrong": "dessert (món tráng miệng ăn cuối), soundtrack (nhạc phim), receipt (hóa đơn).",
       "tip": "MẸO QUA MÔN: Thấy 'before the main course' (trước món chính) -> chọn 'appetizer' (khai vị)!",
@@ -4699,7 +4699,7 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Cảnh sát đang thẩm vấn nghi phạm được nhìn thấy gần hiện trường vụ cướp.",
+      "translation": "Cảnh sát đã xác định được danh tính nghi phạm từng bị nhìn thấy gần tòa nhà trong vụ cướp.",
       "why": "'suspect' = nghi phạm (người bị tình nghi có liên quan tới vụ việc).",
       "wrong": "victim (nạn nhân), judge (thẩm phán), referee (trọng tài).",
       "tip": "MẸO QUA MÔN: Police interview / identify + person near robbery -> 'suspect' (nghi phạm)!",
@@ -4729,7 +4729,7 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Sau nhiều ngày mưa lớn liên tục, đường sá và nhà cửa đã bị hư hại do ngập lụt.",
+      "translation": "Sau ba ngày mưa lớn liên tục, nhiều con đường trũng thấp đã bị hư hại bởi trận ngập lụt.",
       "why": "Mưa lớn nhiều ngày ('heavy rainfall/rain') gây ra ngập lụt ('flood').",
       "wrong": "drought (hạn hán), heatwave (đợt nóng), eruption (núi lửa phun).",
       "tip": "MẸO QUA MÔN: 'Heavy rain' -> dẫn đến 'flood' (ngập lụt)! 'No rain' mới là drought.",
@@ -4759,17 +4759,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Tất cả hành khách phải xuất trình hộ chiếu và thẻ lên máy bay trước khi lên máy bay.",
+      "translation": "Khi đến sân bay, chúng tôi đi thẳng tới quầy làm thủ tục để lấy thẻ lên máy bay.",
       "why": "'boarding pass' = thẻ lên máy bay (thẻ xuất trình cùng passport để lên máy bay).",
       "wrong": "soundtrack (nhạc phim), main course (món chính), flying/taking pass (không tồn tại).",
       "tip": "MẸO QUA MÔN: Passport / flight / airport security + '____ pass' -> luôn là 'boarding pass'!",
       "topic": "Từ vựng Hàng không"
     },
     "choice_breakdown": {
-      "A": "thẻ lên máy bay (xuất trình ở cửa an ninh)",
-      "B": "đường chạy điền kinh / các bài hát trong album",
-      "C": "phương án: \"side dishes\"",
-      "D": "phụ đề phim (chữ dịch bên dưới màn hình)"
+      "A": "boarding passes: thẻ lên máy bay — ✅ ĐÚNG.",
+      "B": "soundtracks: nhạc phim — ❌ Sai ngữ cảnh sân bay.",
+      "C": "side dishes: món ăn kèm (ở nhà hàng) — ❌ Sai ngữ cảnh.",
+      "D": "subtitles: phụ đề phim — ❌ Sai ngữ cảnh."
     },
     "vocab_in_question": []
   },
@@ -4789,7 +4789,7 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Bộ phim có nội dung ly kỳ lôi cuốn đến mức khán giả phải ngồi nín thở theo dõi từ đầu đến cuối.",
+      "translation": "Bộ phim trinh thám ly kỳ đến mức khán giả phải hồi hộp theo dõi đến tận phút cuối cùng.",
       "why": "'gripping' = hấp dẫn, lôi cuốn, nghẹt thở. Cụm 'keep audiences on the edge of their seats' là dấu hiệu rõ nhất của từ này.",
       "wrong": "raw (sống), bitter (cay đắng), balanced (cân bằng).",
       "tip": "MẸO QUA MÔN: Thấy 'edge of their seats' -> chọn ngay tính từ 'gripping'!",
@@ -4824,17 +4824,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Sau khi leo núi suốt cả ngày, tôi hoàn toàn kiệt sức và chỉ muốn đi ngủ.",
+      "translation": "Sau sáu tiếng leo con đường mòn dốc đứng trên núi, các du khách hoàn toàn kiệt sức.",
       "why": "'exhausted' = kiệt sức, cực kỳ mệt mỏi (= very tired).",
       "wrong": "freezing (lạnh cóng), starving (chết đói), boiling (nóng sôi).",
       "tip": "MẸO QUA MÔN: 'walk/hike for hours/all day' + 'wanted to sleep' -> chọn 'exhausted'!",
       "topic": "Tính từ Cực độ"
     },
     "choice_breakdown": {
-      "A": "kiệt sức, cực kỳ mệt mỏi",
-      "B": "lạnh buốt, lạnh cóng (cực kỳ lạnh)",
-      "C": "phương án: \"gorgeous\"",
-      "D": "phương án: \"hilarious\""
+      "A": "exhausted: kiệt sức, mệt nhoài — ✅ ĐÚNG.",
+      "B": "freezing: lạnh cóng, đóng băng — ❌ Sai ngữ cảnh leo núi mệt.",
+      "C": "gorgeous: lộng lẫy, tuyệt đẹp — ❌ Không dùng tả người mệt sau 6 tiếng leo dốc.",
+      "D": "hilarious: cực kỳ hài hước — ❌ Sai ngữ cảnh."
     },
     "vocab_in_question": []
   },
@@ -4854,17 +4854,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Gia đình chúng tôi quyết định đi nghỉ xả hơi cuối tuần ở một thị trấn ven biển yên tĩnh.",
+      "translation": "Gia đình chúng tôi quyết định đi nghỉ ở một thị trấn ven biển yên tĩnh để thư giãn trong kỳ nghỉ ngắn.",
       "why": "Phrasal verb: 'get away' = đi nghỉ ngơi, đi du lịch tạm tránh khỏi sự bận rộn thường nhật.",
       "wrong": "do away (bãi bỏ), make away, take away (mua mang về).",
       "tip": "MẸO QUA MÔN: Thấy '_____ away for the weekend / vacation' -> 100% chọn 'get' (get away)!",
       "topic": "Cụm động từ Du lịch"
     },
     "choice_breakdown": {
-      "A": "phương án: \"do\"",
-      "B": "phương án: \"make\"",
-      "C": "phương án: \"get\"",
-      "D": "phương án: \"take\""
+      "A": "do away (with): bãi bỏ — ❌ Sai nghĩa.",
+      "B": "make away (with): tẩu thoát — ❌ Sai nghĩa.",
+      "C": "get away: đi nghỉ ngơi, rời xa nơi bận rộn — ✅ ĐÚNG.",
+      "D": "take away: mang đi — ❌ Sai nghĩa."
     },
     "vocab_in_question": []
   },
@@ -4884,17 +4884,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Ăn uống điều độ và tập thể dục thường xuyên giúp bạn giữ dáng, duy trì thể lực tốt.",
+      "translation": "Ăn một chế độ cân bằng và tập thể dục đều đặn sẽ giúp bạn giữ dáng khỏe mạnh.",
       "why": "Cụm cố định (Collocation): 'stay in shape' hoặc 'keep in shape' = giữ dáng, khỏe mạnh.",
       "wrong": "in trouble (gặp rắc rối), on tour (lưu diễn), out of order (hỏng máy).",
       "tip": "MẸO QUA MÔN: 'exercise / workout / diet' + 'stay/get in ____' -> luôn là 'shape' (in shape)!",
       "topic": "Cụm từ Sức khỏe"
     },
     "choice_breakdown": {
-      "A": "phương án: \"trouble\"",
-      "B": "phương án: \"order\"",
-      "C": "phương án: \"shape\"",
-      "D": "phương án: \"tour\""
+      "A": "trouble: 'in trouble' = gặp rắc rối — ❌ Sai nghĩa.",
+      "B": "order: 'in order' = gọn gàng/đúng thứ tự — ❌ Không dùng cho sức khỏe.",
+      "C": "shape: 'stay in shape' = giữ dáng, giữ sức khỏe tốt — ✅ ĐÚNG.",
+      "D": "tour: 'on tour' = đi lưu diễn — ❌ Sai giới từ và nghĩa."
     },
     "vocab_in_question": [
       {
@@ -4919,17 +4919,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Chủ ngữ là vật (bộ phim, trung tâm, tiểu thuyết) + thời gian quá khứ (last year, last month, ago) -> Bị động Quá khứ đơn.",
+      "translation": "Cuốn tiểu thuyết lịch sử nổi tiếng đã được viết bởi một nhà văn người Anh cách đây ba năm.",
       "why": "Cấu trúc bị động Quá khứ đơn: S + was/were + V3/ed. Chủ ngữ số ít dùng 'was + V3/ed'.",
       "wrong": "Các phương án chủ động (produced, opened, wrote) là sai vì vật không tự hành động; is/has sai thì.",
       "tip": "MẸO QUA MÔN: Vật + 'last year / ago / by...' -> công thức: WAS/WERE + V3/ed!",
       "topic": "Bị động Quá khứ đơn"
     },
     "choice_breakdown": {
-      "A": "phương án: \"wrote\"",
-      "B": "được/bị thực hiện (thể bị động Quá khứ đơn)",
-      "C": "dạng danh động từ V-ing của từ (is writ)",
-      "D": "phương án: \"has written\""
+      "A": "wrote: Quá khứ đơn chủ động (cuốn sách không thể tự viết) — ❌ Sai thể.",
+      "B": "was written: Bị động Quá khứ đơn ('was + V3', khớp 'by...' và 'three years ago') — ✅ ĐÚNG.",
+      "C": "is writing: Hiện tại tiếp diễn chủ động — ❌ Sai thì và thể.",
+      "D": "has written: Hiện tại hoàn thành chủ động — ❌ Sai thì và thể."
     },
     "vocab_in_question": []
   },
@@ -4949,17 +4949,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Chủ ngữ là vật + mốc thời gian tương lai (next Friday, next year) -> Bị động Tương lai đơn.",
+      "translation": "Kết quả chung cuộc của cuộc thi toàn quốc sẽ được công bố trực tuyến vào sáng thứ Sáu tuần tới.",
       "why": "Công thức bị động Tương lai đơn: S + will be + V3/ed.",
       "wrong": "will announce / will build là chủ động (vật không tự làm được).",
       "tip": "MẸO QUA MÔN: Vật + 'next...' -> công thức: WILL BE + V3/ed!",
       "topic": "Bị động Tương lai đơn"
     },
     "choice_breakdown": {
-      "A": "phương án: \"will announce\"",
-      "B": "sẽ được thực hiện (thể bị động Tương lai đơn)",
-      "C": "phương án: \"announced\"",
-      "D": "phương án: \"have announced\""
+      "A": "will announce: Tương lai đơn chủ động (kết quả không tự công bố được) — ❌ Sai thể.",
+      "B": "will be announced: Bị động Tương lai đơn ('will be + V3/ed', khớp 'next Friday') — ✅ ĐÚNG.",
+      "C": "announced: Quá khứ đơn chủ động — ❌ Sai thì và thể.",
+      "D": "have announced: Hiện tại hoàn thành chủ động — ❌ Sai thì và thể."
     },
     "vocab_in_question": []
   },
@@ -4979,7 +4979,7 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Bạn không cần phải làm gì đó vì đã có sẵn / miễn phí ('not necessary').",
+      "translation": "Bạn không cần phải mua vé trước; hôm nay sinh viên được miễn phí vé vào bảo tàng.",
       "why": "'don't have to' = không cần phải làm (không có tính bắt buộc).",
       "wrong": "mustn't (cấm đoán tuyệt đối), shouldn't (không nên), can't (không thể).",
       "tip": "MẸO QUA MÔN: Thấy 'not necessary / free admission' -> chọn 'DON'T HAVE TO' (không cần phải)!",
@@ -5021,10 +5021,10 @@
       "topic": "Câu hỏi đuôi (Tag question)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"did he\"",
-      "B": "phương án: \"didn't he\"",
-      "C": "phương án: \"does he\"",
-      "D": "được/bị thực hiện (thể bị động Quá khứ đơn)"
+      "A": "did he: Vế trước 'didn't participate' (Quá khứ đơn phủ định) → Đuôi khẳng định 'did he' — ✅ ĐÚNG.",
+      "B": "didn't he: Trùng phủ định với vế trước — ❌ Sai.",
+      "C": "does he: Sai thì Hiện tại đơn (câu có 'last week') — ❌ Sai.",
+      "D": "was he: Sai trợ động từ (động từ thường 'participate' không dùng 'was') — ❌ Sai."
     },
     "vocab_in_question": [
       {
@@ -5053,17 +5053,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Theo sau các động từ như ENJOY, CAN'T STAND, MIND, AVOID luôn là danh động từ V-ING.",
+      "translation": "Em gái tôi rất thích học ngoại ngữ bằng cách xem phim có phụ đề.",
       "why": "Cấu trúc: enjoy + V-ing, can't stand + V-ing, mind + V-ing.",
       "wrong": "Động từ nguyên thể (bare inf) hoặc to-V đều sai ngữ pháp.",
       "tip": "MẸO QUA MÔN: ENJOY / CAN'T STAND / MIND / AVOID -> Chọn ngay V-ING!",
       "topic": "Danh động từ (Gerunds)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"learn\"",
-      "B": "động từ nguyên mẫu có to (to learn)",
-      "C": "dạng danh động từ V-ing của từ (learn)",
-      "D": "phương án: \"learned\""
+      "A": "learn: Nguyên mẫu không 'to' — ❌ Sau 'enjoy' phải là V-ing.",
+      "B": "to learn: Nguyên mẫu có 'to' — ❌ Sau 'enjoy' không dùng to-V.",
+      "C": "learning: Danh động từ V-ing (cấu trúc chuẩn: enjoy + V-ing) — ✅ ĐÚNG.",
+      "D": "learned: Quá khứ/V3 — ❌ Sai cấu trúc."
     },
     "vocab_in_question": [
       {
@@ -5088,17 +5088,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Câu hỏi gián tiếp lùi thì về Quá khứ hoàn thành.",
+      "translation": "Viên cảnh sát hỏi tài xế rằng anh ta đã đỗ xe ở đâu vào đêm hôm trước.",
       "why": "Động từ trần thuật ở quá khứ ('asked'). Hành động xảy ra trước thời điểm hỏi -> Lùi về Quá khứ hoàn thành: had + V3/ed.",
       "wrong": "sees/parks/goes (hiện tại), has seen (chưa lùi thì), will see (tương lai).",
       "tip": "MẸO QUA MÔN: 'asked ... where/whether ...' -> Chọn phương án có HAD + V3/ed!",
       "topic": "Câu tường thuật lùi thì"
     },
     "choice_breakdown": {
-      "A": "phương án: \"parks\"",
-      "B": "phương án: \"had parked\"",
-      "C": "phương án: \"has parked\"",
-      "D": "phương án: \"will park\""
+      "A": "parks: Hiện tại đơn (sai vì sau 'asked' phải lùi thì) — ❌ Sai.",
+      "B": "had parked: Quá khứ hoàn thành (lùi thì + 'the previous night') — ✅ ĐÚNG.",
+      "C": "has parked: Hiện tại hoàn thành (chưa lùi thì) — ❌ Sai.",
+      "D": "will park: Tương lai đơn — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -5118,17 +5118,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Nếu tôi có nhiều thời gian rảnh hơn, tôi sẽ tham gia câu lạc bộ -> Câu điều kiện loại 2.",
+      "translation": "Nếu học kỳ này tôi có nhiều thời gian rảnh hơn, tôi sẽ tham gia câu lạc bộ thể thao của trường.",
       "why": "Mệnh đề chính có 'would + V-nguyên thể' -> Mệnh đề If chia Quá khứ đơn ('had').",
       "wrong": "have (loại 1), will have (sai cấu trúc if không dùng will), would have (mệnh đề if không dùng would).",
       "tip": "MẸO QUA MÔN: Thấy vế kia có 'WOULD + V' -> Vế If chọn QUÁ KHỨ ĐƠN ('had')!",
       "topic": "Câu điều kiện loại 2"
     },
     "choice_breakdown": {
-      "A": "phương án: \"have\"",
-      "B": "phương án: \"had\"",
-      "C": "phương án: \"will have\"",
-      "D": "phương án: \"would have\""
+      "A": "have: Hiện tại đơn (chỉ dùng cho If loại 1) — ❌ Sai.",
+      "B": "had: Quá khứ đơn (đúng công thức If loại 2: If + V2/ed, S + would + V) — ✅ ĐÚNG.",
+      "C": "will have: Cấm dùng 'will' trong mệnh đề If — ❌ Sai.",
+      "D": "would have: Không dùng 'would' trong mệnh đề If — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -5148,17 +5148,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Nếu họ kiểm tra dự báo thời tiết trước, họ đã không lái xe vào tâm bão -> Câu điều kiện loại 3.",
+      "translation": "Nếu họ đã kiểm tra dự báo thời tiết trước khi khởi hành, họ đã không lái xe vào cơn bão lớn.",
       "why": "Mệnh đề If có 'had + V3/ed' (had checked/had left) -> Mệnh đề chính: S + wouldn't have + V3/ed.",
       "wrong": "wouldn't drive (loại 2), won't drive (loại 1), hadn't driven (hai vế had là sai).",
       "tip": "MẸO QUA MÔN: Vế If có 'HAD + V3' -> Vế sau 100% là: WOULD/COULD + HAVE + V3!",
       "topic": "Câu điều kiện loại 3"
     },
     "choice_breakdown": {
-      "A": "phương án: \"wouldn't drive\"",
-      "B": "phương án: \"won't drive\"",
-      "C": "phương án: \"wouldn't have driven\"",
-      "D": "phương án: \"hadn't driven\""
+      "A": "wouldn't drive: Mệnh đề chính If loại 2 — ❌ Sai vì mệnh đề If chia 'had checked' (loại 3).",
+      "B": "won't drive: Tương lai đơn (If loại 1) — ❌ Sai.",
+      "C": "wouldn't have driven: Đúng công thức mệnh đề chính If loại 3 (wouldn't have + V3) — ✅ ĐÚNG.",
+      "D": "hadn't driven: Sai thì ở mệnh đề chính — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -5178,17 +5178,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Cấu trúc đồng tình: Đồng tình phủ định dùng 'Neither', đồng tình khẳng định dùng 'So'.",
+      "translation": "\"Trong đời tôi chưa từng đến thăm một ngọn núi lửa đang hoạt động nào.\" – \"Tôi cũng chưa.\"",
       "why": "Ví dụ câu có 'never/don't' (phủ định) -> 'Neither have I' / 'Neither do I'. Câu khẳng định -> 'So do I'.",
       "wrong": "Nhầm lẫn giữa khẳng định (So) và phủ định (Neither), hoặc nhầm lẫn trợ động từ.",
       "tip": "MẸO QUA MÔN: Câu nói có NOT/NEVER -> Chọn đáp án bắt đầu bằng NEITHER!",
       "topic": "Đồng tình (So / Neither)"
     },
     "choice_breakdown": {
-      "A": "tôi cũng không (đồng tình phủ định)",
-      "B": "phương án: \"So have I\"",
-      "C": "tôi cũng không (đồng tình phủ định)",
-      "D": "tôi cũng vậy (đồng tình khẳng định)"
+      "A": "Neither have I: Khớp đúng trợ động từ 'have' của 'I have never visited' — ✅ ĐÚNG.",
+      "B": "So have I: Dùng cho đồng tình khẳng định (câu gốc có 'never' là phủ định) — ❌ Sai.",
+      "C": "Neither do I: Sai trợ động từ Hiện tại đơn (câu gốc là 'have') — ❌ Sai.",
+      "D": "So do I: Sai cả trợ động từ lẫn khẳng định/phủ định — ❌ Sai."
     },
     "vocab_in_question": [
       {
@@ -5560,10 +5560,10 @@
       "topic": "Cụm động từ: Get away"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"get\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"take\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"do\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"make\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "get: 'get away' = đi nghỉ ngơi thoát khỏi thành phố; hoặc kết hợp cụm cố định — ✅ ĐÚNG",
+      "B": "take: lấy / cầm / tốn (trong cụm 'take a trip' hoặc 'take away' mang đi) — ❌ Sai",
+      "C": "do: làm (không đi với 'away from the city' hay 'a decision') — ❌ Sai",
+      "D": "make: tạo ra / làm (sai cụm từ ở đây) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5590,10 +5590,10 @@
       "topic": "Bị động quá khứ đơn: Were informed"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"were\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"was\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"are\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"had been\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "were: Quá khứ số nhiều — ✅ ĐÚNG",
+      "B": "was: Quá khứ số ít — ❌ Sai",
+      "C": "are: Hiện tại đơn số nhiều — ❌ Sai",
+      "D": "had been: Quá khứ hoàn thành (diễn tả hành động xảy ra trước thời điểm nói trong quá khứ) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5620,10 +5620,10 @@
       "topic": "Quy định cấm đoán: Mustn't"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"mustn't\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"don't have to\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"might\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"should\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "mustn't: tuyệt đối KHÔNG được phép (cấm đoán theo nội quy) — ✅ ĐÚNG",
+      "B": "don't have to: không cần phải làm (không bắt buộc) — ❌ Sai",
+      "C": "might: có lẽ, có thể — ❌ Sai",
+      "D": "should: nên (lời khuyên chân thành mang la bàn/GPS) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5650,10 +5650,10 @@
       "topic": "Cấu trúc Go + V-ing: Go hiking"
     },
     "choice_breakdown": {
-      "A": "phương án: \"hike\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"hiking\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"to hike\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"hiked\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "hike: động từ nguyên mẫu (đi bộ đường dài) — ❌ Sai",
+      "B": "hiking: danh động từ V-ing (sau 'went/go' chỉ hoạt động dã ngoại) — ✅ ĐÚNG",
+      "C": "to hike: nguyên mẫu có to (sau 'go' chỉ hoạt động phải dùng V-ing) — ❌ Sai",
+      "D": "hiked: quá khứ đơn (sau 'went/go' không dùng V-ed) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5680,10 +5680,10 @@
       "topic": "Từ vựng: Breathtaking (Đẹp ngoạn mục)"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"breathtaking\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"raw\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"bitter\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"guilty\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "breathtaking: đẹp ngoạn mục, nghẹt thở (tả phong cảnh) — ✅ ĐÚNG",
+      "B": "raw: sống, chưa nấu chín (tả đồ ăn) — ❌ Sai",
+      "C": "bitter: có vị đắng — ❌ Sai",
+      "D": "guilty: cảm thấy tội lỗi / có tội — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5710,10 +5710,10 @@
       "topic": "Từ vựng: Completely exhausted"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"exhausted\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"freezing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"starving\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"spicy\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "exhausted: kiệt sức, mệt nhoài — ✅ ĐÚNG",
+      "B": "freezing: lạnh cóng (nhiệt độ thấp) — ❌ Sai",
+      "C": "starving: đói lả, rất đói — ❌ Sai",
+      "D": "spicy: cay — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5740,10 +5740,10 @@
       "topic": "Câu điều kiện loại 3: Had checked"
     },
     "choice_breakdown": {
-      "A": "phương án: \"checked\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"had checked\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"check\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"would check\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "checked: Quá khứ đơn (sai vì cần lùi về Had + V3 cho If loại 3) — ❌ Sai",
+      "B": "had checked: Quá khứ hoàn thành (chuẩn công thức If loại 3: If + had + V3) — ✅ ĐÚNG",
+      "C": "check: Hiện tại đơn (sai thì If loại 3) — ❌ Sai",
+      "D": "would check: không dùng 'would' trong mệnh đề If — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5770,10 +5770,10 @@
       "topic": "Sự thật hiển nhiên: Is home to"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"is\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"was\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"be\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"were\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "is: Hiện tại đơn số ít (chỉ sự thật hiển nhiên, chủ ngữ số ít) — ✅ ĐÚNG",
+      "B": "was: Quá khứ số ít — ❌ Sai",
+      "C": "be: nguyên mẫu không 'to' — ❌ Sai",
+      "D": "were: Quá khứ số nhiều — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5800,10 +5800,10 @@
       "topic": "Câu điều kiện loại 2: Would be"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"would be\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"will be\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"are\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"had been\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "would be: sẽ là (mệnh đề chính câu điều kiện loại 2) — ✅ ĐÚNG",
+      "B": "will be: Tương lai đơn (sai vì mệnh đề If ở Quá khứ đơn) — ❌ Sai",
+      "C": "are: Hiện tại đơn số nhiều — ❌ Sai",
+      "D": "had been: Quá khứ hoàn thành (diễn tả hành động xảy ra trước thời điểm nói trong quá khứ) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -5830,10 +5830,10 @@
       "topic": "Collocation: Keep raising awareness"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"raising\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"rising\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"growing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"doing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "raising: nâng cao, làm tăng cái gì ('raising awareness' = nâng cao nhận thức) — ✅ ĐÚNG",
+      "B": "rising: tự tăng lên (nội động từ, KHÔNG đi với tân ngữ 'awareness') — ❌ Sai",
+      "C": "growing: phát triển, lớn lên (không đi với 'awareness') — ❌ Sai",
+      "D": "doing: làm (không đi với 'awareness') — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -6178,17 +6178,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Bộ phim nhận được nhiều lời khen/gây khó hiểu vì cốt truyện và đoạn kết của nó.",
+      "translation": "Cốt truyện của bộ phim rối rắm đến mức tôi không thể hiểu chuyện gì đang xảy ra ở đoạn kết.",
       "why": "Từ 'plot' nghĩa là cốt truyện phim/truyện. Trong ngữ cảnh phim ảnh ('film', 'ending'), 'plot' là từ kết hợp chuẩn nhất.",
       "wrong": "Các phương án khác như court (sân bóng), recipe (công thức nấu), luggage (hành lý), cast (dàn diễn viên) không phù hợp nghĩa câu.",
       "tip": "MẸO QUA MÔN: Thấy 'film/movie' + 'surprising ending / confusing' -> chọn ngay 'plot' (cốt truyện)!",
       "topic": "Từ vựng Điện ảnh"
     },
     "choice_breakdown": {
-      "A": "phương án: \"cast\"",
-      "B": "cốt truyện, tình tiết phim/truyện",
-      "C": "phương án: \"set\"",
-      "D": "nhạc phim, danh sách bài hát trong phim"
+      "A": "cast: dàn diễn viên — ❌ Dàn diễn viên không gây khó hiểu nội dung ở cuối phim.",
+      "B": "plot: cốt truyện, mạch truyện — ✅ ĐÚNG.",
+      "C": "set: bối cảnh / trường quay — ❌ Không hợp với 'chuyện gì đang xảy ra'.",
+      "D": "soundtrack: nhạc phim — ❌ Sai ngữ cảnh."
     },
     "vocab_in_question": []
   },
@@ -6208,7 +6208,7 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Cảnh sát đang thẩm vấn nghi phạm được nhìn thấy gần hiện trường vụ cướp.",
+      "translation": "Cảnh sát hiện đang thẩm vấn một nghi phạm được nhìn thấy gần ngân hàng trong lúc xảy ra vụ cướp.",
       "why": "'suspect' = nghi phạm (người bị tình nghi có liên quan tới vụ việc).",
       "wrong": "victim (nạn nhân), judge (thẩm phán), referee (trọng tài).",
       "tip": "MẸO QUA MÔN: Police interview / identify + person near robbery -> 'suspect' (nghi phạm)!",
@@ -6238,17 +6238,17 @@
     "correctAnswer": "D",
     "passage": "",
     "explanation": {
-      "translation": "Trận động đất mạnh dưới đáy biển đã gây ra một cơn sóng thần khổng lồ đánh vào bờ biển.",
+      "translation": "Sau trận động đất mạnh, thành phố ven biển đã bị tàn phá hoàn toàn bởi một cơn sóng thần khổng lồ.",
       "why": "'undersea earthquake' (động đất dưới biển) sinh ra sóng thần ('tsunami').",
       "wrong": "hurricane (bão lốc gió), flood (lũ lụt thông thường), drought (hạn hán).",
       "tip": "MẸO QUA MÔN: Thấy 'undersea earthquake' (động đất đáy biển) -> chọn 100% 'tsunami'!",
       "topic": "Từ vựng Thiên tai"
     },
     "choice_breakdown": {
-      "A": "phương án: \"hurricane\"",
-      "B": "hạn hán (thiếu nước kéo dài)",
-      "C": "phương án: \"tornado\"",
-      "D": "sóng thần khổng lồ (do động đất dưới biển)"
+      "A": "hurricane: bão cuồng phong — ❌ Không phải hậu quả trực tiếp của động đất.",
+      "B": "drought: hạn hán — ❌ Sai.",
+      "C": "tornado: lốc xoáy — ❌ Sai.",
+      "D": "tsunami: sóng thần (gây ra bởi động đất dưới biển/ven biển) — ✅ ĐÚNG."
     },
     "vocab_in_question": []
   },
@@ -6268,17 +6268,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Tôi thích ngồi ở ghế cạnh lối đi để có thể dễ dàng đứng dậy đi lại trong chuyến bay.",
+      "translation": "Bạn vui lòng để hành lý vào khoang chứa đồ phía trên và ngồi vào ghế cạnh lối đi của mình được không?",
       "why": "'aisle seat' là ghế cạnh lối đi (dễ di chuyển). Trái với 'window seat' (ghế cạnh cửa sổ).",
       "wrong": "window (cửa sổ), exit (lối thoát), emergency (khẩn cấp).",
       "tip": "MẸO QUA MÔN: 'easily get up and walk around' -> chọn ngay 'aisle' (lối đi)!",
       "topic": "Từ vựng Máy bay"
     },
     "choice_breakdown": {
-      "A": "cửa sổ (window seat: ghế cạnh cửa sổ)",
-      "B": "phương án: \"exit\"",
-      "C": "lối đi giữa các hàng ghế (aisle seat: ghế cạnh lối đi)",
-      "D": "phương án: \"emergency\""
+      "A": "window (seat): ghế cửa sổ — ❌ Đáp án chuẩn của đề là aisle seat.",
+      "B": "exit: lối thoát hiểm — ❌ Sai.",
+      "C": "aisle (seat): ghế cạnh lối đi — ✅ ĐÚNG.",
+      "D": "emergency: khẩn cấp — ❌ Sai."
     },
     "vocab_in_question": [
       {
@@ -6303,17 +6303,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Ăn uống điều độ và tập thể dục thường xuyên giúp bạn giữ dáng, duy trì thể lực tốt.",
+      "translation": "Tôi cần bắt đầu tập luyện ở phòng gym trở lại để lấy lại vóc dáng khỏe khoắn.",
       "why": "Cụm cố định (Collocation): 'stay in shape' hoặc 'keep in shape' = giữ dáng, khỏe mạnh.",
       "wrong": "in trouble (gặp rắc rối), on tour (lưu diễn), out of order (hỏng máy).",
       "tip": "MẸO QUA MÔN: 'exercise / workout / diet' + 'stay/get in ____' -> luôn là 'shape' (in shape)!",
       "topic": "Cụm từ Sức khỏe"
     },
     "choice_breakdown": {
-      "A": "phương án: \"health\"",
-      "B": "phương án: \"shape\"",
-      "C": "phương án: \"weight\"",
-      "D": "phương án: \"balance\""
+      "A": "health: sức khỏe (không dùng cụm 'in health' để chỉ lấy lại dáng) — ❌ Sai collocation.",
+      "B": "shape: cụm cố định 'get back in shape' (lấy lại vóc dáng/thể lực) — ✅ ĐÚNG.",
+      "C": "weight: cân nặng — ❌ Không đi với 'in weight'.",
+      "D": "balance: sự cân bằng — ❌ Không phải cụm đúng."
     },
     "vocab_in_question": []
   },
@@ -6393,7 +6393,7 @@
     "correctAnswer": "D",
     "passage": "",
     "explanation": {
-      "translation": "Sân thi đấu thể thao cho các môn bóng rổ, cầu lông, quần vợt (tennis) trong tiếng Anh gọi là 'court'.",
+      "translation": "Tôi và các bạn đã đặt trước một sân quần vợt cho chiều thứ Bảy tuần này.",
       "why": "Quy tắc tên sân thể thao: Basketball / Tennis / Badminton -> court; Ice hockey / Skating -> rink; Running / Athletics -> track; Football -> pitch/field.",
       "wrong": "rink (sân trượt băng), track (đường chạy điền kinh), field (sân cỏ).",
       "tip": "MẸO QUA MÔN: Basketball, Tennis, Badminton -> COURT; Ice hockey -> RINK; Athletics -> TRACK.",
@@ -6460,10 +6460,10 @@
       "topic": "Từ vựng Hàng không"
     },
     "choice_breakdown": {
-      "A": "dạng danh động từ V-ing của từ (fly)",
-      "B": "dạng danh động từ V-ing của từ (tak)",
-      "C": "dạng danh động từ V-ing của từ (land)",
-      "D": "dạng danh động từ V-ing của từ (board)"
+      "A": "flying: đang bay — ❌ Không có cụm 'flying pass'.",
+      "B": "taking: đang lấy/cầm — ❌ Sai.",
+      "C": "landing: đang hạ cánh — ❌ Sai.",
+      "D": "boarding: 'boarding pass' = thẻ lên máy bay — ✅ ĐÚNG."
     },
     "vocab_in_question": []
   },
@@ -6483,17 +6483,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Chủ ngữ là vật + mốc thời gian tương lai (next Friday, next year) -> Bị động Tương lai đơn.",
+      "translation": "Một trung tâm mua sắm mới sẽ được xây dựng ở khu phố chúng tôi vào năm tới.",
       "why": "Công thức bị động Tương lai đơn: S + will be + V3/ed.",
       "wrong": "will announce / will build là chủ động (vật không tự làm được).",
       "tip": "MẸO QUA MÔN: Vật + 'next...' -> công thức: WILL BE + V3/ed!",
       "topic": "Bị động Tương lai đơn"
     },
     "choice_breakdown": {
-      "A": "phương án: \"is built\"",
-      "B": "được/bị thực hiện (thể bị động Quá khứ đơn)",
-      "C": "sẽ được thực hiện (thể bị động Tương lai đơn)",
-      "D": "phương án: \"has built\""
+      "A": "is built: Bị động Hiện tại đơn (sai thì so với 'next year') — ❌ Sai.",
+      "B": "was built: Bị động Quá khứ đơn (sai thì so với 'next year') — ❌ Sai.",
+      "C": "will be built: Bị động Tương lai đơn ('will be + V3', khớp 'next year') — ✅ ĐÚNG.",
+      "D": "has built: Hiện tại hoàn thành chủ động (trung tâm không tự xây) — ❌ Sai thì và thể."
     },
     "vocab_in_question": []
   },
@@ -6513,17 +6513,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Nội dung câu hỏi: I ____ play the piano quite well when I was younger, but I haven't practiced for years.",
-      "why": "Phương án [B] 'could' là đáp án đúng nhất về mặt ngữ pháp và ngữ nghĩa ngữ cảnh.",
-      "wrong": "Các phương án còn lại sai thì động từ, sai dạng thức từ hoặc không hợp logic ngữ nghĩa của câu.",
-      "tip": "MẸO QUA MÔN: Xác định từ khóa (keywords) trước và sau chỗ trống, loại trừ các đáp án sai thì và sai cấu trúc trước!",
-      "topic": "Ngữ pháp (Grammar)"
+      "translation": "Khi còn nhỏ tôi có thể chơi đàn piano khá giỏi, nhưng nhiều năm nay tôi không luyện tập nữa.",
+      "why": "Diễn tả khả năng có thể làm được một việc nói chung trong quá khứ ('when I was younger') ta dùng 'could + V-nguyên thể'.",
+      "wrong": "am able to / can là thì hiện tại; 'was able' bị thiếu giới từ 'to' ('was able to' mới đúng cấu trúc).",
+      "tip": "MẸO 3S: Thấy 'when I was younger' (khả năng quá khứ) + sau chỗ trống là V nguyên thể không 'to' → chọn ngay 'COULD'!",
+      "topic": "Động từ khuyết thiếu quá khứ (could)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"am able to\"",
-      "B": "phương án: \"could\"",
-      "C": "phương án: \"can\"",
-      "D": "được/bị thực hiện (thể bị động Quá khứ đơn)"
+      "A": "am able to: Thì hiện tại (sai với 'when I was younger') — ❌ Sai.",
+      "B": "could: Khả năng nói chung trong quá khứ + V nguyên thể — ✅ ĐÚNG.",
+      "C": "can: Thì hiện tại — ❌ Sai thì.",
+      "D": "was able: Thiếu 'to' (phải là 'was able to') — ❌ Sai ngữ pháp."
     },
     "vocab_in_question": []
   },
@@ -6543,17 +6543,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Câu hỏi đuôi với thì Hiện tại hoàn thành.",
+      "translation": "Bạn vẫn chưa làm xong bài tập lịch sử đúng không?",
       "why": "Nguyên tắc câu hỏi đuôi: Vế trước PHỦ ĐỊNH ('haven't finished/tried') -> Đuôi KHẲNG ĐỊNH ('have you?').",
       "wrong": "haven't you (trùng phủ định là sai), did you / do you (sai thì HTHT).",
       "tip": "MẸO QUA MÔN: Trước (-) 'haven't' -> Đuôi (+) 'HAVE YOU?'. Ngược dấu!",
       "topic": "Câu hỏi đuôi (Tag question)"
     },
     "choice_breakdown": {
-      "A": "phương án: \"have you\"",
-      "B": "phương án: \"haven't you\"",
-      "C": "phương án: \"do you\"",
-      "D": "phương án: \"don't you\""
+      "A": "have you: Đuôi khẳng định khớp với vế trước 'haven't finished' — ✅ ĐÚNG.",
+      "B": "haven't you: Trùng phủ định với vế trước — ❌ Sai.",
+      "C": "do you: Sai trợ động từ — ❌ Sai.",
+      "D": "don't you: Sai cả trợ động từ lẫn thể — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -6573,7 +6573,7 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Trong giờ thi / quy định nghiêm ngặt, học sinh tuyệt đối không được sử dụng điện thoại.",
+      "translation": "Trong giờ thi, học sinh tuyệt đối không được phép sử dụng điện thoại di động dưới bất kỳ hình thức nào.",
       "why": "'mustn't' = cấm tuyệt đối, làm là vi phạm quy chế (prohibition).",
       "wrong": "don't have to (không cần làm nhưng làm cũng được -> sai ngữ cảnh cấm thi), shouldn't (chỉ khuyên nhẹ).",
       "tip": "MẸO QUA MÔN: Quy chế thi cử, điều luật cấm ('under any circumstances') -> chọn 'MUSTN'T'!",
@@ -6610,10 +6610,10 @@
       "topic": "Động từ nguyên mẫu (to-V)"
     },
     "choice_breakdown": {
-      "A": "dạng danh động từ V-ing của từ (leav)",
-      "B": "phương án: \"leave\"",
-      "C": "phương án: \"left\"",
-      "D": "động từ nguyên mẫu có to (to leave)"
+      "A": "leaving: Danh động từ V-ing — ❌ Sau 'decide' không dùng V-ing.",
+      "B": "leave: Nguyên mẫu không 'to' — ❌ Sau 'decide' phải có 'to'.",
+      "C": "left: Quá khứ/V3 — ❌ Sai cấu trúc.",
+      "D": "to leave: Nguyên mẫu có 'to' (cấu trúc chuẩn: decide + to-V) — ✅ ĐÚNG."
     },
     "vocab_in_question": []
   },
@@ -6633,17 +6633,17 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Câu hỏi gián tiếp lùi thì về Quá khứ hoàn thành.",
+      "translation": "Viên cảnh sát hỏi tôi đã ở đâu vào đêm hôm trước.",
       "why": "Động từ trần thuật ở quá khứ ('asked'). Hành động xảy ra trước thời điểm hỏi -> Lùi về Quá khứ hoàn thành: had + V3/ed.",
       "wrong": "sees/parks/goes (hiện tại), has seen (chưa lùi thì), will see (tương lai).",
       "tip": "MẸO QUA MÔN: 'asked ... where/whether ...' -> Chọn phương án có HAD + V3/ed!",
       "topic": "Câu tường thuật lùi thì"
     },
     "choice_breakdown": {
-      "A": "phương án: \"go\"",
-      "B": "được/bị thực hiện (thể bị động Quá khứ đơn)",
-      "C": "phương án: \"had been\"",
-      "D": "phương án: \"have been\""
+      "A": "go: Hiện tại đơn (chưa lùi thì và sai nghĩa với 'the previous night') — ❌ Sai.",
+      "B": "was going: Quá khứ tiếp diễn (chưa lùi từ quá khứ đơn về QKHT) — ❌ Sai.",
+      "C": "had been: Quá khứ hoàn thành (lùi thì đúng chuẩn + 'the previous night') — ✅ ĐÚNG.",
+      "D": "have been: Hiện tại hoàn thành (chưa lùi thì) — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -6670,10 +6670,10 @@
       "topic": "Câu điều kiện loại 2"
     },
     "choice_breakdown": {
-      "A": "phương án: \"am\"",
-      "B": "phương án: \"was\"",
-      "C": "phương án: \"had been\"",
-      "D": "phương án: \"were\""
+      "A": "am: Hiện tại đơn — ❌ Sai với câu điều kiện loại 2 ('would tell').",
+      "B": "was: Ít trang trọng (trong thi chuẩn dùng 'were' cho cụm 'If I were you') — ❌ Không chuẩn thi.",
+      "C": "had been: Quá khứ hoàn thành (dùng cho If loại 3 với 'would have told') — ❌ Sai.",
+      "D": "were: Chuẩn mực câu khuyên điều kiện loại 2: 'If I were you, I would + V' — ✅ ĐÚNG."
     },
     "vocab_in_question": []
   },
@@ -6693,17 +6693,17 @@
     "correctAnswer": "B",
     "passage": "",
     "explanation": {
-      "translation": "Nếu họ kiểm tra dự báo thời tiết trước, họ đã không lái xe vào tâm bão -> Câu điều kiện loại 3.",
+      "translation": "Nếu chúng tôi rời khỏi nhà sớm hơn mười phút, chúng tôi đã không bị lỡ chuyến tàu.",
       "why": "Mệnh đề If có 'had + V3/ed' (had checked/had left) -> Mệnh đề chính: S + wouldn't have + V3/ed.",
       "wrong": "wouldn't drive (loại 2), won't drive (loại 1), hadn't driven (hai vế had là sai).",
       "tip": "MẸO QUA MÔN: Vế If có 'HAD + V3' -> Vế sau 100% là: WOULD/COULD + HAVE + V3!",
       "topic": "Câu điều kiện loại 3"
     },
     "choice_breakdown": {
-      "A": "phương án: \"wouldn't miss\"",
-      "B": "phương án: \"wouldn't have missed\"",
-      "C": "phương án: \"didn't miss\"",
-      "D": "phương án: \"won't miss\""
+      "A": "wouldn't miss: Mệnh đề chính của If loại 2 — ❌ Sai vì mệnh đề If chia 'had left' (loại 3).",
+      "B": "wouldn't have missed: Đúng công thức mệnh đề chính If loại 3 (wouldn't have + V3/ed) — ✅ ĐÚNG.",
+      "C": "didn't miss: Quá khứ đơn — ❌ Sai cấu trúc If loại 3.",
+      "D": "won't miss: Tương lai đơn — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -6723,17 +6723,17 @@
     "correctAnswer": "A",
     "passage": "",
     "explanation": {
-      "translation": "Cấu trúc đồng tình: Đồng tình phủ định dùng 'Neither', đồng tình khẳng định dùng 'So'.",
+      "translation": "\"Tôi không thực sự thích xem phim kinh dị.\" – \"Tôi cũng không.\"",
       "why": "Ví dụ câu có 'never/don't' (phủ định) -> 'Neither have I' / 'Neither do I'. Câu khẳng định -> 'So do I'.",
       "wrong": "Nhầm lẫn giữa khẳng định (So) và phủ định (Neither), hoặc nhầm lẫn trợ động từ.",
       "tip": "MẸO QUA MÔN: Câu nói có NOT/NEVER -> Chọn đáp án bắt đầu bằng NEITHER!",
       "topic": "Đồng tình (So / Neither)"
     },
     "choice_breakdown": {
-      "A": "tôi cũng không (đồng tình phủ định)",
-      "B": "tôi cũng vậy (đồng tình khẳng định)",
-      "C": "tôi cũng không (đồng tình phủ định)",
-      "D": "phương án: \"So am I\""
+      "A": "Neither do I: Khớp đúng đồng tình phủ định với 'don't like' (Hiện tại đơn) — ✅ ĐÚNG.",
+      "B": "So do I: Dùng cho câu khẳng định — ❌ Sai vì câu gốc là phủ định ('don't').",
+      "C": "Neither am I: Sai trợ động từ ('like' là động từ thường, dùng 'do', không dùng 'am') — ❌ Sai.",
+      "D": "So am I: Sai cả trợ động từ lẫn khẳng định/phủ định — ❌ Sai."
     },
     "vocab_in_question": []
   },
@@ -6753,7 +6753,7 @@
     "correctAnswer": "C",
     "passage": "",
     "explanation": {
-      "translation": "Đèn tắt và cửa khóa / Làm việc 12 tiếng liên tục -> Chắc hẳn là đã rời đi / Chắc hẳn là kiệt sức.",
+      "translation": "Cô ấy đã làm việc liên tục suốt 12 tiếng đồng hồ rồi. Chắc hẳn cô ấy kiệt sức lắm.",
       "why": "'must + V / must have V3' dùng để đưa ra suy đoán chắc chắn ở hiện tại hoặc quá khứ dựa trên bằng chứng thuyết phục.",
       "wrong": "can't (chắc chắn không), might (có lẽ), should (chỉ lời khuyên).",
       "tip": "MẸO QUA MÔN: Bằng chứng quá rõ ràng -> chọn 'MUST' (chắc hẳn là)!",
@@ -7095,10 +7095,10 @@
       "topic": "Giới từ: Go on a trip"
     },
     "choice_breakdown": {
-      "A": "phương án: \"in\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"on\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"at\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"for\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "in: ở trong (không đi với 'a trip') — ❌ Sai",
+      "B": "on: giới từ chuẩn trong cụm 'go on a trip' (đi một chuyến du lịch) — ✅ ĐÚNG",
+      "C": "at: tại (không đi với 'a trip') — ❌ Sai",
+      "D": "for: cho (không đi với 'go ___ a trip') — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7125,10 +7125,10 @@
       "topic": "Từ vựng: Scenery (Phong cảnh)"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"scenery\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"vision\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"look\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"appearance\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "scenery: phong cảnh thiên nhiên (danh từ không đếm được) — ✅ ĐÚNG",
+      "B": "vision: tầm nhìn, thị lực — ❌ Sai",
+      "C": "look: cái nhìn, diện mạo — ❌ Sai",
+      "D": "appearance: vẻ bề ngoài (của người/vật) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7155,10 +7155,10 @@
       "topic": "Câu điều kiện loại 3: Had brought"
     },
     "choice_breakdown": {
-      "A": "phương án: \"bring\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"brought\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"had brought\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"have brought\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "bring: nguyên mẫu — ❌ Sai",
+      "B": "brought: Quá khứ đơn (sai với If loại 3 'wouldn't have...') — ❌ Sai",
+      "C": "had brought: Quá khứ hoàn thành (chuẩn công thức If loại 3) — ✅ ĐÚNG",
+      "D": "have brought: Hiện tại hoàn thành (sai thì) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7185,10 +7185,10 @@
       "topic": "Từ vựng: Absolutely exhausted"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"exhausted\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"filthy\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"starving\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"boiling\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "exhausted: kiệt sức, mệt nhoài — ✅ ĐÚNG",
+      "B": "filthy: bẩn thỉu, dơ dáy — ❌ Sai",
+      "C": "starving: đói lả, rất đói — ❌ Sai",
+      "D": "boiling: nóng như thiêu đốt — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7215,10 +7215,10 @@
       "topic": "Từ vựng: Temperature was dropping"
     },
     "choice_breakdown": {
-      "A": "phương án: \"heating\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"dropping\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"warming\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"freezing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "heating: đang làm nóng lên (ngược nghĩa với mặc áo khoác/nhóm lửa) — ❌ Sai",
+      "B": "dropping: đang giảm xuống ('temperature was dropping' = nhiệt độ đang hạ xuống) — ✅ ĐÚNG",
+      "C": "warming: đang ấm lên (ngược nghĩa) — ❌ Sai",
+      "D": "freezing: lạnh cóng (nhiệt độ thấp) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7245,10 +7245,10 @@
       "topic": "Câu gián tiếp: Were doing"
     },
     "choice_breakdown": {
-      "A": "phương án: \"are\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"were\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"have been\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"had been\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "are: Hiện tại đơn số nhiều — ❌ Sai",
+      "B": "were: Quá khứ số nhiều — ✅ ĐÚNG",
+      "C": "have been: Hiện tại hoàn thành (sai thì quá khứ hoàn thành) — ❌ Sai",
+      "D": "had been: Quá khứ hoàn thành (diễn tả hành động xảy ra trước thời điểm nói trong quá khứ) — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7275,10 +7275,10 @@
       "topic": "Modal verb khuyên bảo: Should"
     },
     "choice_breakdown": {
-      "A": "phương án: \"shouldn't\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"ought\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án ĐÚNG: \"should\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "D": "phương án: \"may\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "shouldn't: không nên (ngược nghĩa lời khuyên an toàn) — ❌ Sai",
+      "B": "ought: thiếu 'to' (phải là 'ought to', ở đây không có 'to') — ❌ Sai",
+      "C": "should: nên (lời khuyên chân thành mang la bàn/GPS) — ✅ ĐÚNG",
+      "D": "may: có lẽ — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7305,10 +7305,10 @@
       "topic": "Cấu trúc Recommend + V-ing"
     },
     "choice_breakdown": {
-      "A": "phương án: \"go\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án ĐÚNG: \"going\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "C": "phương án: \"to go\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"gone\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "go: đi (nguyên mẫu) — ❌ Sai",
+      "B": "going: V-ing (sau 'recommend' hoặc cụm 'go + V-ing') — ✅ ĐÚNG",
+      "C": "to go: nguyên mẫu có to (sau 'recommend' phải dùng V-ing) — ❌ Sai",
+      "D": "gone: V3 (sai sau 'recommend') — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7335,10 +7335,10 @@
       "topic": "Thì tương lai đơn: Will be"
     },
     "choice_breakdown": {
-      "A": "phương án ĐÚNG: \"will\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)",
-      "B": "phương án: \"would\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"can\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án: \"did\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)"
+      "A": "will: thì Tương lai đơn (If loại 1) — ✅ ĐÚNG",
+      "B": "would: giả định điều kiện loại 2 ('would be' = sẽ) — ❌ Sai",
+      "C": "can: có thể (diễn tả khả năng hiện tại) — ❌ Sai",
+      "D": "did: trợ động từ quá khứ — ❌ Sai"
     },
     "vocab_in_question": []
   },
@@ -7365,10 +7365,10 @@
       "topic": "Cụm tính từ: Fully prepared"
     },
     "choice_breakdown": {
-      "A": "phương án: \"prepare\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "B": "phương án: \"prepares\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "C": "phương án: \"preparing\" (không phù hợp ngữ cảnh hoặc sai ngữ pháp)",
-      "D": "phương án ĐÚNG: \"prepared\" (phù hợp hoàn hảo ngữ cảnh và ngữ pháp)"
+      "A": "prepare: nguyên mẫu (cần bị động/tính từ 'be prepared') — ❌ Sai",
+      "B": "prepares: chia ngôi số ít — ❌ Sai",
+      "C": "preparing: V-ing (chủ động) — ❌ Sai",
+      "D": "prepared: tính từ / bị động 'be prepared' (chuẩn bị sẵn sàng) — ✅ ĐÚNG"
     },
     "vocab_in_question": []
   },

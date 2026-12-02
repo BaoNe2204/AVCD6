@@ -550,7 +550,7 @@ html_template = '''<!DOCTYPE html>
 
     <!-- RIGHT: QUESTION PALETTE GRID (Visible on Desktop) -->
     <div id="paletteDesktopContainer" class="hidden lg:block w-72 flex-shrink-0">
-      <div class="sticky top-[135px] bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col gap-3.5 max-h-[calc(100vh-160px)] overflow-hidden">
+      <div class="sticky top-[152px] bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm flex flex-col gap-3.5 max-h-[calc(100vh-160px)] overflow-hidden">
         
         <div class="flex items-center justify-between border-b border-slate-100 dark:border-slate-800 pb-2">
           <h3 class="font-black text-xs uppercase tracking-wider text-slate-700 dark:text-slate-300 flex items-center gap-1.5">
@@ -1205,6 +1205,7 @@ html_template = '''<!DOCTYPE html>
         examResultBanner.classList.add('hidden');
         clearInterval(examTimerInterval);
 
+        if (navTabs) navTabs.classList.add('hidden');
         if (questionList) questionList.classList.add('hidden');
         if (desktopPalette) desktopPalette.classList.add('hidden');
         if (clozeGuide) clozeGuide.classList.add('hidden');
@@ -1225,18 +1226,28 @@ html_template = '''<!DOCTYPE html>
 
       if (mode === 'study') {
         studyBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg transition-all flex items-center gap-1 bg-white dark:bg-slate-800 text-brand-600 dark:text-brand-400 shadow-sm font-bold whitespace-nowrap';
+        if (navTabs) navTabs.classList.remove('hidden');
         examBar.classList.add('hidden');
         examResultBanner.classList.add('hidden');
         clearInterval(examTimerInterval);
       } else if (mode === 'exam') {
         examBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg transition-all flex items-center gap-1 bg-white dark:bg-slate-800 text-brand-600 dark:text-brand-400 shadow-sm font-bold whitespace-nowrap';
+        if (navTabs) navTabs.classList.add('hidden');
         examBar.classList.remove('hidden');
         startExam();
+        return;
       } else if (mode === 'wrong') {
         wrongBtn.className = 'px-2.5 sm:px-3 py-1.5 rounded-lg transition-all flex items-center gap-1 bg-white dark:bg-slate-800 text-brand-600 dark:text-brand-400 shadow-sm font-bold whitespace-nowrap';
+        if (navTabs) navTabs.classList.remove('hidden');
         examBar.classList.add('hidden');
         examResultBanner.classList.add('hidden');
         clearInterval(examTimerInterval);
+        // Default to showing mistakes across ALL 5 exams unless user filters
+        currentCatType = 'all';
+        currentCatValue = 'all';
+        document.querySelectorAll('.cat-tab').forEach(el => el.classList.remove('active-tab'));
+        const allTab = document.getElementById('tab_all_all');
+        if (allTab) allTab.classList.add('active-tab');
       }
 
       currentPage = 1;
@@ -1280,7 +1291,7 @@ html_template = '''<!DOCTYPE html>
         examSecondsRemaining--;
         if (examSecondsRemaining <= 0) {
           clearInterval(examTimerInterval);
-          submitExam();
+          submitExam(true);
         } else {
           const mins = Math.floor(examSecondsRemaining / 60);
           const secs = examSecondsRemaining % 60;
@@ -1293,23 +1304,42 @@ html_template = '''<!DOCTYPE html>
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function submitExam() {
+    function submitExam(forceAutoSubmit = false) {
       if (examSubmitted) return;
+
+      const filtered = getFilteredQuestions();
+      const answeredCount = filtered.filter(q => !!examAnswers[q.id]).length;
+
+      if (!forceAutoSubmit && examSecondsRemaining > 0) {
+        if (answeredCount === 0) {
+          if (!confirm('Bạn chưa chọn đáp án nào cả! Bạn vẫn muốn nộp bài với 0 điểm chứ?')) return;
+        } else if (answeredCount < filtered.length) {
+          if (!confirm(`Bạn mới làm ${answeredCount}/${filtered.length} câu. Các câu bỏ trống sẽ tính 0 điểm.\nBạn có chắc chắn muốn nộp bài ngay bây giờ không?`)) return;
+        }
+      }
+
       examSubmitted = true;
       clearInterval(examTimerInterval);
 
-      const filtered = getFilteredQuestions();
       let correct = 0;
       filtered.forEach(q => {
-        if (examAnswers[q.id] === q.correctAnswer) {
+        const chosen = examAnswers[q.id];
+        if (!chosen) return; // Unanswered doesn't pollute mistake history
+
+        if (!questionStats[q.id]) {
+          questionStats[q.id] = { wrongCount: 0, correctCount: 0, totalAttempts: 0 };
+        }
+        questionStats[q.id].totalAttempts = (questionStats[q.id].totalAttempts || 0) + 1;
+        questionStats[q.id].lastAnswered = new Date().toISOString();
+
+        if (chosen === q.correctAnswer) {
           correct++;
+          questionStats[q.id].correctCount = (questionStats[q.id].correctCount || 0) + 1;
+          questionStats[q.id].lastResult = 'correct';
+          mistakes.delete(q.id);
         } else {
           mistakes.add(q.id);
-          if (!questionStats[q.id]) {
-            questionStats[q.id] = { wrongCount: 0, correctCount: 0, totalAttempts: 0 };
-          }
           questionStats[q.id].wrongCount = (questionStats[q.id].wrongCount || 0) + 1;
-          questionStats[q.id].totalAttempts = (questionStats[q.id].totalAttempts || 0) + 1;
           questionStats[q.id].lastResult = 'wrong';
         }
       });
@@ -1543,9 +1573,9 @@ html_template = '''<!DOCTYPE html>
         }
       }
 
-      if (currentCatType === 'exam' && currentMode !== 'wrong') {
+      if (currentCatType === 'exam') {
         list = list.filter(q => q.exam === parseInt(currentCatValue, 10));
-      } else if (currentCatType === 'part' && currentMode !== 'wrong') {
+      } else if (currentCatType === 'part') {
         list = list.filter(q => q.part === currentCatValue);
       }
 
@@ -1565,15 +1595,15 @@ html_template = '''<!DOCTYPE html>
       return list;
     }
 
-    function getWrongReason(q, chosenKey) {
-      const shownKey = chosenKey;
-      if (q.choice_breakdown && q.choice_breakdown[chosenKey]) {
-        return `Lựa chọn '${shownKey}' (${q.options[chosenKey]}): ${q.choice_breakdown[chosenKey]}.`;
+    function getWrongReason(q, chosenOrigKey, displayKey) {
+      const shownKey = displayKey || chosenOrigKey;
+      if (q.choice_breakdown && q.choice_breakdown[chosenOrigKey]) {
+        return `Lựa chọn '${shownKey}' (${q.options[chosenOrigKey]}): ${q.choice_breakdown[chosenOrigKey]}`;
       }
       if (q.explanation?.wrong) {
         return q.explanation.wrong;
       }
-      return `Lựa chọn '${shownKey}' (${q.options[chosenKey]}) không đúng ngữ cảnh câu, sai thì động từ hoặc sai cấu trúc so với đáp án chính xác.`;
+      return `Lựa chọn '${shownKey}' (${q.options[chosenOrigKey]}) không đúng ngữ cảnh câu, sai thì động từ hoặc sai cấu trúc so với đáp án chính xác.`;
     }
 
     function selectAnswer(qId, chosenOriginalKey) {
@@ -1672,12 +1702,16 @@ html_template = '''<!DOCTYPE html>
       if (badge) badge.textContent = mistakes.size;
     }
 
+    function getPageSize() {
+      const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
+      return (isPassageSection || currentMode === 'exam') ? 10 : 15;
+    }
+
     function scrollToQuestion(qId) {
       toggleMobilePalette(false);
 
       const filtered = getFilteredQuestions();
-      const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
-      const pageSize = isPassageSection || currentMode === 'exam' ? 10 : 15;
+      const pageSize = getPageSize();
 
       const idx = filtered.findIndex(q => q.id === qId);
       if (idx !== -1) {
@@ -1699,7 +1733,10 @@ html_template = '''<!DOCTYPE html>
 
     function jumpToNextUnanswered() {
       const filtered = getFilteredQuestions();
-      const nextQ = filtered.find(q => !userAnswers[q.id]);
+      const nextQ = filtered.find(q => {
+        const ch = currentMode === 'exam' ? examAnswers[q.id] : userAnswers[q.id];
+        return !ch;
+      });
       if (nextQ) {
         scrollToQuestion(nextQ.id);
       } else {
@@ -1709,8 +1746,7 @@ html_template = '''<!DOCTYPE html>
 
     function changePage(delta) {
       const filtered = getFilteredQuestions();
-      const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
-      const pageSize = isPassageSection || currentMode === 'exam' ? 10 : 15;
+      const pageSize = getPageSize();
       const totalPages = Math.ceil(filtered.length / pageSize) || 1;
       currentPage = Math.max(1, Math.min(totalPages, currentPage + delta));
       renderApp();
@@ -1764,12 +1800,19 @@ html_template = '''<!DOCTYPE html>
       const choices = shuffledChoicesMap[q.id] || [];
 
       const showAnswerDetail = (currentMode === 'study' && hasAnswered) || (currentMode === 'wrong' && hasAnswered) || (currentMode === 'exam' && examSubmitted);
+      const chosenObj = userChoice ? choices.find(c => c.originalKey === userChoice) : null;
+      const correctObj = choices.find(c => c.originalKey === q.correctAnswer);
+      const displayUserKey = chosenObj ? chosenObj.displayKey : userChoice;
+      const displayCorrectKey = correctObj ? correctObj.displayKey : q.correctAnswer;
+
       const correctText = q.options[q.correctAnswer] || '';
       const userChoiceText = userChoice ? (q.options[userChoice] || '') : '';
-      const specificWrongReason = userChoice ? getWrongReason(q, userChoice) : '';
+      const specificWrongReason = userChoice ? getWrongReason(q, userChoice, displayUserKey) : '';
 
       const isCloze = q.part === 'CLOZE' || (q.qNum >= 31 && q.qNum <= 40);
       const focusSentence = isCloze ? extractFocusSentence(q.passage, q.qNum) : "";
+      const isMixedExam = currentMode === 'exam' && currentExamTarget === 'mixed';
+      const shownQNum = (isMixedExam && q.displayNum) ? q.displayNum : q.qNum;
 
       // Repeat Mistake Tracking Badge
       const stat = questionStats[q.id] || { wrongCount: 0, correctCount: 0, totalAttempts: 0 };
@@ -1798,10 +1841,10 @@ html_template = '''<!DOCTYPE html>
           <div class="flex items-center justify-between gap-2 mb-2.5 flex-wrap">
             <div class="flex items-center gap-2 flex-wrap">
               <span class="w-7 h-7 rounded-lg bg-brand-50 dark:bg-brand-950/70 border border-brand-200 dark:border-brand-800 flex items-center justify-center font-mono font-bold text-brand-600 dark:text-brand-400 text-xs">
-                ${q.qNum}
+                ${shownQNum}
               </span>
               <span class="badge-pill bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-                Đề ${q.exam} • ${q.partName || q.part}
+                ${isMixedExam ? `Nguồn: Đề ${q.exam} (Câu ${q.qNum}) • ${q.partName}` : `Đề ${q.exam} • ${q.partName || q.part}`}
               </span>
               ${mistakeBadgeHtml}
             </div>
@@ -1883,7 +1926,7 @@ html_template = '''<!DOCTYPE html>
               ${!isCorrect ? `
                 <div class="p-3.5 bg-rose-50/95 dark:bg-rose-950/50 border-2 border-rose-400 dark:border-rose-800 rounded-2xl shadow-sm flex flex-col gap-2">
                   <div class="flex items-center gap-1.5 text-rose-700 dark:text-rose-300 font-black text-xs uppercase tracking-wide">
-                    <span class="text-sm">❌</span> BẠN VỪA CHỌN: [${userChoice}] "${userChoiceText}" — TẠI SAO SAI?
+                    <span class="text-sm">❌</span> BẠN VỪA CHỌN: [${displayUserKey}] "${userChoiceText}" — TẠI SAO SAI?
                   </div>
                   <p class="text-xs text-rose-900 dark:text-rose-200 font-semibold leading-relaxed pl-5 border-l-2 border-rose-300 dark:border-rose-700 ml-1 whitespace-pre-line">
                     ${specificWrongReason}
@@ -1892,7 +1935,7 @@ html_template = '''<!DOCTYPE html>
                     <span class="text-sm">👉</span>
                     <div>
                       <span>ĐÁP ÁN ĐÚNG PHẢI LÀ: </span>
-                      <span class="underline decoration-2">[${q.correctAnswer}] "${correctText}"</span>
+                      <span class="underline decoration-2">[${displayCorrectKey}] "${correctText}"</span>
                       <span class="font-normal text-slate-600 dark:text-slate-300"> — ${q.explanation?.why || ''}</span>
                     </div>
                   </div>
@@ -1900,7 +1943,7 @@ html_template = '''<!DOCTYPE html>
               ` : `
                 <div class="p-3.5 bg-emerald-50/95 dark:bg-emerald-950/50 border-2 border-emerald-400 dark:border-emerald-800 rounded-2xl shadow-sm flex flex-col gap-1.5">
                   <div class="flex items-center gap-1.5 text-emerald-700 dark:text-emerald-300 font-black text-xs uppercase tracking-wide">
-                    <span class="text-sm">🎉</span> CHÍNH XÁC! BẠN ĐÃ CHỌN ĐÚNG: [${q.correctAnswer}] "${correctText}"
+                    <span class="text-sm">🎉</span> CHÍNH XÁC! BẠN ĐÃ CHỌN ĐÚNG: [${displayCorrectKey}] "${correctText}"
                   </div>
                   <p class="text-xs text-emerald-900 dark:text-emerald-200 font-medium leading-relaxed pl-5">
                     ${q.explanation?.why || 'Lựa chọn hoàn toàn chính xác.'}
@@ -1914,9 +1957,11 @@ html_template = '''<!DOCTYPE html>
               <div class="text-[11px] text-slate-500 dark:text-slate-400">
                 ${stat.totalAttempts > 0 ? `Lịch sử làm câu này: <strong class="text-emerald-600">${stat.correctCount || 0} lần đúng</strong> • <strong class="text-rose-600">${stat.wrongCount || 0} lần sai</strong>` : ''}
               </div>
-              <button type="button" onclick="retrySingleQuestion('${q.id}')" class="px-3 py-1.5 rounded-xl border border-amber-300 dark:border-amber-700 bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/50 dark:hover:bg-amber-900/50 text-amber-900 dark:text-amber-200 text-xs font-bold transition-all shadow-sm flex items-center gap-1.5 active:scale-95 ml-auto">
-                <span>🔄</span> Làm lại câu này (Chọn lại)
-              </button>
+              ${currentMode !== 'exam' ? `
+                <button type="button" onclick="retrySingleQuestion('${q.id}')" class="px-3 py-1.5 rounded-xl border border-amber-300 dark:border-amber-700 bg-amber-50 hover:bg-amber-100 dark:bg-amber-950/50 dark:hover:bg-amber-900/50 text-amber-900 dark:text-amber-200 text-xs font-bold transition-all shadow-sm flex items-center gap-1.5 active:scale-95 ml-auto">
+                  <span>🔄</span> Làm lại câu này (Chọn lại)
+                </button>
+              ` : ''}
             </div>
 
             <!-- COMPREHENSIVE STUDY BOX (Sentence Translation + Choice Breakdown + 3s Pass Tip) -->
@@ -2000,7 +2045,7 @@ html_template = '''<!DOCTYPE html>
       const totalQuestions = filtered.length;
 
       const isPassageSection = currentCatType === 'part' && (currentCatValue === 'CLOZE' || currentCatValue === 'READING');
-      const pageSize = isPassageSection || currentMode === 'exam' ? 10 : 15;
+      const pageSize = getPageSize();
       const totalPages = Math.ceil(totalQuestions / pageSize) || 1;
       if (currentPage > totalPages) currentPage = totalPages;
 
@@ -2066,6 +2111,15 @@ html_template = '''<!DOCTYPE html>
 
       document.getElementById('viewSubTitle').textContent = subTitle;
       document.getElementById('viewMainTitle').textContent = mainTitle;
+
+      const resetViewBtn = document.getElementById('resetViewBtn');
+      if (resetViewBtn) {
+        if (currentMode === 'exam' || currentMode === 'wrong') {
+          resetViewBtn.classList.add('hidden');
+        } else {
+          resetViewBtn.classList.remove('hidden');
+        }
+      }
 
       // Handle Guide Boxes visibility
       const clozeGuide = document.getElementById('clozeGuideBox');
@@ -2285,7 +2339,7 @@ html_template = '''<!DOCTYPE html>
               <div class="flex flex-col md:flex-row gap-4 lg:gap-5 items-start">
 
                 <!-- LEFT: STICKY PASSAGE PANEL (Always visible beside questions on Desktop/Tablet!) -->
-                <div id="passageBox_${group.id}" class="w-full md:w-[44%] lg:w-[43%] md:sticky md:top-[132px] md:max-h-[calc(100vh-150px)] md:overflow-y-auto bg-slate-50/95 dark:bg-slate-950/85 p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 text-xs sm:text-sm text-slate-800 dark:text-slate-100 leading-loose font-sans transition-all shadow-sm ${mobilePinClasses}">
+                <div id="passageBox_${group.id}" class="w-full md:w-[44%] lg:w-[43%] md:sticky md:top-[152px] md:max-h-[calc(100vh-170px)] md:overflow-y-auto bg-slate-50/95 dark:bg-slate-950/85 p-4 sm:p-5 rounded-2xl border border-slate-200/90 dark:border-slate-800 text-xs sm:text-sm text-slate-800 dark:text-slate-100 leading-loose font-sans transition-all shadow-sm ${mobilePinClasses}">
                   <div class="flex items-center justify-between mb-2.5 pb-2 border-b border-slate-200/60 dark:border-slate-800/80 text-[11px] font-bold text-slate-500 dark:text-slate-400 gap-2 flex-wrap">
                     <span>${isCloze ? '📄 ĐOẠN VĂN BÀI ĐỌC (Bấm số để nhảy tới câu):' : '📄 BÀI ĐỌC HIỂU:'}</span>
                     <span class="text-[10px] text-brand-600 dark:text-brand-400 font-semibold">${isCloze ? '💡 Chỗ trống tự điền đáp án!' : '💡 Ghim sẵn bên cạnh câu hỏi'}</span>
@@ -2337,13 +2391,16 @@ html_template = '''<!DOCTYPE html>
 
       let groups = {};
 
-      if (currentCatType === 'exam') {
+      const isMixedExam = currentMode === 'exam' && currentExamTarget === 'mixed';
+      const getNum = q => (isMixedExam && q.displayNum) ? q.displayNum : q.qNum;
+
+      if (currentMode === 'exam' || currentCatType === 'exam') {
         groups = {
-          'I. Từ vựng (Câu 1 - 10)': filtered.filter(q => q.qNum >= 1 && q.qNum <= 10),
-          'II. Ngữ pháp (Câu 11 - 20)': filtered.filter(q => q.qNum >= 11 && q.qNum <= 20),
-          'III. Viết lại câu (Câu 21 - 30)': filtered.filter(q => q.qNum >= 21 && q.qNum <= 30),
-          'IV. Điền từ (Câu 31 - 40)': filtered.filter(q => q.qNum >= 31 && q.qNum <= 40),
-          'V. Đọc hiểu (Câu 41 - 50)': filtered.filter(q => q.qNum >= 41 && q.qNum <= 50)
+          'I. Từ vựng (Câu 1 - 10)': filtered.filter(q => getNum(q) >= 1 && getNum(q) <= 10),
+          'II. Ngữ pháp (Câu 11 - 20)': filtered.filter(q => getNum(q) >= 11 && getNum(q) <= 20),
+          'III. Viết lại câu (Câu 21 - 30)': filtered.filter(q => getNum(q) >= 21 && getNum(q) <= 30),
+          'IV. Điền từ (Câu 31 - 40)': filtered.filter(q => getNum(q) >= 31 && getNum(q) <= 40),
+          'V. Đọc hiểu (Câu 41 - 50)': filtered.filter(q => getNum(q) >= 41 && getNum(q) <= 50)
         };
       } else if (currentCatType === 'part') {
         groups = {
@@ -2365,7 +2422,7 @@ html_template = '''<!DOCTYPE html>
 
       const html = Object.entries(groups).map(([groupTitle, groupQuestions]) => {
         if (groupQuestions.length === 0) return '';
-        groupQuestions.sort((a, b) => a.qNum - b.qNum);
+        groupQuestions.sort((a, b) => getNum(a) - getNum(b));
 
         return `
           <div class="bg-slate-50/80 dark:bg-slate-950/50 p-2.5 rounded-xl border border-slate-200/80 dark:border-slate-800">
@@ -2403,7 +2460,7 @@ html_template = '''<!DOCTYPE html>
 
                 return `
                   <button onclick="scrollToQuestion('${q.id}')" class="relative h-8 rounded-lg border text-xs font-mono font-bold flex items-center justify-center transition-all ${colorClass}">
-                    ${q.qNum}
+                    ${getNum(q)}
                     ${alertIndicator}
                   </button>
                 `;
@@ -2835,10 +2892,13 @@ html_template = '''<!DOCTYPE html>
     }
 
     function jumpToQuestionFromModal(qId, examNum) {
+      if (currentMode !== 'study') {
+        setMode('study');
+      }
       selectCategory('exam', examNum);
       setTimeout(() => {
         scrollToQuestion(qId);
-      }, 100);
+      }, 120);
     }
 
     function exportUserData() {
